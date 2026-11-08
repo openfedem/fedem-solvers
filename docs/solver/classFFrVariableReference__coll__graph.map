@@ -1,5 +1,5 @@
 <map id="FFrVariableReference" name="FFrVariableReference">
-<area shape="rect" id="node1" title=" " alt="" coords="141,95,303,121"/>
-<area shape="rect" id="node2" href="$classFFrEntryBase.html" title=" " alt="" coords="5,5,113,32"/>
-<area shape="rect" id="node3" href="$classFFrVariable.html" title=" " alt="" coords="229,5,324,32"/>
+<area shape="rect" id="node1" title="Class representing a variable reference in a result file hierarchy." alt="" coords="141,95,303,121"/>
+<area shape="rect" id="node2" href="$classFFrEntryBase.html" title="Base class for result file entries." alt="" coords="5,5,113,32"/>
+<area shape="rect" id="node3" href="$classFFrVariable.html" title="Class representing a physical variable in the result file hierarchy." alt="" coords="229,5,324,32"/>
 </map>

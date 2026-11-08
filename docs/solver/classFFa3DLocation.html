@@ -66,7 +66,6 @@ $(function() {
   <div class="summary">
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="classFFa3DLocation-members.html">List of all members</a>  </div>
@@ -74,6 +73,9 @@ $(function() {
 <div class="title">FFa3DLocation Class Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Class representing an object location in 3D space. This class is used to hold data describing the location (position and orientation) of an object in a Fedem model. The location can be represented in a different ways and the class also contain methods for switching the representation types.  
+ <a href="classFFa3DLocation.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="FFa3DLocation_8H_source.html">FFa3DLocation.H</a>&gt;</code></p>
 <table class="memberdecls">
@@ -90,12 +92,14 @@ Public Types</h2></td></tr>
 , <a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355a42dc4b01241ea906c3b9f14737a59f12">SPH_R_ZR_XY</a>
 <br />
  }</td></tr>
+<tr class="memdesc:abc84531114900594ebacb99c5dd97355"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enum for position representation.  <a href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">More...</a><br /></td></tr>
 <tr class="separator:abc84531114900594ebacb99c5dd97355"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b7426aafd4779dc5ca370a826874fdd"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a> { <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdda321fe20e6861abb052d2761efa0c5f72">EUL_Z_Y_X</a>
 , <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdda7d7c30590573e8b25ef93419347f6911">PNT_PX_PXY</a>
 , <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdda9f2760997c9578714cc7de0e5c32cbf6">PNT_PZ_PXZ</a>
 , <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fddabd7bf8feeea3cd7a58727dcc89f0a1b0">DIR_EX_EXY</a>
  }</td></tr>
+<tr class="memdesc:a3b7426aafd4779dc5ca370a826874fdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enum for orientation representation.  <a href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">More...</a><br /></td></tr>
 <tr class="separator:a3b7426aafd4779dc5ca370a826874fdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
@@ -125,73 +129,90 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a983ab047a558e80694ecb38a3842b7e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Comparison operator.  <a href="classFFa3DLocation.html#a983ab047a558e80694ecb38a3842b7e4">More...</a><br /></td></tr>
 <tr class="separator:a983ab047a558e80694ecb38a3842b7e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a59e196354afbee22ddc04c91cae4803e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a59e196354afbee22ddc04c91cae4803e">operator[]</a> (int i) const</td></tr>
-<tr class="memdesc:a59e196354afbee22ddc04c91cae4803e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indexing operator.  <a href="classFFa3DLocation.html#a59e196354afbee22ddc04c91cae4803e">More...</a><br /></td></tr>
+<tr class="memdesc:a59e196354afbee22ddc04c91cae4803e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indexing operator, for read access.  <a href="classFFa3DLocation.html#a59e196354afbee22ddc04c91cae4803e">More...</a><br /></td></tr>
 <tr class="separator:a59e196354afbee22ddc04c91cae4803e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea8a67438659f31f68b4940cab80290f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#aea8a67438659f31f68b4940cab80290f">operator[]</a> (int i)</td></tr>
 <tr class="memdesc:aea8a67438659f31f68b4940cab80290f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indexing operator, for assignment.  <a href="classFFa3DLocation.html#aea8a67438659f31f68b4940cab80290f">More...</a><br /></td></tr>
 <tr class="separator:aea8a67438659f31f68b4940cab80290f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a19ef6289322e8189b3bffe83007178ba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a19ef6289322e8189b3bffe83007178ba">getPosType</a> () const</td></tr>
+<tr class="memdesc:a19ef6289322e8189b3bffe83007178ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the positioning type.  <a href="classFFa3DLocation.html#a19ef6289322e8189b3bffe83007178ba">More...</a><br /></td></tr>
 <tr class="separator:a19ef6289322e8189b3bffe83007178ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6c9dc1d0d6e420e44d8e1a67876fff3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#ae6c9dc1d0d6e420e44d8e1a67876fff3">getRotType</a> () const</td></tr>
+<tr class="memdesc:ae6c9dc1d0d6e420e44d8e1a67876fff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the orientation type.  <a href="classFFa3DLocation.html#ae6c9dc1d0d6e420e44d8e1a67876fff3">More...</a><br /></td></tr>
 <tr class="separator:ae6c9dc1d0d6e420e44d8e1a67876fff3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75f95ec9c41341184ba74937b64a1bc9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a75f95ec9c41341184ba74937b64a1bc9">getNumFields</a> () const</td></tr>
+<tr class="memdesc:a75f95ec9c41341184ba74937b64a1bc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns number of numerical fields for defining the orientation.  <a href="classFFa3DLocation.html#a75f95ec9c41341184ba74937b64a1bc9">More...</a><br /></td></tr>
 <tr class="separator:a75f95ec9c41341184ba74937b64a1bc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af94889a8e24b6bc669aabbe335a93fed"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#af94889a8e24b6bc669aabbe335a93fed">changePosType</a> (<a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a> newType)</td></tr>
+<tr class="memdesc:af94889a8e24b6bc669aabbe335a93fed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts the position representation in <em>*this</em> to <em>newType</em>.  <a href="classFFa3DLocation.html#af94889a8e24b6bc669aabbe335a93fed">More...</a><br /></td></tr>
 <tr class="separator:af94889a8e24b6bc669aabbe335a93fed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae30cac2af0dce93f0218fad9807039ea"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#ae30cac2af0dce93f0218fad9807039ea">changeRotType</a> (<a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a> newType)</td></tr>
+<tr class="memdesc:ae30cac2af0dce93f0218fad9807039ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts the orientation representation in <em>*this</em> to <em>newType</em>.  <a href="classFFa3DLocation.html#ae30cac2af0dce93f0218fad9807039ea">More...</a><br /></td></tr>
 <tr class="separator:ae30cac2af0dce93f0218fad9807039ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aedf080be3d80a5dc717bc74b39eb4b6a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#aedf080be3d80a5dc717bc74b39eb4b6a">changePosRefCS</a> (const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;newRef, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;oldRef)</td></tr>
+<tr class="memdesc:aedf080be3d80a5dc717bc74b39eb4b6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the position reference CS from <em>oldRef</em> to <em>newRef</em>.  <a href="classFFa3DLocation.html#aedf080be3d80a5dc717bc74b39eb4b6a">More...</a><br /></td></tr>
 <tr class="separator:aedf080be3d80a5dc717bc74b39eb4b6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a62bc549348bb43ef7d1b44d198bb4604"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a62bc549348bb43ef7d1b44d198bb4604">changeRotRefCS</a> (const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;newRef, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;oldRef)</td></tr>
+<tr class="memdesc:a62bc549348bb43ef7d1b44d198bb4604"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the orientation reference CS from <em>oldRef</em> to <em>newRef</em>.  <a href="classFFa3DLocation.html#a62bc549348bb43ef7d1b44d198bb4604">More...</a><br /></td></tr>
 <tr class="separator:a62bc549348bb43ef7d1b44d198bb4604"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3a4593115599e5b450739d453d29e953"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a3a4593115599e5b450739d453d29e953">set</a> (<a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a> p, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;posRelMx, <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a> r, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;rotRelMx, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;glbPos)</td></tr>
+<tr class="memdesc:a3a4593115599e5b450739d453d29e953"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the location based on the provided parameters.  <a href="classFFa3DLocation.html#a3a4593115599e5b450739d453d29e953">More...</a><br /></td></tr>
 <tr class="separator:a3a4593115599e5b450739d453d29e953"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a89b941409be435bc729c36c6471cd3fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a89b941409be435bc729c36c6471cd3fa">set</a> (<a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a> p, <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a> r, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;glbPos)</td></tr>
+<tr class="memdesc:a89b941409be435bc729c36c6471cd3fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the location based on the provided parameters.  <a href="classFFa3DLocation.html#a89b941409be435bc729c36c6471cd3fa">More...</a><br /></td></tr>
 <tr class="separator:a89b941409be435bc729c36c6471cd3fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a09ae46572d38c76236f36ca5ac76e28e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a09ae46572d38c76236f36ca5ac76e28e">setPos</a> (<a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a> p, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;cartPos)</td></tr>
+<tr class="memdesc:a09ae46572d38c76236f36ca5ac76e28e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the position in *this.  <a href="classFFa3DLocation.html#a09ae46572d38c76236f36ca5ac76e28e">More...</a><br /></td></tr>
 <tr class="separator:a09ae46572d38c76236f36ca5ac76e28e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad47b1e709df7d319d2aeb4826d35bba2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#ad47b1e709df7d319d2aeb4826d35bba2">setRot</a> (<a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a> r, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;rotMat)</td></tr>
+<tr class="memdesc:ad47b1e709df7d319d2aeb4826d35bba2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the orientation in *this.  <a href="classFFa3DLocation.html#ad47b1e709df7d319d2aeb4826d35bba2">More...</a><br /></td></tr>
 <tr class="separator:ad47b1e709df7d319d2aeb4826d35bba2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a49cbdf043ceaada312ca8495ff2647f9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a49cbdf043ceaada312ca8495ff2647f9">translation</a> () const</td></tr>
+<tr class="memdesc:a49cbdf043ceaada312ca8495ff2647f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the cartesian position of <em>*this</em>.  <a href="classFFa3DLocation.html#a49cbdf043ceaada312ca8495ff2647f9">More...</a><br /></td></tr>
 <tr class="separator:a49cbdf043ceaada312ca8495ff2647f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8bf0e8d9b9d95223be80658124ec6bcb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a8bf0e8d9b9d95223be80658124ec6bcb">direction</a> () const</td></tr>
+<tr class="memdesc:a8bf0e8d9b9d95223be80658124ec6bcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the orientation of <em>*this</em> as a rotation matrix.  <a href="classFFa3DLocation.html#a8bf0e8d9b9d95223be80658124ec6bcb">More...</a><br /></td></tr>
 <tr class="separator:a8bf0e8d9b9d95223be80658124ec6bcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad224e1bb1eb413afe43f6ad7c17189e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat34.html">FaMat34</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#ad224e1bb1eb413afe43f6ad7c17189e8">getMatrix</a> () const</td></tr>
+<tr class="memdesc:ad224e1bb1eb413afe43f6ad7c17189e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a> representation of <em>*this</em>.  <a href="classFFa3DLocation.html#ad224e1bb1eb413afe43f6ad7c17189e8">More...</a><br /></td></tr>
 <tr class="separator:ad224e1bb1eb413afe43f6ad7c17189e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82fed8d71b49dca8a2cc5a59f973b3b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat34.html">FaMat34</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a82fed8d71b49dca8a2cc5a59f973b3b3">getMatrix</a> (const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;posRelMx, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;rotRelMx) const</td></tr>
+<tr class="memdesc:a82fed8d71b49dca8a2cc5a59f973b3b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a> representation of a relative location.  <a href="classFFa3DLocation.html#a82fed8d71b49dca8a2cc5a59f973b3b3">More...</a><br /></td></tr>
 <tr class="separator:a82fed8d71b49dca8a2cc5a59f973b3b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a591676569f5e7fe7e1962cbb4ceea251"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a591676569f5e7fe7e1962cbb4ceea251">isValid</a> () const</td></tr>
+<tr class="memdesc:a591676569f5e7fe7e1962cbb4ceea251"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks that the current data represent a valid location.  <a href="classFFa3DLocation.html#a591676569f5e7fe7e1962cbb4ceea251">More...</a><br /></td></tr>
 <tr class="separator:a591676569f5e7fe7e1962cbb4ceea251"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72cff2ae910559292d655881438fc321"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a72cff2ae910559292d655881438fc321">print</a> (std::ostream &amp;s, bool includeNumericalData=true) const</td></tr>
+<tr class="memdesc:a72cff2ae910559292d655881438fc321"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the content of *this to the provided output stream.  <a href="classFFa3DLocation.html#a72cff2ae910559292d655881438fc321">More...</a><br /></td></tr>
 <tr class="separator:a72cff2ae910559292d655881438fc321"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
-Private Member Functions</h2></td></tr>
-<tr class="memitem:abf8195f1ea4ac9fe7ccf4eb0361ff3fd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#abf8195f1ea4ac9fe7ccf4eb0361ff3fd">FFaEnumMapping</a> (<a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a>)</td></tr>
-<tr class="separator:abf8195f1ea4ac9fe7ccf4eb0361ff3fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aec5bd4f1af48a42954bb42655003e6f2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#aec5bd4f1af48a42954bb42655003e6f2">FFaEnumMapping</a> (<a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a>)</td></tr>
-<tr class="separator:aec5bd4f1af48a42954bb42655003e6f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:accafd433d1c3c6b2cea516f4c51258db"><td class="memItemLeft" align="right" valign="top">PosTypeEnum&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#accafd433d1c3c6b2cea516f4c51258db">myPosTyp</a> = <a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355a03903f7abc07402382bbea9ec824a34e">CART_X_Y_Z</a></td></tr>
+<tr class="memdesc:accafd433d1c3c6b2cea516f4c51258db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current positioning type.  <a href="classFFa3DLocation.html#accafd433d1c3c6b2cea516f4c51258db">More...</a><br /></td></tr>
 <tr class="separator:accafd433d1c3c6b2cea516f4c51258db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad331f6f72ea56449faaadc476a808db8"><td class="memItemLeft" align="right" valign="top">RotTypeEnum&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#ad331f6f72ea56449faaadc476a808db8">myRotTyp</a> = <a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdda321fe20e6861abb052d2761efa0c5f72">EUL_Z_Y_X</a></td></tr>
+<tr class="memdesc:ad331f6f72ea56449faaadc476a808db8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current orientation type.  <a href="classFFa3DLocation.html#ad331f6f72ea56449faaadc476a808db8">More...</a><br /></td></tr>
 <tr class="separator:ad331f6f72ea56449faaadc476a808db8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d6f5845d615acc4273c0ed5aa85402f"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="classFaVec3.html">FaVec3</a>, 3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a2d6f5845d615acc4273c0ed5aa85402f">myL</a></td></tr>
+<tr class="memdesc:a2d6f5845d615acc4273c0ed5aa85402f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vectors with position/orientation data.  <a href="classFFa3DLocation.html#a2d6f5845d615acc4273c0ed5aa85402f">More...</a><br /></td></tr>
 <tr class="separator:a2d6f5845d615acc4273c0ed5aa85402f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea18a7afc4f6886e5f8c3df62ed625f2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#aea18a7afc4f6886e5f8c3df62ed625f2">saveNumericalData</a> = false</td></tr>
-<tr class="memdesc:aea18a7afc4f6886e5f8c3df62ed625f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">If false, only the type enums are saved.  <a href="classFFa3DLocation.html#aea18a7afc4f6886e5f8c3df62ed625f2">More...</a><br /></td></tr>
+<tr class="memdesc:aea18a7afc4f6886e5f8c3df62ed625f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">If false, only the type enums are stored.  <a href="classFFa3DLocation.html#aea18a7afc4f6886e5f8c3df62ed625f2">More...</a><br /></td></tr>
 <tr class="separator:aea18a7afc4f6886e5f8c3df62ed625f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:a8f4fb998cf5cd427084f3f12b18a9693"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#a8f4fb998cf5cd427084f3f12b18a9693">operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;m)</td></tr>
+<tr class="memdesc:a8f4fb998cf5cd427084f3f12b18a9693"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global printing operator.  <a href="classFFa3DLocation.html#a8f4fb998cf5cd427084f3f12b18a9693">More...</a><br /></td></tr>
 <tr class="separator:a8f4fb998cf5cd427084f3f12b18a9693"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abcd97b0ad44c4d538d00bc1f11403ab5"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFa3DLocation.html#abcd97b0ad44c4d538d00bc1f11403ab5">operator&gt;&gt;</a> (std::istream &amp;s, <a class="el" href="classFFa3DLocation.html">FFa3DLocation</a> &amp;m)</td></tr>
+<tr class="memdesc:abcd97b0ad44c4d538d00bc1f11403ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global reading operator.  <a href="classFFa3DLocation.html#abcd97b0ad44c4d538d00bc1f11403ab5">More...</a><br /></td></tr>
 <tr class="separator:abcd97b0ad44c4d538d00bc1f11403ab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Member Enumeration Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Class representing an object location in 3D space. This class is used to hold data describing the location (position and orientation) of an object in a Fedem model. The location can be represented in a different ways and the class also contain methods for switching the representation types. </p>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="abc84531114900594ebacb99c5dd97355"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abc84531114900594ebacb99c5dd97355">&#9670;&nbsp;</a></span>PosType</h2>
 
@@ -203,6 +224,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Enum for position representation. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="abc84531114900594ebacb99c5dd97355a03903f7abc07402382bbea9ec824a34e"></a>CART_X_Y_Z&#160;</td><td class="fielddoc"><p>Cartesian coordinates. </p>
 </td></tr>
@@ -233,6 +256,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Enum for orientation representation. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3b7426aafd4779dc5ca370a826874fdda321fe20e6861abb052d2761efa0c5f72"></a>EUL_Z_Y_X&#160;</td><td class="fielddoc"><p>Euler ZYX-angles. Supposed to be entered [ X, Y, Z]. </p>
 </td></tr>
@@ -438,7 +463,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Changes the imaginary reference CS for the translation numbers stored in this 3DLocation to <em>newRef</em> from <em>oldRef</em>. It is only a convenience method. </p>
+
+<p>Changes the position reference CS from <em>oldRef</em> to <em>newRef</em>. </p>
+<p>This is a convenience method which changes the imaginary reference coordinate system for the position values stored in <em>*this</em> to <em>newRef</em> from <em>oldRef</em>. </p>
 
 </div>
 </div>
@@ -457,7 +484,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Converts the position representation in <em>*this</em> to the provided type. </p>
+
+<p>Converts the position representation in <em>*this</em> to <em>newType</em>. </p>
 
 </div>
 </div>
@@ -486,7 +514,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Changes the imaginary reference CS for the rotation numbers stored in this 3DLocation to <em>newRef</em> from <em>oldRef</em>. It is only a convenience method. </p>
+
+<p>Changes the orientation reference CS from <em>oldRef</em> to <em>newRef</em>. </p>
+<p>This is a convenience method which changes the imaginary reference coordinate system for the orientation values stored in <em>*this</em> to <em>newRef</em> from <em>oldRef</em>. </p>
 
 </div>
 </div>
@@ -505,7 +535,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Converts the rotational representation in <em>*this</em> to the provided type. </p>
+
+<p>Converts the orientation representation in <em>*this</em> to <em>newType</em>. </p>
 
 </div>
 </div>
@@ -523,59 +554,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns the rotation of this 3DLocation as a rotation matrix. </p>
 
-</div>
-</div>
-<a id="abf8195f1ea4ac9fe7ccf4eb0361ff3fd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf8195f1ea4ac9fe7ccf4eb0361ff3fd">&#9670;&nbsp;</a></span>FFaEnumMapping() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">FFa3DLocation::FFaEnumMapping </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classFFa3DLocation.html#abc84531114900594ebacb99c5dd97355">PosType</a>&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aec5bd4f1af48a42954bb42655003e6f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aec5bd4f1af48a42954bb42655003e6f2">&#9670;&nbsp;</a></span>FFaEnumMapping() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">FFa3DLocation::FFaEnumMapping </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classFFa3DLocation.html#a3b7426aafd4779dc5ca370a826874fdd">RotType</a>&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Returns the orientation of <em>*this</em> as a rotation matrix. </p>
 
 </div>
 </div>
@@ -593,7 +573,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get a <a class="el" href="classFaMat34.html">FaMat34</a> representation of the 3DLocation. </p>
+
+<p>Returns a <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a> representation of <em>*this</em>. </p>
 
 </div>
 </div>
@@ -622,8 +603,10 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Utility method that returns a <a class="el" href="classFaMat34.html">FaMat34</a> that represents the global position of this 3DLocation data if this is placed relative to the two matrices provided.</p>
-<p>return <a class="el" href="classFaMat34.html">FaMat34</a>([rotRelMx * 3DLoc.rotation], [posRelMx * 3DLoc.pos]) </p>
+
+<p>Returns a <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a> representation of a relative location. </p>
+<p>This is a utility method returning a <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a> object that represents the global position of *this as if it was placed relative to the two matrices provided.</p>
+<p>return <a class="el" href="classFaMat34.html" title="Class for positions in 3D space.">FaMat34</a>( rotRelMx * this-&gt;<a class="el" href="classFFa3DLocation.html#a8bf0e8d9b9d95223be80658124ec6bcb" title="Returns the orientation of *this as a rotation matrix.">direction()</a>, posRelMx * this-&gt;<a class="el" href="classFFa3DLocation.html#a49cbdf043ceaada312ca8495ff2647f9" title="Returns the cartesian position of *this.">translation()</a> ) </p>
 
 </div>
 </div>
@@ -650,6 +633,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns number of numerical fields for defining the orientation. </p>
+
 </div>
 </div>
 <a id="a19ef6289322e8189b3bffe83007178ba"></a>
@@ -674,6 +659,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the positioning type. </p>
 
 </div>
 </div>
@@ -700,6 +687,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the orientation type. </p>
+
 </div>
 </div>
 <a id="a591676569f5e7fe7e1962cbb4ceea251"></a>
@@ -716,7 +705,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Check that the current data represent a valid location. </p>
+
+<p>Checks that the current data represent a valid location. </p>
 
 </div>
 </div>
@@ -812,7 +802,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Indexing operator. </p>
+<p>Indexing operator, for read access. </p>
 
 </div>
 </div>
@@ -841,6 +831,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Prints the content of *this to the provided output stream. </p>
 
 </div>
 </div>
@@ -914,7 +906,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sets this to contain the position of <em>globalPosition</em> relative to <em>posRelMx</em> stored as type <em>p</em>, and the rotation of <em>globalPosition</em> relative to <em>rotRelMx</em> stored as type <em>r</em>. </p>
+
+<p>Updates the location based on the provided parameters. </p>
+<p>This method sets <em>*this</em> to contain the position of <em>globalPosition</em> relative to <em>posRelMx</em> stored as type <em>p</em>, and the orientation of <em>globalPosition</em> relative to <em>rotRelMx</em> stored as type <em>r</em>. </p>
 
 </div>
 </div>
@@ -949,7 +943,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sets this to be positioned and rotated as the provided matrix <em>mx</em>, converting it to the provided storage types as needed. </p>
+
+<p>Updates the location based on the provided parameters. </p>
+<p>This method sets <em>*this</em> to be positioned and oriented as the provided matrix <em>mx</em>, converting it to the provided storage types <em>p</em> and <em>r</em>. </p>
 
 </div>
 </div>
@@ -978,7 +974,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sets translaton of this to the provided cartesian position <em>cartPos</em>, converting it to PosType <em>p</em> way of storing it. </p>
+
+<p>Updates the position in *this. </p>
+<p>This method sets the position in <em>*this</em> to the provided cartesian position <em>cartPos</em>, converting it to position type <em>p</em> way of storing it. </p>
 
 </div>
 </div>
@@ -1007,7 +1005,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sets rotation of this to the provided matrix rotation <em>rotMat</em>, converting it to RotType <em>r</em> way of storing it. The translation of the matrix is ignored. When needed, the current position is fetched by calling this-&gt;<a class="el" href="classFFa3DLocation.html#a49cbdf043ceaada312ca8495ff2647f9">translation()</a>. </p>
+
+<p>Updates the orientation in *this. </p>
+<p>This method sets the orientation in <em>*this</em> to the provided rotation matrix <em>rotMat</em>, converting it to orientation type <em>r</em> way of storing it. When needed, the current position is fetched by calling <a class="el" href="classFFa3DLocation.html#a49cbdf043ceaada312ca8495ff2647f9" title="Returns the cartesian position of *this.">translation()</a>. </p>
 
 </div>
 </div>
@@ -1025,7 +1025,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns the cartesian position of this 3DLocation. </p>
+
+<p>Returns the cartesian position of <em>*this</em>. </p>
 
 </div>
 </div>
@@ -1064,6 +1065,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Global printing operator. </p>
+
 </div>
 </div>
 <a id="abcd97b0ad44c4d538d00bc1f11403ab5"></a>
@@ -1100,6 +1103,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Global reading operator. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
@@ -1123,6 +1128,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Vectors with position/orientation data. </p>
+
 </div>
 </div>
 <a id="accafd433d1c3c6b2cea516f4c51258db"></a>
@@ -1144,6 +1151,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Current positioning type. </p>
 
 </div>
 </div>
@@ -1167,6 +1176,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Current orientation type. </p>
+
 </div>
 </div>
 <a id="aea18a7afc4f6886e5f8c3df62ed625f2"></a>
@@ -1189,7 +1200,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>If false, only the type enums are saved. </p>
+<p>If false, only the type enums are stored. </p>
 
 </div>
 </div>
@@ -1200,7 +1211,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

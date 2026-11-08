@@ -66,7 +66,6 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
-<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="classFFaViewItem-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">FFaViewItem Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -131,15 +130,6 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ab116dcbe447884bb2380695a0c3efff4"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaViewItem.html#ab116dcbe447884bb2380695a0c3efff4">compareID3w</a> (<a class="el" href="classFFaViewItem.html">FFaViewItem</a> *i1, <a class="el" href="classFFaViewItem.html">FFaViewItem</a> *i2)</td></tr>
 <tr class="memdesc:ab116dcbe447884bb2380695a0c3efff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Three-way lexicographical comparison of user IDs.  <a href="classFFaViewItem.html#ab116dcbe447884bb2380695a0c3efff4">More...</a><br /></td></tr>
 <tr class="separator:ab116dcbe447884bb2380695a0c3efff4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
-Static Private Member Functions</h2></td></tr>
-<tr class="memitem:a08fbcd292b38d30277dfdbc9bf8c927d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaViewItem.html#a08fbcd292b38d30277dfdbc9bf8c927d">stringCompare</a> (const std::string &amp;s1, const std::string &amp;s2)</td></tr>
-<tr class="memdesc:a08fbcd292b38d30277dfdbc9bf8c927d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Binary comparison of two strings.  <a href="classFFaViewItem.html#a08fbcd292b38d30277dfdbc9bf8c927d">More...</a><br /></td></tr>
-<tr class="separator:a08fbcd292b38d30277dfdbc9bf8c927d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac2f78cd092a7be2b732ded3294ffd139"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaViewItem.html#ac2f78cd092a7be2b732ded3294ffd139">stringCompare3w</a> (const std::string &amp;s1, const std::string &amp;s2)</td></tr>
-<tr class="memdesc:ac2f78cd092a7be2b732ded3294ffd139"><td class="mdescLeft">&#160;</td><td class="mdescRight">Three-way lexicographical comparison of two strings.  <a href="classFFaViewItem.html#ac2f78cd092a7be2b732ded3294ffd139">More...</a><br /></td></tr>
-<tr class="separator:ac2f78cd092a7be2b732ded3294ffd139"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Abstract interface class for list view items. </p>
@@ -263,7 +253,7 @@ Static Private Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Binary comparison of description strings (implementation of less). </p>
-<p>Returns true if i1's description precedes i2's. <a class="el" href="structCase.html" title="Struct with parameters to instantiate particular units tests over.">Case</a> insensitive. If strings are equal, sort on id. </p>
+<p>Returns <em>true</em> if the description <em>*i1</em> precedes that of *i2. <a class="el" href="structCase.html" title="Struct with parameters to instantiate particular units tests over.">Case</a> insensitive comparison. If the strings are equal, the ID of the two objects are compared instead. If either <em>i1</em> or <em>i2</em> is NULL, return as if the NULL-pointer is first. </p>
 
 </div>
 </div>
@@ -302,7 +292,7 @@ Static Private Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Three-way lexicographical comparison of description strings. </p>
-<p>Three-way lexicographical comparison of i1 and i2's descriptions. </p>
+<p>If either <em>i1</em> or <em>i2</em> is NULL, return as if the NULL-pointer is first. </p>
 
 </div>
 </div>
@@ -341,7 +331,7 @@ Static Private Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Binary comparison of user IDs (implementation of less). </p>
-<p>Returns true if i1's id precedes i2's. </p>
+<p>Returns <em>true</em> if the ID of <em>i1</em> precedes that of <em>i2</em>. If either <em>i1</em> or <em>i2</em> is NULL, return as if the NULL-pointer is first. </p>
 
 </div>
 </div>
@@ -380,7 +370,7 @@ Static Private Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Three-way lexicographical comparison of user IDs. </p>
-<p>Three way comparison of i1 and i2's ids. </p>
+<p>If either <em>i1</em> or <em>i2</em> is NULL, return as if the NULL-pointer is first. </p>
 
 </div>
 </div>
@@ -548,82 +538,6 @@ Static Private Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a08fbcd292b38d30277dfdbc9bf8c927d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a08fbcd292b38d30277dfdbc9bf8c927d">&#9670;&nbsp;</a></span>stringCompare()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool FFaViewItem::stringCompare </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>s1</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>s2</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Binary comparison of two strings. </p>
-
-</div>
-</div>
-<a id="ac2f78cd092a7be2b732ded3294ffd139"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac2f78cd092a7be2b732ded3294ffd139">&#9670;&nbsp;</a></span>stringCompare3w()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int FFaViewItem::stringCompare3w </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>s1</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>s2</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Three-way lexicographical comparison of two strings. </p>
-
-</div>
-</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>fedem-foundation/src/FFaLib/FFaDefinitions/<a class="el" href="FFaViewItem_8H_source.html">FFaViewItem.H</a></li>
 <li>fedem-foundation/src/FFaLib/FFaDefinitions/<a class="el" href="FFaViewItemUtils_8C.html">FFaViewItemUtils.C</a></li>
@@ -631,7 +545,7 @@ Static Private Member Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

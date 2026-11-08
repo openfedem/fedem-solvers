@@ -1,4 +1,4 @@
 <map id="FFaMathExprFactory" name="FFaMathExprFactory">
-<area shape="rect" id="node1" title=" " alt="" coords="31,95,184,121"/>
+<area shape="rect" id="node1" title="Singelton class holding all mathematical expression objects." alt="" coords="31,95,184,121"/>
 <area shape="rect" id="node2" href="$classFFaSingelton.html" title=" " alt="" coords="5,5,209,47"/>
 </map>

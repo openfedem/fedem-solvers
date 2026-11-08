@@ -1,5 +1,5 @@
 <map id="FiDeviceFunctionBase" name="FiDeviceFunctionBase">
-<area shape="rect" id="node1" title=" " alt="" coords="152,5,317,32"/>
+<area shape="rect" id="node1" title="Base class for external device functions." alt="" coords="152,5,317,32"/>
 <area shape="rect" id="node2" href="$classFiASCFile.html" title="Class representing external device functions based on ASCII files." alt="" coords="5,80,88,107"/>
 <area shape="rect" id="node3" href="$classFiCurveASCFile.html" title="ASCII file for curve plotting." alt="" coords="112,80,232,107"/>
 <area shape="rect" id="node4" href="$classFiDACFile.html" title=" " alt="" coords="257,80,341,107"/>

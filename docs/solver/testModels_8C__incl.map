@@ -2,7 +2,7 @@
 <area shape="rect" id="node1" title="Hard&#45;coded basic FE models for testing of FE part reduction." alt="" coords="1660,5,1873,47"/>
 <area shape="rect" id="node2" title=" " alt="" coords="5,102,61,129"/>
 <area shape="rect" id="node3" href="$FFaMath_8H.html" title="Various math utility functions (extension of math.h)." alt="" coords="85,102,297,129"/>
-<area shape="rect" id="node6" href="$FFaMat33_8H.html" title=" " alt="" coords="321,102,541,129"/>
+<area shape="rect" id="node6" href="$FFaMat33_8H.html" title="Point transformations in 3D space." alt="" coords="321,102,541,129"/>
 <area shape="rect" id="node9" href="$FFaCmdLineArg_8H.html" title="General command&#45;line option handler." alt="" coords="565,95,733,136"/>
 <area shape="rect" id="node16" title=" " alt="" coords="757,102,933,129"/>
 <area shape="rect" id="node17" title=" " alt="" coords="957,102,1163,129"/>

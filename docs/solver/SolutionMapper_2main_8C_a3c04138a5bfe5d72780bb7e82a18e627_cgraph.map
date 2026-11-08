@@ -16,7 +16,7 @@
 <area shape="rect" id="node15" href="$classFFrExtractor.html#ae8294c89cc1c4f99752357d5ddca287d" title="Resets the RDB to point to the first of all time steps recorded." alt="" coords="108,711,351,737"/>
 <area shape="rect" id="node16" href="$classFFrExtractor.html#a6b565b95d6d4893b05107d299502cb5e" title="Finds the first entry that matches a search criterion." alt="" coords="153,761,305,788"/>
 <area shape="rect" id="node17" href="$SolutionMapper_2main_8C.html#a888f89c503719fdbccaea53cd4f9e942" title="Searches for nodal points in a global FE model." alt="" coords="177,812,282,839"/>
-<area shape="rect" id="node18" href="$classFaMat33.html#a6d38195b91789673fb48e0b31dbdca9c" title=" " alt="" coords="155,863,304,889"/>
+<area shape="rect" id="node18" href="$classFaMat33.html#a6d38195b91789673fb48e0b31dbdca9c" title="Returns the transpose of matrix." alt="" coords="155,863,304,889"/>
 <area shape="rect" id="node19" href="$namespaceFFaTag.html#a3d2e219f4bcfd5f83fa6ceb1666c4b1f" title="Writes the file tag and checksum to the provided file." alt="" coords="176,913,283,940"/>
 <area shape="rect" id="node20" href="$SolutionMapper_2main_8C.html#a09bdfdbace076414cfe00cc91edfaa09" title="Writes the nodal mapping container to a binary file." alt="" coords="162,964,297,991"/>
 <area shape="rect" id="node21" href="$SolutionMapper_2main_8C.html#a3896d4437c4a5daddd378e5188c8684a" title="Reads an FE model from file and writes out with external node status." alt="" coords="170,1015,289,1041"/>

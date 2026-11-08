@@ -12,5 +12,5 @@
 <area shape="rect" id="node11" href="$FFaFilePath_8C.html" title="Utilities for file path handling." alt="" coords="2037,102,2238,143"/>
 <area shape="rect" id="node12" href="$FFpBatchExport_8C.html" title="Auto&#45;export of curve data for batch executions." alt="" coords="2263,102,2521,143"/>
 <area shape="rect" id="node13" href="$FFpBatchExport__F_8C.html" title="Fortran wrapper for the FFpBatchExport methods." alt="" coords="2545,102,2817,143"/>
-<area shape="rect" id="node14" href="$FiDeviceFunctionFactory_8C.html" title="External device function factory (functions from file)." alt="" coords="2842,95,3046,151"/>
+<area shape="rect" id="node14" href="$FiDeviceFunctionFactory_8C.html" title="External device function management (functions from file)." alt="" coords="2842,95,3046,151"/>
 </map>

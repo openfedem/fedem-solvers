@@ -74,6 +74,9 @@ $(function() {
 <div class="title">FFaBody.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Surface tesselation and intersection of volumetric objects.  
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;vector&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &quot;<a class="el" href="FFaTensor3_8H_source.html">FFaLib/FFaAlgebra/FFaTensor3.H</a>&quot;</code><br />
@@ -83,10 +86,10 @@ Include dependency graph for FFaBody.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="FFaBody_8H__incl.png" border="0" usemap="#afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8H" alt=""/></div>
 <map name="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8H" id="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8H">
-<area shape="rect" title=" " alt="" coords="99,5,313,47"/>
+<area shape="rect" title="Surface tesselation and intersection of volumetric objects." alt="" coords="99,5,313,47"/>
 <area shape="rect" title=" " alt="" coords="5,95,68,121"/>
 <area shape="rect" title=" " alt="" coords="93,95,151,121"/>
-<area shape="rect" href="FFaTensor3_8H.html" title=" " alt="" coords="175,95,405,121"/>
+<area shape="rect" href="FFaTensor3_8H.html" title="2nd order symmetric tensors in 3D space." alt="" coords="175,95,405,121"/>
 <area shape="rect" href="FFaVec3_8H.html" title="Point vectors in 3D space." alt="" coords="429,95,639,121"/>
 <area shape="rect" title=" " alt="" coords="262,169,318,196"/>
 <area shape="rect" title=" " alt="" coords="370,169,450,196"/>
@@ -98,10 +101,10 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="FFaBody_8H__dep__incl.png" border="0" usemap="#afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8Hdep" alt=""/></div>
 <map name="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8Hdep" id="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBody_8Hdep">
-<area shape="rect" title=" " alt="" coords="275,5,490,47"/>
-<area shape="rect" href="FFaBody_8C.html" title=" " alt="" coords="5,95,219,136"/>
+<area shape="rect" title="Surface tesselation and intersection of volumetric objects." alt="" coords="275,5,490,47"/>
+<area shape="rect" href="FFaBody_8C.html" title="Surface tesselation and intersection of volumetric objects." alt="" coords="5,95,219,136"/>
 <area shape="rect" href="FFaBodyHandler__F_8C.html" title="Fortran wrapper for the FFaBodyHandler methods." alt="" coords="243,95,522,136"/>
-<area shape="rect" href="FFaBodyParser_8C.html" title=" " alt="" coords="546,95,801,136"/>
+<area shape="rect" href="FFaBodyParser_8C.html" title="Input and output of FFaBody objects from file." alt="" coords="546,95,801,136"/>
 </map>
 </div>
 </div>
@@ -110,8 +113,10 @@ This graph shows which files directly or indirectly include this file:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaBody.html">FFaBody</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class representing the surface geometry a volumetric object.  <a href="classFFaBody.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html">FaFace</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class representing a surface segment of a <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> object.  <a href="classFaFace.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
@@ -120,7 +125,9 @@ Typedefs</h2></td></tr>
 <tr class="memdesc:ae88930a62c3c2506383bf24c544e2690"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vertex indices of an edge.  <a href="FFaBody_8H.html#ae88930a62c3c2506383bf24c544e2690">More...</a><br /></td></tr>
 <tr class="separator:ae88930a62c3c2506383bf24c544e2690"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Typedef Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Surface tesselation and intersection of volumetric objects. </p>
+</div><h2 class="groupheader">Typedef Documentation</h2>
 <a id="ae88930a62c3c2506383bf24c544e2690"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae88930a62c3c2506383bf24c544e2690">&#9670;&nbsp;</a></span>FaEdge</h2>
 
@@ -140,7 +147,7 @@ Typedefs</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

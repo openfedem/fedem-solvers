@@ -1,13 +1,14 @@
 <map id="fedem&#45;foundation/src/FiDeviceFunctions/FiDeviceFunctionFactory_F.C" name="fedem&#45;foundation/src/FiDeviceFunctions/FiDeviceFunctionFactory_F.C">
-<area shape="rect" id="node1" title="Fortran wrapper for the FiDeviceFunctionFactory methods." alt="" coords="435,5,639,61"/>
-<area shape="rect" id="node2" href="$FiDeviceFunctionFactory_8H.html" title="External device function factory (functions from file)." alt="" coords="102,109,302,151"/>
-<area shape="rect" id="node9" href="$FiDeviceFunctionBase_8H.html" title=" " alt="" coords="326,109,526,151"/>
-<area shape="rect" id="node10" href="$FFaFortran_8H.html" title="Macros to aid cross&#45;language linkage between C/C++ and Fortran." alt="" coords="551,117,744,143"/>
-<area shape="rect" id="node11" title=" " alt="" coords="769,117,835,143"/>
-<area shape="rect" id="node3" href="$FFaSingelton_8H.html" title=" " alt="" coords="5,199,148,240"/>
-<area shape="rect" id="node4" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="419,206,580,233"/>
-<area shape="rect" id="node6" title=" " alt="" coords="173,206,231,233"/>
-<area shape="rect" id="node7" title=" " alt="" coords="256,206,319,233"/>
-<area shape="rect" id="node8" title=" " alt="" coords="343,206,394,233"/>
-<area shape="rect" id="node5" title=" " alt="" coords="466,288,533,315"/>
+<area shape="rect" id="node1" title="Fortran wrapper for the FiDeviceFunctionFactory methods." alt="" coords="557,5,761,61"/>
+<area shape="rect" id="node2" href="$FiDeviceFunctionFactory_8H.html" title="External device function management (functions from file)." alt="" coords="225,109,425,151"/>
+<area shape="rect" id="node9" href="$FiDeviceFunctionBase_8H.html" title="Base class for external device functions." alt="" coords="449,109,649,151"/>
+<area shape="rect" id="node11" href="$FFaFortran_8H.html" title="Macros to aid cross&#45;language linkage between C/C++ and Fortran." alt="" coords="673,117,867,143"/>
+<area shape="rect" id="node12" title=" " alt="" coords="891,117,958,143"/>
+<area shape="rect" id="node3" href="$FFaSingelton_8H.html" title="Template for singleton classes." alt="" coords="5,199,148,240"/>
+<area shape="rect" id="node4" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="248,206,409,233"/>
+<area shape="rect" id="node6" title=" " alt="" coords="434,206,493,233"/>
+<area shape="rect" id="node7" title=" " alt="" coords="517,206,580,233"/>
+<area shape="rect" id="node8" title=" " alt="" coords="173,206,223,233"/>
+<area shape="rect" id="node5" title=" " alt="" coords="295,288,362,315"/>
+<area shape="rect" id="node10" title=" " alt="" coords="605,206,661,233"/>
 </map>

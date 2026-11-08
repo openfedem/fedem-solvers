@@ -1,13 +1,13 @@
 <map id="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFa3DLocation.H" name="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFa3DLocation.H">
-<area shape="rect" id="node1" title=" " alt="" coords="215,5,471,47"/>
-<area shape="rect" id="node2" href="$FFaVec3_8H.html" title="Point vectors in 3D space." alt="" coords="5,95,216,121"/>
-<area shape="rect" id="node5" href="$FFaEnum_8H.html" title="Enum variables with text representations." alt="" coords="241,95,445,121"/>
-<area shape="rect" id="node11" title=" " alt="" coords="469,95,525,121"/>
-<area shape="rect" id="node3" title=" " alt="" coords="96,169,176,196"/>
-<area shape="rect" id="node4" title=" " alt="" coords="9,169,71,196"/>
-<area shape="rect" id="node6" title=" " alt="" coords="201,169,263,196"/>
-<area shape="rect" id="node7" title=" " alt="" coords="287,169,347,196"/>
-<area shape="rect" id="node8" title=" " alt="" coords="372,169,439,196"/>
-<area shape="rect" id="node9" title=" " alt="" coords="463,169,529,196"/>
-<area shape="rect" id="node10" title=" " alt="" coords="553,169,615,196"/>
+<area shape="rect" id="node1" title="Representation of object locations in 3D space." alt="" coords="63,5,319,47"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,95,61,121"/>
+<area shape="rect" id="node3" href="$FFaVec3_8H.html" title="Point vectors in 3D space." alt="" coords="85,95,296,121"/>
+<area shape="rect" id="node6" href="$FFaEnum_8H.html" title="Enum variables with text representations." alt="" coords="321,95,525,121"/>
+<area shape="rect" id="node4" title=" " alt="" coords="176,169,256,196"/>
+<area shape="rect" id="node5" title=" " alt="" coords="89,169,151,196"/>
+<area shape="rect" id="node7" title=" " alt="" coords="281,169,343,196"/>
+<area shape="rect" id="node8" title=" " alt="" coords="367,169,427,196"/>
+<area shape="rect" id="node9" title=" " alt="" coords="452,169,519,196"/>
+<area shape="rect" id="node10" title=" " alt="" coords="543,169,609,196"/>
+<area shape="rect" id="node11" title=" " alt="" coords="633,169,695,196"/>
 </map>

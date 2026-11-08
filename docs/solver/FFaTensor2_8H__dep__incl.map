@@ -1,9 +1,9 @@
 <map id="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaTensor2.H" name="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaTensor2.H">
-<area shape="rect" id="node1" title=" " alt="" coords="596,5,829,47"/>
-<area shape="rect" id="node2" href="$FFrReadOpImpl_8C.html" title=" " alt="" coords="5,102,188,143"/>
-<area shape="rect" id="node3" href="$FFaTensor1_8C.html" title=" " alt="" coords="213,102,445,143"/>
-<area shape="rect" id="node4" href="$FFaTensor2_8C.html" title=" " alt="" coords="469,102,701,143"/>
-<area shape="rect" id="node5" href="$FFaTensor3_8C.html" title=" " alt="" coords="725,102,957,143"/>
+<area shape="rect" id="node1" title="2nd order symmetric tensors in 2D space." alt="" coords="596,5,829,47"/>
+<area shape="rect" id="node2" href="$FFrReadOpImpl_8C.html" title="Implementation of read operations for different variable types." alt="" coords="5,102,188,143"/>
+<area shape="rect" id="node3" href="$FFaTensor1_8C.html" title="2nd order symmetric tensors in 1D space." alt="" coords="213,102,445,143"/>
+<area shape="rect" id="node4" href="$FFaTensor2_8C.html" title="2nd order symmetric tensors in 2D space." alt="" coords="469,102,701,143"/>
+<area shape="rect" id="node5" href="$FFaTensor3_8C.html" title="2nd order symmetric tensors in 3D space." alt="" coords="725,102,957,143"/>
 <area shape="rect" id="node6" href="$FFaBasicOperations_8C.html" title="Implementation of operations for the basic algebra types." alt="" coords="981,95,1148,151"/>
 <area shape="rect" id="node7" href="$FFaOpUtils_8H.html" title="Utilities for accessing unary operations." alt="" coords="1173,95,1335,151"/>
 <area shape="rect" id="node8" href="$FFaOpUtils_8C.html" title="Utilities for accessing unary operations." alt="" coords="1078,199,1241,255"/>

@@ -74,13 +74,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Class for point transformations in 3D space.  
+ <a href="classFaMat33.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFaMat33_8H_source.html">FFaMat33.H</a>&gt;</code></p>
 <div class="dynheader">
 Collaboration diagram for FaMat33:</div>
 <div class="dyncontent">
 <div class="center"><img src="classFaMat33__coll__graph.png" border="0" usemap="#aFaMat33_coll__map" alt="Collaboration graph"/></div>
 <map name="aFaMat33_coll__map" id="aFaMat33_coll__map">
-<area shape="rect" title=" " alt="" coords="5,95,83,121"/>
+<area shape="rect" title="Class for point transformations in 3D space." alt="" coords="5,95,83,121"/>
 <area shape="rect" href="classFaVec3.html" title="Class for point vectors in 3D space." alt="" coords="11,5,77,32"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
@@ -88,106 +91,152 @@ Collaboration diagram for FaMat33:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a76d525e46e29161f31ef42a5ebb3c484"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a76d525e46e29161f31ef42a5ebb3c484">FaMat33</a> ()</td></tr>
+<tr class="memdesc:a76d525e46e29161f31ef42a5ebb3c484"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor creating an identity matrix.  <a href="classFaMat33.html#a76d525e46e29161f31ef42a5ebb3c484">More...</a><br /></td></tr>
 <tr class="separator:a76d525e46e29161f31ef42a5ebb3c484"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0498021cfe24be23255ac15bb89456b0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a0498021cfe24be23255ac15bb89456b0">FaMat33</a> (const float *mat)</td></tr>
+<tr class="memdesc:a0498021cfe24be23255ac15bb89456b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a matrix from a float array.  <a href="classFaMat33.html#a0498021cfe24be23255ac15bb89456b0">More...</a><br /></td></tr>
 <tr class="separator:a0498021cfe24be23255ac15bb89456b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adf96ecbada8d6f2fee279d1035098168"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#adf96ecbada8d6f2fee279d1035098168">FaMat33</a> (const double *mat)</td></tr>
+<tr class="memdesc:adf96ecbada8d6f2fee279d1035098168"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a matrix from a double array.  <a href="classFaMat33.html#adf96ecbada8d6f2fee279d1035098168">More...</a><br /></td></tr>
 <tr class="separator:adf96ecbada8d6f2fee279d1035098168"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a259e8c4087ec3580bac79dbed11883ff"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a259e8c4087ec3580bac79dbed11883ff">FaMat33</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v0, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2)</td></tr>
+<tr class="memdesc:a259e8c4087ec3580bac79dbed11883ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a matrix from 3 column vectors.  <a href="classFaMat33.html#a259e8c4087ec3580bac79dbed11883ff">More...</a><br /></td></tr>
 <tr class="separator:a259e8c4087ec3580bac79dbed11883ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adaad0af31b44519ff9cca452a0e9ace7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#adaad0af31b44519ff9cca452a0e9ace7">FaMat33</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
-<tr class="separator:adaad0af31b44519ff9cca452a0e9ace7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a55058961c81b25d1fcc7cec88af6640d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a55058961c81b25d1fcc7cec88af6640d">operator=</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
-<tr class="separator:a55058961c81b25d1fcc7cec88af6640d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee02997fbd63e8fdac25698b47c40edb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#aee02997fbd63e8fdac25698b47c40edb">operator+=</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
+<tr class="memdesc:aee02997fbd63e8fdac25698b47c40edb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Addition operator.  <a href="classFaMat33.html#aee02997fbd63e8fdac25698b47c40edb">More...</a><br /></td></tr>
 <tr class="separator:aee02997fbd63e8fdac25698b47c40edb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5c3321bf4a9e9fdd419be3497478ab75"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a5c3321bf4a9e9fdd419be3497478ab75">operator-=</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
+<tr class="memdesc:a5c3321bf4a9e9fdd419be3497478ab75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtraction operator.  <a href="classFaMat33.html#a5c3321bf4a9e9fdd419be3497478ab75">More...</a><br /></td></tr>
 <tr class="separator:a5c3321bf4a9e9fdd419be3497478ab75"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8a3c9694b4be90e487d76b718b0d8182"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a8a3c9694b4be90e487d76b718b0d8182">operator*=</a> (double d)</td></tr>
+<tr class="memdesc:a8a3c9694b4be90e487d76b718b0d8182"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator (multiplication by a scalar).  <a href="classFaMat33.html#a8a3c9694b4be90e487d76b718b0d8182">More...</a><br /></td></tr>
 <tr class="separator:a8a3c9694b4be90e487d76b718b0d8182"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6c0ad115a4bc4ba73ec07cbf4fb33f47"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a6c0ad115a4bc4ba73ec07cbf4fb33f47">operator/=</a> (double d)</td></tr>
+<tr class="memdesc:a6c0ad115a4bc4ba73ec07cbf4fb33f47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator (division by a scalar).  <a href="classFaMat33.html#a6c0ad115a4bc4ba73ec07cbf4fb33f47">More...</a><br /></td></tr>
 <tr class="separator:a6c0ad115a4bc4ba73ec07cbf4fb33f47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a32557488ada71a1bb0f712c4cda3c457"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a32557488ada71a1bb0f712c4cda3c457">operator[]</a> (int i) const</td></tr>
+<tr class="memdesc:a32557488ada71a1bb0f712c4cda3c457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero-based indexing operator accessing a matrix column (read only).  <a href="classFaMat33.html#a32557488ada71a1bb0f712c4cda3c457">More...</a><br /></td></tr>
 <tr class="separator:a32557488ada71a1bb0f712c4cda3c457"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4350af13b6d24d9edc70a25ce332f54a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a4350af13b6d24d9edc70a25ce332f54a">operator[]</a> (int i)</td></tr>
+<tr class="memdesc:a4350af13b6d24d9edc70a25ce332f54a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero-based indexing operator accessing a column (for update).  <a href="classFaMat33.html#a4350af13b6d24d9edc70a25ce332f54a">More...</a><br /></td></tr>
 <tr class="separator:a4350af13b6d24d9edc70a25ce332f54a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d42224a8b7bd07d833304f6b4e3abe4"><td class="memItemLeft" align="right" valign="top">const double &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a4d42224a8b7bd07d833304f6b4e3abe4">operator()</a> (int i, int j) const</td></tr>
+<tr class="memdesc:a4d42224a8b7bd07d833304f6b4e3abe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">One-based indexing operator accessing a matrix element (read only).  <a href="classFaMat33.html#a4d42224a8b7bd07d833304f6b4e3abe4">More...</a><br /></td></tr>
 <tr class="separator:a4d42224a8b7bd07d833304f6b4e3abe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac4f3569120f7c6d22e2fff66105ee03a"><td class="memItemLeft" align="right" valign="top">double &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ac4f3569120f7c6d22e2fff66105ee03a">operator()</a> (int i, int j)</td></tr>
+<tr class="memdesc:ac4f3569120f7c6d22e2fff66105ee03a"><td class="mdescLeft">&#160;</td><td class="mdescRight">One-based indexing operator accessing an element (for update).  <a href="classFaMat33.html#ac4f3569120f7c6d22e2fff66105ee03a">More...</a><br /></td></tr>
 <tr class="separator:ac4f3569120f7c6d22e2fff66105ee03a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8240e9729f402db6b2ead9408dd53f07"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a8240e9729f402db6b2ead9408dd53f07">inverse</a> (double eps=1.0e-16) const</td></tr>
+<tr class="memdesc:a8240e9729f402db6b2ead9408dd53f07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the inverse of the matrix.  <a href="classFaMat33.html#a8240e9729f402db6b2ead9408dd53f07">More...</a><br /></td></tr>
 <tr class="separator:a8240e9729f402db6b2ead9408dd53f07"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a65702332a4aebba46a93e087bd73e604"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a65702332a4aebba46a93e087bd73e604">setIdentity</a> ()</td></tr>
+<tr class="memdesc:a65702332a4aebba46a93e087bd73e604"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the matrix to the identity matrix.  <a href="classFaMat33.html#a65702332a4aebba46a93e087bd73e604">More...</a><br /></td></tr>
 <tr class="separator:a65702332a4aebba46a93e087bd73e604"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d38195b91789673fb48e0b31dbdca9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a6d38195b91789673fb48e0b31dbdca9c">transpose</a> () const</td></tr>
+<tr class="memdesc:a6d38195b91789673fb48e0b31dbdca9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the transpose of matrix.  <a href="classFaMat33.html#a6d38195b91789673fb48e0b31dbdca9c">More...</a><br /></td></tr>
 <tr class="separator:a6d38195b91789673fb48e0b31dbdca9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a819c4c8a0d818114569a49de3c02bbcb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a819c4c8a0d818114569a49de3c02bbcb">shift</a> (int delta)</td></tr>
+<tr class="memdesc:a819c4c8a0d818114569a49de3c02bbcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a cyclic permutation of the matrix columns.  <a href="classFaMat33.html#a819c4c8a0d818114569a49de3c02bbcb">More...</a><br /></td></tr>
 <tr class="separator:a819c4c8a0d818114569a49de3c02bbcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3eb4e078b2cab6e0bcc85289db4e82bf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a3eb4e078b2cab6e0bcc85289db4e82bf">isCoincident</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m, double tolerance=1.0e-10) const</td></tr>
+<tr class="memdesc:a3eb4e078b2cab6e0bcc85289db4e82bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <em>true</em> if the matrix <em>m</em> equals <em>*this</em> within the given <em>tolerance</em>.  <a href="classFaMat33.html#a3eb4e078b2cab6e0bcc85289db4e82bf">More...</a><br /></td></tr>
 <tr class="separator:a3eb4e078b2cab6e0bcc85289db4e82bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a059bf5e20dd103a130a00e79df6a3cfe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a059bf5e20dd103a130a00e79df6a3cfe">makeGlobalizedCS</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1)</td></tr>
+<tr class="memdesc:a059bf5e20dd103a130a00e79df6a3cfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a globalized coordinate system from an X-axis vector.  <a href="classFaMat33.html#a059bf5e20dd103a130a00e79df6a3cfe">More...</a><br /></td></tr>
 <tr class="separator:a059bf5e20dd103a130a00e79df6a3cfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a84b566894803ee0870eb567f8ca0c280"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a84b566894803ee0870eb567f8ca0c280">makeGlobalizedCS</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2)</td></tr>
+<tr class="memdesc:a84b566894803ee0870eb567f8ca0c280"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a globalized coordinate system from two in-plane vectors.  <a href="classFaMat33.html#a84b566894803ee0870eb567f8ca0c280">More...</a><br /></td></tr>
 <tr class="separator:a84b566894803ee0870eb567f8ca0c280"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a89976f8b4bddfe5faf8efc2d5fade1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a1a89976f8b4bddfe5faf8efc2d5fade1">makeGlobalizedCS</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v0, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2)</td></tr>
+<tr class="memdesc:a1a89976f8b4bddfe5faf8efc2d5fade1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a globalized coordinate system from three vectors.  <a href="classFaMat33.html#a1a89976f8b4bddfe5faf8efc2d5fade1">More...</a><br /></td></tr>
 <tr class="separator:a1a89976f8b4bddfe5faf8efc2d5fade1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8a5c41dc2f264e75174fdfc1585d4db9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a8a5c41dc2f264e75174fdfc1585d4db9">makeGlobalizedCS</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v3, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v4)</td></tr>
+<tr class="memdesc:a8a5c41dc2f264e75174fdfc1585d4db9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a globalized coordinate system from four vectors.  <a href="classFaMat33.html#a8a5c41dc2f264e75174fdfc1585d4db9">More...</a><br /></td></tr>
 <tr class="separator:a8a5c41dc2f264e75174fdfc1585d4db9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3aefcea08ef7e04b840093528a975d11"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a3aefcea08ef7e04b840093528a975d11">eulerRotateZYX</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;angles)</td></tr>
+<tr class="memdesc:a3aefcea08ef7e04b840093528a975d11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute an incremental rotation tensor from the given Euler angles.  <a href="classFaMat33.html#a3aefcea08ef7e04b840093528a975d11">More...</a><br /></td></tr>
 <tr class="separator:a3aefcea08ef7e04b840093528a975d11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a683ebca117b729bf3368697e6a205b97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a683ebca117b729bf3368697e6a205b97">incRotate</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;angles)</td></tr>
+<tr class="memdesc:a683ebca117b729bf3368697e6a205b97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes an incremental rotation tensor from the given <em>angles</em>.  <a href="classFaMat33.html#a683ebca117b729bf3368697e6a205b97">More...</a><br /></td></tr>
 <tr class="separator:a683ebca117b729bf3368697e6a205b97"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26fb830af7b59538611d2ed215598b3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a26fb830af7b59538611d2ed215598b3b">getEulerZYX</a> () const</td></tr>
+<tr class="memdesc:a26fb830af7b59538611d2ed215598b3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the Euler angles corresponding to an incremental rotation.  <a href="classFaMat33.html#a26fb830af7b59538611d2ed215598b3b">More...</a><br /></td></tr>
 <tr class="separator:a26fb830af7b59538611d2ed215598b3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab5560c2d6420c2d53b42f83ab7cb02b6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ab5560c2d6420c2d53b42f83ab7cb02b6">getRotation</a> () const</td></tr>
+<tr class="memdesc:ab5560c2d6420c2d53b42f83ab7cb02b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the angles corresponding to an incremental rotation.  <a href="classFaMat33.html#ab5560c2d6420c2d53b42f83ab7cb02b6">More...</a><br /></td></tr>
 <tr class="separator:ab5560c2d6420c2d53b42f83ab7cb02b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:aa3bfe4c21097f1a161a4a85a63d0dff6"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#aa3bfe4c21097f1a161a4a85a63d0dff6">makeZrotation</a> (double angle)</td></tr>
+<tr class="memdesc:aa3bfe4c21097f1a161a4a85a63d0dff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the matrix representing a rotation about the Z-axis.  <a href="classFaMat33.html#aa3bfe4c21097f1a161a4a85a63d0dff6">More...</a><br /></td></tr>
 <tr class="separator:aa3bfe4c21097f1a161a4a85a63d0dff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae2ee7003143a2428f63337de6b1a829b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ae2ee7003143a2428f63337de6b1a829b">makeYrotation</a> (double angle)</td></tr>
+<tr class="memdesc:ae2ee7003143a2428f63337de6b1a829b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the matrix representing a rotation about the Y-axis.  <a href="classFaMat33.html#ae2ee7003143a2428f63337de6b1a829b">More...</a><br /></td></tr>
 <tr class="separator:ae2ee7003143a2428f63337de6b1a829b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3425fab6487f4ff6b7eeb8ed54139f10"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a3425fab6487f4ff6b7eeb8ed54139f10">makeXrotation</a> (double angle)</td></tr>
+<tr class="memdesc:a3425fab6487f4ff6b7eeb8ed54139f10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the matrix representing a rotation about the X-axis.  <a href="classFaMat33.html#a3425fab6487f4ff6b7eeb8ed54139f10">More...</a><br /></td></tr>
 <tr class="separator:a3425fab6487f4ff6b7eeb8ed54139f10"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:ad5352ef41a3176917ac6a93429c0f5c8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ad5352ef41a3176917ac6a93429c0f5c8">v</a> [3]</td></tr>
+<tr class="memdesc:ad5352ef41a3176917ac6a93429c0f5c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Columns of the 3&times;3 matrix.  <a href="classFaMat33.html#ad5352ef41a3176917ac6a93429c0f5c8">More...</a><br /></td></tr>
 <tr class="separator:ad5352ef41a3176917ac6a93429c0f5c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:a5099648eaa1bf0252fa37a2af3324bbc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a5099648eaa1bf0252fa37a2af3324bbc">operator-</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a)</td></tr>
+<tr class="memdesc:a5099648eaa1bf0252fa37a2af3324bbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unary negation operator.  <a href="classFaMat33.html#a5099648eaa1bf0252fa37a2af3324bbc">More...</a><br /></td></tr>
 <tr class="separator:a5099648eaa1bf0252fa37a2af3324bbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb485bf4664b1d35fbe0610c1067c067"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#afb485bf4664b1d35fbe0610c1067c067">operator+</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:afb485bf4664b1d35fbe0610c1067c067"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global addition operator.  <a href="classFaMat33.html#afb485bf4664b1d35fbe0610c1067c067">More...</a><br /></td></tr>
 <tr class="separator:afb485bf4664b1d35fbe0610c1067c067"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad104684c3fb156aed4a6925d7b13cb99"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ad104684c3fb156aed4a6925d7b13cb99">operator-</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:ad104684c3fb156aed4a6925d7b13cb99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global subtraction operator.  <a href="classFaMat33.html#ad104684c3fb156aed4a6925d7b13cb99">More...</a><br /></td></tr>
 <tr class="separator:ad104684c3fb156aed4a6925d7b13cb99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a28faa5234e5e3cbc95f5608ef3c899e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a28faa5234e5e3cbc95f5608ef3c899e9">operator*</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:a28faa5234e5e3cbc95f5608ef3c899e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of two matrices.  <a href="classFaMat33.html#a28faa5234e5e3cbc95f5608ef3c899e9">More...</a><br /></td></tr>
 <tr class="separator:a28faa5234e5e3cbc95f5608ef3c899e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab7778159a56fa06bc4aa3384fb5bb98d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ab7778159a56fa06bc4aa3384fb5bb98d">operator*</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, double d)</td></tr>
+<tr class="memdesc:ab7778159a56fa06bc4aa3384fb5bb98d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, multiplication of a matrix and a scalar.  <a href="classFaMat33.html#ab7778159a56fa06bc4aa3384fb5bb98d">More...</a><br /></td></tr>
 <tr class="separator:ab7778159a56fa06bc4aa3384fb5bb98d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4aa3d2a4ec56c02c41b76d858b16c088"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a4aa3d2a4ec56c02c41b76d858b16c088">operator*</a> (double d, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a)</td></tr>
+<tr class="memdesc:a4aa3d2a4ec56c02c41b76d858b16c088"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, multiplication of a scalar and a matrix.  <a href="classFaMat33.html#a4aa3d2a4ec56c02c41b76d858b16c088">More...</a><br /></td></tr>
 <tr class="separator:a4aa3d2a4ec56c02c41b76d858b16c088"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3556a74f33c0c8401589854df44d01ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a3556a74f33c0c8401589854df44d01ff">operator*</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;b)</td></tr>
+<tr class="memdesc:a3556a74f33c0c8401589854df44d01ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a matrix and a point vector.  <a href="classFaMat33.html#a3556a74f33c0c8401589854df44d01ff">More...</a><br /></td></tr>
 <tr class="separator:a3556a74f33c0c8401589854df44d01ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae678a55c3479fa5700eb02e3c073a48c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ae678a55c3479fa5700eb02e3c073a48c">operator*</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:ae678a55c3479fa5700eb02e3c073a48c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a point vector and matrix.  <a href="classFaMat33.html#ae678a55c3479fa5700eb02e3c073a48c">More...</a><br /></td></tr>
 <tr class="separator:ae678a55c3479fa5700eb02e3c073a48c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab2a45e7a56b49ad2dcef583699e00cdd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaMat33.html">FaMat33</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ab2a45e7a56b49ad2dcef583699e00cdd">operator/</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, double d)</td></tr>
+<tr class="memdesc:ab2a45e7a56b49ad2dcef583699e00cdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, division by a scalar.  <a href="classFaMat33.html#ab2a45e7a56b49ad2dcef583699e00cdd">More...</a><br /></td></tr>
 <tr class="separator:ab2a45e7a56b49ad2dcef583699e00cdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa380c1935cb662a1a3289201a19176c2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#aa380c1935cb662a1a3289201a19176c2">operator==</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:aa380c1935cb662a1a3289201a19176c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality operator.  <a href="classFaMat33.html#aa380c1935cb662a1a3289201a19176c2">More...</a><br /></td></tr>
 <tr class="separator:aa380c1935cb662a1a3289201a19176c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab878ace669befc75a44e906953ca94c4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#ab878ace669befc75a44e906953ca94c4">operator!=</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;a, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;b)</td></tr>
+<tr class="memdesc:ab878ace669befc75a44e906953ca94c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inequality operator.  <a href="classFaMat33.html#ab878ace669befc75a44e906953ca94c4">More...</a><br /></td></tr>
 <tr class="separator:ab878ace669befc75a44e906953ca94c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a525029ea33b81a8ec5b4a744fb055d"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#a1a525029ea33b81a8ec5b4a744fb055d">operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
+<tr class="memdesc:a1a525029ea33b81a8ec5b4a744fb055d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Printing operator.  <a href="classFaMat33.html#a1a525029ea33b81a8ec5b4a744fb055d">More...</a><br /></td></tr>
 <tr class="separator:a1a525029ea33b81a8ec5b4a744fb055d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af32f45a5983b2644764493875d94fcb5"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaMat33.html#af32f45a5983b2644764493875d94fcb5">operator&gt;&gt;</a> (std::istream &amp;s, <a class="el" href="classFaMat33.html">FaMat33</a> &amp;m)</td></tr>
+<tr class="memdesc:af32f45a5983b2644764493875d94fcb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reading operator.  <a href="classFaMat33.html#af32f45a5983b2644764493875d94fcb5">More...</a><br /></td></tr>
 <tr class="separator:af32f45a5983b2644764493875d94fcb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Class for point transformations in 3D space. </p>
+<p>This class is a 3&times;3 matrix representing the coordinate system axes or a transformation of 3D point vectors. The class is equipped with many convenience methods for the most common operations on such objects.</p>
+<p>Matrix layout: </p><div class="fragment"><div class="line">[0][0]  [1][0]  [2][0]</div>
+<div class="line"> </div>
+<div class="line">[0][1]  [1][1]  [2][1]</div>
+<div class="line"> </div>
+<div class="line">[0][2]  [1][2]  [2][2]</div>
+</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a76d525e46e29161f31ef42a5ebb3c484"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a76d525e46e29161f31ef42a5ebb3c484">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a76d525e46e29161f31ef42a5ebb3c484">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -209,10 +258,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Default constructor creating an identity matrix. </p>
+
 </div>
 </div>
 <a id="a0498021cfe24be23255ac15bb89456b0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0498021cfe24be23255ac15bb89456b0">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0498021cfe24be23255ac15bb89456b0">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -226,15 +277,13 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Matrix layout :</p>
-<p>[0][0] [1][0] [2][0]</p>
-<p>[0][1] [1][1] [2][1]</p>
-<p>[0][2] [1][2] [2][2] </p>
+
+<p>Constructor creating a matrix from a float array. </p>
 
 </div>
 </div>
 <a id="adf96ecbada8d6f2fee279d1035098168"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adf96ecbada8d6f2fee279d1035098168">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#adf96ecbada8d6f2fee279d1035098168">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -249,10 +298,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Constructor creating a matrix from a double array. </p>
+
 </div>
 </div>
 <a id="a259e8c4087ec3580bac79dbed11883ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a259e8c4087ec3580bac79dbed11883ff">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a259e8c4087ec3580bac79dbed11883ff">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -283,31 +334,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="adaad0af31b44519ff9cca452a0e9ace7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adaad0af31b44519ff9cca452a0e9ace7">&#9670;&nbsp;</a></span>FaMat33() <span class="overload">[5/5]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">FaMat33::FaMat33 </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Constructor creating a matrix from 3 column vectors. </p>
 
 </div>
 </div>
@@ -327,6 +354,7 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
 <p>Compute an incremental rotation tensor from the given Euler angles. </p>
 
 </div>
@@ -345,7 +373,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Return the Euler angles corresponding to an incremental rotation. </p>
+
+<p>Returns the Euler angles corresponding to an incremental rotation. </p>
 
 </div>
 </div>
@@ -363,7 +392,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Return the rotation angles corresponding to an incremental rotation. This function is equivalent to the Fortran subroutine mat_to_vec in module rotationModule (vpmUtilitiesF90). </p>
+
+<p>Returns the angles corresponding to an incremental rotation. </p>
+<p>This function is equivalent to the Fortran subroutine <a class="el" href="namespacerotationmodule.html#ae28d4515640d8f8fecd45c0e256f91b8" title="Computes the rotation vector from a rotation tensor.">rotationmodule::mat_to_vec</a> in the module <a class="el" href="namespacerotationmodule.html">rotationmodule</a> (see the <a class="el" href="dir_56a45ef75e474600b1b74075dc98613a.html">src/vpmUtilities</a> directory). </p>
 
 </div>
 </div>
@@ -382,7 +413,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Compute an incremental rotation tensor from the given rotation angles via a quaternion representation of the rotation. This function is equivalent to subroutine vec_to_mat in the Fortran module rotationModule (vpmUtilitiesF90). The angles provided are those related to a Rodrigues parameterization. Rotation axis, with length equal to the angle to rotate about that axis. </p>
+
+<p>Computes an incremental rotation tensor from the given <em>angles</em>. </p>
+<p>The incremental rotation tensor is computed from the rotation angles using a quaternion representation of the rotation. This function is equivalent to the Fortran subroutine <a class="el" href="namespacerotationmodule.html#acb475da74e6c0330e956454b7fd95ea2" title="Computes the rotation tensor from a rotation vector.">rotationmodule::vec_to_mat</a> in the module <a class="el" href="namespacerotationmodule.html">rotationmodule</a> (see the <a class="el" href="dir_56a45ef75e474600b1b74075dc98613a.html">src/vpmUtilities</a> directory). The <em>angles</em> provided are those related to a Rodrigues parameterization. Rotation axis, with length equal to the angle to rotate about that axis. </p>
 
 </div>
 </div>
@@ -402,6 +435,14 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Returns the inverse of the matrix. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">eps</td><td>Zero tolerance for the matrix determinant </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a3eb4e078b2cab6e0bcc85289db4e82bf"></a>
@@ -414,7 +455,7 @@ Friends</h2></td></tr>
           <td class="memname">bool FaMat33::isCoincident </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em>, </td>
+          <td class="paramname"><em>oMat</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -429,6 +470,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Returns <em>true</em> if the matrix <em>m</em> equals <em>*this</em> within the given <em>tolerance</em>. </p>
+<p>The two matrices are considered identical if their respecive column vectors are parallel and not in the opposite direction. </p>
 
 </div>
 </div>
@@ -464,6 +508,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Computes a globalized coordinate system from three vectors. </p>
+
 </div>
 </div>
 <a id="a059bf5e20dd103a130a00e79df6a3cfe"></a>
@@ -481,6 +527,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Computes a globalized coordinate system from an X-axis vector. </p>
 <p>Compute a globalized coordinate system where the X-axis is parallel to the given vector v1, and the two other axes are as close as possible to the corresponding global coordinate axes. </p>
 
 </div>
@@ -510,6 +558,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Computes a globalized coordinate system from two in-plane vectors. </p>
 <p>Compute a globalized coordinate system in the plane defined by the two given vectors v1 and v2, such that the local Z-axis is parallell to the normal vector of the plane, and the two other axes are as close as possible to the corresponding global coordinate axes. </p>
 
 </div>
@@ -552,6 +602,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Computes a globalized coordinate system from four vectors. </p>
+
 </div>
 </div>
 <a id="a3425fab6487f4ff6b7eeb8ed54139f10"></a>
@@ -577,6 +629,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the matrix representing a rotation about the X-axis. </p>
 
 </div>
 </div>
@@ -604,6 +658,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the matrix representing a rotation about the Y-axis. </p>
+
 </div>
 </div>
 <a id="aa3bfe4c21097f1a161a4a85a63d0dff6"></a>
@@ -629,6 +685,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the matrix representing a rotation about the Z-axis. </p>
 
 </div>
 </div>
@@ -666,6 +724,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>One-based indexing operator accessing an element (for update). </p>
+
 </div>
 </div>
 <a id="a4d42224a8b7bd07d833304f6b4e3abe4"></a>
@@ -702,6 +762,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>One-based indexing operator accessing a matrix element (read only). </p>
+
 </div>
 </div>
 <a id="a8a3c9694b4be90e487d76b718b0d8182"></a>
@@ -719,6 +781,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Scaling operator (multiplication by a scalar). </p>
 
 </div>
 </div>
@@ -738,6 +802,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Addition operator. </p>
+
 </div>
 </div>
 <a id="a5c3321bf4a9e9fdd419be3497478ab75"></a>
@@ -755,6 +821,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Subtraction operator. </p>
 
 </div>
 </div>
@@ -774,23 +842,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a55058961c81b25d1fcc7cec88af6640d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a55058961c81b25d1fcc7cec88af6640d">&#9670;&nbsp;</a></span>operator=()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classFaMat33.html">FaMat33</a> &amp; FaMat33::operator= </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
+<p>Scaling operator (division by a scalar). </p>
 
 </div>
 </div>
@@ -818,6 +870,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Zero-based indexing operator accessing a column (for update). </p>
+
 </div>
 </div>
 <a id="a32557488ada71a1bb0f712c4cda3c457"></a>
@@ -844,6 +898,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Zero-based indexing operator accessing a matrix column (read only). </p>
+
 </div>
 </div>
 <a id="a65702332a4aebba46a93e087bd73e604"></a>
@@ -860,6 +916,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Initializes the matrix to the identity matrix. </p>
 
 </div>
 </div>
@@ -879,6 +937,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Performs a cyclic permutation of the matrix columns. </p>
+
 </div>
 </div>
 <a id="a6d38195b91789673fb48e0b31dbdca9c"></a>
@@ -895,6 +955,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Returns the transpose of matrix. </p>
 
 </div>
 </div>
@@ -933,6 +995,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Inequality operator. </p>
+
 </div>
 </div>
 <a id="a28faa5234e5e3cbc95f5608ef3c899e9"></a>
@@ -968,6 +1032,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Multiplication of two matrices. </p>
 
 </div>
 </div>
@@ -1005,6 +1071,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Multiplication of a matrix and a point vector. </p>
+
 </div>
 </div>
 <a id="ab7778159a56fa06bc4aa3384fb5bb98d"></a>
@@ -1040,6 +1108,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, multiplication of a matrix and a scalar. </p>
 
 </div>
 </div>
@@ -1077,6 +1147,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Multiplication of a point vector and matrix. </p>
+
 </div>
 </div>
 <a id="a4aa3d2a4ec56c02c41b76d858b16c088"></a>
@@ -1112,6 +1184,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, multiplication of a scalar and a matrix. </p>
 
 </div>
 </div>
@@ -1149,6 +1223,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Global addition operator. </p>
+
 </div>
 </div>
 <a id="a5099648eaa1bf0252fa37a2af3324bbc"></a>
@@ -1174,6 +1250,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Unary negation operator. </p>
 
 </div>
 </div>
@@ -1211,6 +1289,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Global subtraction operator. </p>
+
 </div>
 </div>
 <a id="ab2a45e7a56b49ad2dcef583699e00cdd"></a>
@@ -1246,6 +1326,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, division by a scalar. </p>
 
 </div>
 </div>
@@ -1283,6 +1365,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Printing operator. </p>
+
 </div>
 </div>
 <a id="aa380c1935cb662a1a3289201a19176c2"></a>
@@ -1318,6 +1402,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Equality operator. </p>
 
 </div>
 </div>
@@ -1355,6 +1441,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Reading operator. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
@@ -1378,6 +1466,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Columns of the 3&times;3 matrix. </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -1387,7 +1477,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

@@ -1,4 +1,4 @@
 <map id="FFrFieldEntryBase" name="FFrFieldEntryBase">
-<area shape="rect" id="node1" title=" " alt="" coords="5,81,144,108"/>
-<area shape="rect" id="node2" href="$classFFrEntryBase.html" title=" " alt="" coords="21,5,129,32"/>
+<area shape="rect" id="node1" title="Generic base class for non&#45;leaf result file entries." alt="" coords="5,81,144,108"/>
+<area shape="rect" id="node2" href="$classFFrEntryBase.html" title="Base class for result file entries." alt="" coords="21,5,129,32"/>
 </map>

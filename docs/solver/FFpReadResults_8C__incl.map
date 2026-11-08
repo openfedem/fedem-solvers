@@ -16,11 +16,11 @@
 <area shape="rect" id="node13" title=" " alt="" coords="1302,445,1367,471"/>
 <area shape="rect" id="node14" title=" " alt="" coords="1508,445,1569,471"/>
 <area shape="rect" id="node15" title=" " alt="" coords="1155,445,1235,471"/>
-<area shape="rect" id="node18" href="$FFrVariable_8H.html" title=" " alt="" coords="1429,273,1581,300"/>
+<area shape="rect" id="node18" href="$FFrVariable_8H.html" title="Class representing a physical variable in the result file hierarchy." alt="" coords="1429,273,1581,300"/>
 <area shape="rect" id="node20" title=" " alt="" coords="1593,445,1636,471"/>
-<area shape="rect" id="node21" href="$FFrItemGroup_8H.html" title=" " alt="" coords="1600,199,1768,225"/>
+<area shape="rect" id="node21" href="$FFrItemGroup_8H.html" title="Class representing an item group in a result file hierarchy." alt="" coords="1600,199,1768,225"/>
 <area shape="rect" id="node24" title=" " alt="" coords="1909,199,1960,225"/>
-<area shape="rect" id="node19" href="$FFrEnums_8H.html" title=" " alt="" coords="1641,355,1783,382"/>
-<area shape="rect" id="node22" href="$FFrFieldEntryBase_8H.html" title=" " alt="" coords="1117,273,1313,300"/>
-<area shape="rect" id="node23" href="$FFrEntryBase_8H.html" title=" " alt="" coords="1069,355,1235,382"/>
+<area shape="rect" id="node19" href="$FFrEnums_8H.html" title="Enums that may be used by several FFrLib classes." alt="" coords="1641,355,1783,382"/>
+<area shape="rect" id="node22" href="$FFrFieldEntryBase_8H.html" title="Generic base class for non&#45;leaf result file entries." alt="" coords="1117,273,1313,300"/>
+<area shape="rect" id="node23" href="$FFrEntryBase_8H.html" title="Base class for result file entries." alt="" coords="1069,355,1235,382"/>
 </map>

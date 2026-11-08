@@ -70,7 +70,6 @@ $(function() {
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pri-types">Private Types</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
-<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classFiASCFile-members.html">List of all members</a>  </div>
   <div class="headertitle">
@@ -88,7 +87,7 @@ Inheritance diagram for FiASCFile:</div>
 <div class="center"><img src="classFiASCFile__inherit__graph.png" border="0" usemap="#aFiASCFile_inherit__map" alt="Inheritance graph"/></div>
 <map name="aFiASCFile_inherit__map" id="aFiASCFile_inherit__map">
 <area shape="rect" title="Class representing external device functions based on ASCII files." alt="" coords="47,80,129,107"/>
-<area shape="rect" href="classFiDeviceFunctionBase.html" title=" " alt="" coords="5,5,171,32"/>
+<area shape="rect" href="classFiDeviceFunctionBase.html" title="Base class for external device functions." alt="" coords="5,5,171,32"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -97,7 +96,7 @@ Collaboration diagram for FiASCFile:</div>
 <div class="center"><img src="classFiASCFile__coll__graph.png" border="0" usemap="#aFiASCFile_coll__map" alt="Collaboration graph"/></div>
 <map name="aFiASCFile_coll__map" id="aFiASCFile_coll__map">
 <area shape="rect" title="Class representing external device functions based on ASCII files." alt="" coords="47,80,129,107"/>
-<area shape="rect" href="classFiDeviceFunctionBase.html" title=" " alt="" coords="5,5,171,32"/>
+<area shape="rect" href="classFiDeviceFunctionBase.html" title="Base class for external device functions." alt="" coords="5,5,171,32"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -106,28 +105,25 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4d3ee36487178f48b1177a78ee458f23"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a4d3ee36487178f48b1177a78ee458f23">FiASCFile</a> (const char *<a class="el" href="binaryDB_8c.html#a64322079b09b50cfd391cb210a8794f5">fname</a>=NULL, int nchan=1)</td></tr>
 <tr class="memdesc:a4d3ee36487178f48b1177a78ee458f23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <a href="classFiASCFile.html#a4d3ee36487178f48b1177a78ee458f23">More...</a><br /></td></tr>
 <tr class="separator:a4d3ee36487178f48b1177a78ee458f23"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7ba2e5c737105d617e549d199f5445e0"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a7ba2e5c737105d617e549d199f5445e0">~FiASCFile</a> ()</td></tr>
-<tr class="memdesc:a7ba2e5c737105d617e549d199f5445e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empty destructor.  <a href="classFiASCFile.html#a7ba2e5c737105d617e549d199f5445e0">More...</a><br /></td></tr>
-<tr class="separator:a7ba2e5c737105d617e549d199f5445e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a68140f7cb3bbe0904570b8686dae0ff1"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a68140f7cb3bbe0904570b8686dae0ff1">getValueCount</a> () const</td></tr>
 <tr class="memdesc:a68140f7cb3bbe0904570b8686dae0ff1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of (x,y) pairs of the function.  <a href="classFiASCFile.html#a68140f7cb3bbe0904570b8686dae0ff1">More...</a><br /></td></tr>
 <tr class="separator:a68140f7cb3bbe0904570b8686dae0ff1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac699a4f0e6425c83db6dfc1f9ac2ed71"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#ac699a4f0e6425c83db6dfc1f9ac2ed71">getValue</a> (double x, int channel, bool zeroAdjust, double vertShift, double scaleFac)</td></tr>
 <tr class="memdesc:ac699a4f0e6425c83db6dfc1f9ac2ed71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates the function for a given <em>x</em> value.  <a href="classFiASCFile.html#ac699a4f0e6425c83db6dfc1f9ac2ed71">More...</a><br /></td></tr>
 <tr class="separator:ac699a4f0e6425c83db6dfc1f9ac2ed71"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7ed7e95e6ebd6c5bf004fde1ed69d357"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a7ed7e95e6ebd6c5bf004fde1ed69d357">getValues</a> (double x0, double x1, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;x, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;y, int channel, bool zeroAdj, double shift, double <a class="el" href="windTurbineRoutinesModule_8f90.html#a9054197eeb3116310ba964898ccae39b">scale</a>)</td></tr>
+<tr class="memitem:a7ed7e95e6ebd6c5bf004fde1ed69d357"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a7ed7e95e6ebd6c5bf004fde1ed69d357">getValues</a> (double x0, double x1, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;x, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;y, int channel, bool zeroAdj, double shift, double <a class="el" href="windTurbineRoutinesModule_8f90.html#a9054197eeb3116310ba964898ccae39b">scale</a>)</td></tr>
 <tr class="memdesc:a7ed7e95e6ebd6c5bf004fde1ed69d357"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evaluates the function at all points within specified interval.  <a href="classFiASCFile.html#a7ed7e95e6ebd6c5bf004fde1ed69d357">More...</a><br /></td></tr>
 <tr class="separator:a7ed7e95e6ebd6c5bf004fde1ed69d357"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a18e1b76b608baa0cf858343425d9b2ad"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a18e1b76b608baa0cf858343425d9b2ad">getRawData</a> (<a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;x, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;y, double minX, double maxX, int channel)</td></tr>
+<tr class="memitem:a18e1b76b608baa0cf858343425d9b2ad"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a18e1b76b608baa0cf858343425d9b2ad">getRawData</a> (<a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;x, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;y, double minX, double maxX, int channel)</td></tr>
 <tr class="memdesc:a18e1b76b608baa0cf858343425d9b2ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts all function data point values within specified interval.  <a href="classFiASCFile.html#a18e1b76b608baa0cf858343425d9b2ad">More...</a><br /></td></tr>
 <tr class="separator:a18e1b76b608baa0cf858343425d9b2ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5c594c27397557d5d8b5ebe0f6e8a1ee"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a5c594c27397557d5d8b5ebe0f6e8a1ee">getData</a> (<a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;x, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;y, const std::string &amp;channel, double minX, double maxX)</td></tr>
+<tr class="memitem:a5c594c27397557d5d8b5ebe0f6e8a1ee"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a5c594c27397557d5d8b5ebe0f6e8a1ee">getData</a> (<a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;x, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;y, const std::string &amp;channel, double minX, double maxX)</td></tr>
 <tr class="memdesc:a5c594c27397557d5d8b5ebe0f6e8a1ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts all function data point values within specified interval.  <a href="classFiASCFile.html#a5c594c27397557d5d8b5ebe0f6e8a1ee">More...</a><br /></td></tr>
 <tr class="separator:a5c594c27397557d5d8b5ebe0f6e8a1ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a915527020939dd8ec1ae8554119d1abb"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a915527020939dd8ec1ae8554119d1abb">setValue</a> (double x, double y)</td></tr>
 <tr class="memdesc:a915527020939dd8ec1ae8554119d1abb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assigns a function value for a single-channel function.  <a href="classFiASCFile.html#a915527020939dd8ec1ae8554119d1abb">More...</a><br /></td></tr>
 <tr class="separator:a915527020939dd8ec1ae8554119d1abb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0a8fa95e1a49280df6d7d28c5e90b3b2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a0a8fa95e1a49280df6d7d28c5e90b3b2">setData</a> (const <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;x, const <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;y)</td></tr>
+<tr class="memitem:a0a8fa95e1a49280df6d7d28c5e90b3b2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a0a8fa95e1a49280df6d7d28c5e90b3b2">setData</a> (const <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;x, const <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;y)</td></tr>
 <tr class="memdesc:a0a8fa95e1a49280df6d7d28c5e90b3b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a channel to current file by interpolation.  <a href="classFiASCFile.html#a0a8fa95e1a49280df6d7d28c5e90b3b2">More...</a><br /></td></tr>
 <tr class="separator:a0a8fa95e1a49280df6d7d28c5e90b3b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af647d1bbded1ce9344ba6848d91d1533"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#af647d1bbded1ce9344ba6848d91d1533">setDescription</a> (const std::string &amp;desc)</td></tr>
@@ -139,7 +135,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac698dac7dccc6dab6639d60e1d60a854"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#ac698dac7dccc6dab6639d60e1d60a854">setPrecision</a> (int type)</td></tr>
 <tr class="memdesc:ac698dac7dccc6dab6639d60e1d60a854"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the output precision.  <a href="classFiASCFile.html#ac698dac7dccc6dab6639d60e1d60a854">More...</a><br /></td></tr>
 <tr class="separator:ac698dac7dccc6dab6639d60e1d60a854"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1a15ebeec8ba0dad1821b1ba3db238d2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a1a15ebeec8ba0dad1821b1ba3db238d2">getChannelList</a> (<a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a> &amp;list)</td></tr>
+<tr class="memitem:a1a15ebeec8ba0dad1821b1ba3db238d2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a1a15ebeec8ba0dad1821b1ba3db238d2">getChannelList</a> (<a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> &amp;list)</td></tr>
 <tr class="memdesc:a1a15ebeec8ba0dad1821b1ba3db238d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the <em>list</em> of channel names (file column labels).  <a href="classFiASCFile.html#a1a15ebeec8ba0dad1821b1ba3db238d2">More...</a><br /></td></tr>
 <tr class="separator:a1a15ebeec8ba0dad1821b1ba3db238d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb8fe1427e7aea91d363f2ca511daac5"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#afb8fe1427e7aea91d363f2ca511daac5">isChannelPresentInFile</a> (const std::string &amp;channel)</td></tr>
@@ -150,56 +146,79 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a99553d87d7fbc1920386f22ab3ec928a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
 <tr class="memitem:a8ea18dac023ccb47c702f8b1aabfa6db inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a8ea18dac023ccb47c702f8b1aabfa6db">~FiDeviceFunctionBase</a> ()</td></tr>
+<tr class="memdesc:a8ea18dac023ccb47c702f8b1aabfa6db inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">The destructor closes the device function file.  <a href="classFiDeviceFunctionBase.html#a8ea18dac023ccb47c702f8b1aabfa6db">More...</a><br /></td></tr>
 <tr class="separator:a8ea18dac023ccb47c702f8b1aabfa6db inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5c58df910c70109aab0f9ea9481e4c69 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a5c58df910c70109aab0f9ea9481e4c69">open</a> (const char *devicename, <a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0b">FileStatus</a> status=<a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0ba46f1fff34465dc6086cf735a790a2a15">Read_Only</a>)</td></tr>
+<tr class="memdesc:a5c58df910c70109aab0f9ea9481e4c69 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the specified device function file for reading or writing.  <a href="classFiDeviceFunctionBase.html#a5c58df910c70109aab0f9ea9481e4c69">More...</a><br /></td></tr>
 <tr class="separator:a5c58df910c70109aab0f9ea9481e4c69 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ba1426bec371e2debb6f82bbd0416d6 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a1ba1426bec371e2debb6f82bbd0416d6">open</a> (<a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0b">FileStatus</a> status=<a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0ba46f1fff34465dc6086cf735a790a2a15">Read_Only</a>)</td></tr>
+<tr class="memdesc:a1ba1426bec371e2debb6f82bbd0416d6 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens the file <a class="el" href="classFiDeviceFunctionBase.html#a974664639ecb0b91e583a482624b46d7" title="Name of file associated with myFile.">myDatasetDevice</a> for reading or writing.  <a href="classFiDeviceFunctionBase.html#a1ba1426bec371e2debb6f82bbd0416d6">More...</a><br /></td></tr>
 <tr class="separator:a1ba1426bec371e2debb6f82bbd0416d6 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab30fa89ce467dabb66c0b23b35e58820 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ab30fa89ce467dabb66c0b23b35e58820">close</a> (bool noHeader=false)</td></tr>
+<tr class="memdesc:ab30fa89ce467dabb66c0b23b35e58820 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes the device function file.  <a href="classFiDeviceFunctionBase.html#ab30fa89ce467dabb66c0b23b35e58820">More...</a><br /></td></tr>
 <tr class="separator:ab30fa89ce467dabb66c0b23b35e58820 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abf88b6ef2b6b0e1046fce11bd4c93c0e inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#abf88b6ef2b6b0e1046fce11bd4c93c0e">getDevicename</a> () const</td></tr>
+<tr class="memdesc:abf88b6ef2b6b0e1046fce11bd4c93c0e inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="classFiDeviceFunctionBase.html#a974664639ecb0b91e583a482624b46d7" title="Name of file associated with myFile.">myDatasetDevice</a> of this device function.  <a href="classFiDeviceFunctionBase.html#abf88b6ef2b6b0e1046fce11bd4c93c0e">More...</a><br /></td></tr>
 <tr class="separator:abf88b6ef2b6b0e1046fce11bd4c93c0e inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9c5f19ba9f5aa1306b67deb18dc07ea8 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a9c5f19ba9f5aa1306b67deb18dc07ea8">setExtrapolationPolicy</a> (<a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4">InterpolationPolicy</a> policy=<a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4aa53851b7fe6dcd1fc2c272f4376db809">Constant</a>)</td></tr>
+<tr class="memdesc:a9c5f19ba9f5aa1306b67deb18dc07ea8 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the extrapolation policy to be used.  <a href="classFiDeviceFunctionBase.html#a9c5f19ba9f5aa1306b67deb18dc07ea8">More...</a><br /></td></tr>
 <tr class="separator:a9c5f19ba9f5aa1306b67deb18dc07ea8 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f4d0fc90284a9641ff256d2aeb7158f inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a8f4d0fc90284a9641ff256d2aeb7158f">setInterpolationPolicy</a> (<a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4">InterpolationPolicy</a> policy=<a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4acb7178ca0707bfd0aaccdae41385458f">Linear</a>)</td></tr>
+<tr class="memdesc:a8f4d0fc90284a9641ff256d2aeb7158f inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the interpolation policy to be used.  <a href="classFiDeviceFunctionBase.html#a8f4d0fc90284a9641ff256d2aeb7158f">More...</a><br /></td></tr>
 <tr class="separator:a8f4d0fc90284a9641ff256d2aeb7158f inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75a4ead6dae138465722afb33b31d312 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a75a4ead6dae138465722afb33b31d312">getValueRange</a> (double &amp;mn, double &amp;mx) const</td></tr>
+<tr class="memdesc:a75a4ead6dae138465722afb33b31d312 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the function value range for this device.  <a href="classFiDeviceFunctionBase.html#a75a4ead6dae138465722afb33b31d312">More...</a><br /></td></tr>
 <tr class="separator:a75a4ead6dae138465722afb33b31d312 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5488598585e971da6120bb6b5861c6be inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a5488598585e971da6120bb6b5861c6be">getXAxisOrigin</a> () const</td></tr>
+<tr class="memdesc:a5488598585e971da6120bb6b5861c6be inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the function argument origin for this device.  <a href="classFiDeviceFunctionBase.html#a5488598585e971da6120bb6b5861c6be">More...</a><br /></td></tr>
 <tr class="separator:a5488598585e971da6120bb6b5861c6be inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7cbc13909154c6c75f6c2e7edd27155 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ab7cbc13909154c6c75f6c2e7edd27155">getChannelList</a> (std::vector&lt; std::string &gt; &amp;)</td></tr>
-<tr class="separator:ab7cbc13909154c6c75f6c2e7edd27155 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5259636062e84582ab8fff331746e080 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a5259636062e84582ab8fff331746e080">setTimeSpan</a> (double)</td></tr>
+<tr class="memdesc:a5259636062e84582ab8fff331746e080 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the maximum time span for the device function.  <a href="classFiDeviceFunctionBase.html#a5259636062e84582ab8fff331746e080">More...</a><br /></td></tr>
 <tr class="separator:a5259636062e84582ab8fff331746e080 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4e56fb54266a9ee41973bc867f5c6749 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a4e56fb54266a9ee41973bc867f5c6749">integrate</a> (double x, int order=1, int channel=0, double vertShift=0.0, double scaleFac=1.0)</td></tr>
+<tr class="memdesc:a4e56fb54266a9ee41973bc867f5c6749 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the integral of this device over the interval [0,x].  <a href="classFiDeviceFunctionBase.html#a4e56fb54266a9ee41973bc867f5c6749">More...</a><br /></td></tr>
 <tr class="separator:a4e56fb54266a9ee41973bc867f5c6749 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a306d7bb86208ca46c9dd89842249beae inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a306d7bb86208ca46c9dd89842249beae">getRefCount</a> () const</td></tr>
+<tr class="memdesc:a306d7bb86208ca46c9dd89842249beae inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current reference count for this device.  <a href="classFiDeviceFunctionBase.html#a306d7bb86208ca46c9dd89842249beae">More...</a><br /></td></tr>
 <tr class="separator:a306d7bb86208ca46c9dd89842249beae inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae838e7208756b2e29d3188b295371a10 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ae838e7208756b2e29d3188b295371a10">ref</a> ()</td></tr>
+<tr class="memdesc:ae838e7208756b2e29d3188b295371a10 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increments the reference count fir this device.  <a href="classFiDeviceFunctionBase.html#ae838e7208756b2e29d3188b295371a10">More...</a><br /></td></tr>
 <tr class="separator:ae838e7208756b2e29d3188b295371a10 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad9d1b32bd4d8984c5bbf8ae091c0a3a4 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ad9d1b32bd4d8984c5bbf8ae091c0a3a4">unref</a> ()</td></tr>
+<tr class="memdesc:ad9d1b32bd4d8984c5bbf8ae091c0a3a4 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decrements the reference count for this device.  <a href="classFiDeviceFunctionBase.html#ad9d1b32bd4d8984c5bbf8ae091c0a3a4">More...</a><br /></td></tr>
 <tr class="separator:ad9d1b32bd4d8984c5bbf8ae091c0a3a4 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef576167afbc44bbe4a7ff5272bb7022 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#aef576167afbc44bbe4a7ff5272bb7022">getStep</a> () const</td></tr>
+<tr class="memdesc:aef576167afbc44bbe4a7ff5272bb7022 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the constant sampling time increment.  <a href="classFiDeviceFunctionBase.html#aef576167afbc44bbe4a7ff5272bb7022">More...</a><br /></td></tr>
 <tr class="separator:aef576167afbc44bbe4a7ff5272bb7022 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a733028f95e9c644bde40c91e828153bd inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a733028f95e9c644bde40c91e828153bd">getFrequency</a> () const</td></tr>
+<tr class="memdesc:a733028f95e9c644bde40c91e828153bd inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the constant sampling frequency.  <a href="classFiDeviceFunctionBase.html#a733028f95e9c644bde40c91e828153bd">More...</a><br /></td></tr>
 <tr class="separator:a733028f95e9c644bde40c91e828153bd inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a85e92298ebf52b4ebb144edd1c30bc0a inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a85e92298ebf52b4ebb144edd1c30bc0a">setStep</a> (double aStep)</td></tr>
+<tr class="memdesc:a85e92298ebf52b4ebb144edd1c30bc0a inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the sampling increment for devices with constant sampling.  <a href="classFiDeviceFunctionBase.html#a85e92298ebf52b4ebb144edd1c30bc0a">More...</a><br /></td></tr>
 <tr class="separator:a85e92298ebf52b4ebb144edd1c30bc0a inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a68591731319f1353445a6d571e0b355c inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a68591731319f1353445a6d571e0b355c">setFrequency</a> (double aFreqency)</td></tr>
+<tr class="memdesc:a68591731319f1353445a6d571e0b355c inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the sampling frequency for devices with constant sampling.  <a href="classFiDeviceFunctionBase.html#a68591731319f1353445a6d571e0b355c">More...</a><br /></td></tr>
 <tr class="separator:a68591731319f1353445a6d571e0b355c inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5344ccf16419cf4a01eff3783503511e inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a5344ccf16419cf4a01eff3783503511e">setParent</a> (const std::string &amp;modelfile)</td></tr>
+<tr class="memdesc:a5344ccf16419cf4a01eff3783503511e inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the model file name associated with this device.  <a href="classFiDeviceFunctionBase.html#a5344ccf16419cf4a01eff3783503511e">More...</a><br /></td></tr>
 <tr class="separator:a5344ccf16419cf4a01eff3783503511e inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade7501b26972ed65463a3bb5818bd5da inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ade7501b26972ed65463a3bb5818bd5da">isReadOnly</a> () const</td></tr>
+<tr class="memdesc:ade7501b26972ed65463a3bb5818bd5da inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether this is a read-only device or not.  <a href="classFiDeviceFunctionBase.html#ade7501b26972ed65463a3bb5818bd5da">More...</a><br /></td></tr>
 <tr class="separator:ade7501b26972ed65463a3bb5818bd5da inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf93e2eaf6ed7eef0b02fab6b061ef5d inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0b">FileStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#aaf93e2eaf6ed7eef0b02fab6b061ef5d">getFileStatus</a> () const</td></tr>
+<tr class="memdesc:aaf93e2eaf6ed7eef0b02fab6b061ef5d inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="classFiDeviceFunctionBase.html#a1630ea88accbd08689108984da9c6bb2" title="Current file status after opening, etc.">myFileStatus</a> of this device function.  <a href="classFiDeviceFunctionBase.html#aaf93e2eaf6ed7eef0b02fab6b061ef5d">More...</a><br /></td></tr>
 <tr class="separator:aaf93e2eaf6ed7eef0b02fab6b061ef5d inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75a806501665fa41c5cad38ecdb8ede0 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a75a806501665fa41c5cad38ecdb8ede0">getAxisUnit</a> (int axis, char *unitText, size_t n) const</td></tr>
+<tr class="memdesc:a75a806501665fa41c5cad38ecdb8ede0 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the <em>axis</em> unit.  <a href="classFiDeviceFunctionBase.html#a75a806501665fa41c5cad38ecdb8ede0">More...</a><br /></td></tr>
 <tr class="separator:a75a806501665fa41c5cad38ecdb8ede0 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a181bb30c882c575bbc247c6cfc928986 inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a181bb30c882c575bbc247c6cfc928986">getAxisTitle</a> (int axis, char *titleText, size_t n) const</td></tr>
+<tr class="memdesc:a181bb30c882c575bbc247c6cfc928986 inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the <em>axis</em> title.  <a href="classFiDeviceFunctionBase.html#a181bb30c882c575bbc247c6cfc928986">More...</a><br /></td></tr>
 <tr class="separator:a181bb30c882c575bbc247c6cfc928986 inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa8c9728c949822fa21039fb0089935ee inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#aa8c9728c949822fa21039fb0089935ee">setAxisUnit</a> (int axis, const char *unitText)</td></tr>
+<tr class="memdesc:aa8c9728c949822fa21039fb0089935ee inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the <em>axis</em> unit.  <a href="classFiDeviceFunctionBase.html#aa8c9728c949822fa21039fb0089935ee">More...</a><br /></td></tr>
 <tr class="separator:aa8c9728c949822fa21039fb0089935ee inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7804db2141d084d2fbfef09ee979de6a inherit pub_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a7804db2141d084d2fbfef09ee979de6a">setAxisTitle</a> (int axis, const char *titleText)</td></tr>
+<tr class="memdesc:a7804db2141d084d2fbfef09ee979de6a inherit pub_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the <em>axis</em> title.  <a href="classFiDeviceFunctionBase.html#a7804db2141d084d2fbfef09ee979de6a">More...</a><br /></td></tr>
 <tr class="separator:a7804db2141d084d2fbfef09ee979de6a inherit pub_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
@@ -210,10 +229,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a7e6c86510e531ce075df3567edc2af14"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a7e6c86510e531ce075df3567edc2af14">isMultiChannel</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, const char *<a class="el" href="binaryDB_8c.html#a64322079b09b50cfd391cb210a8794f5">fname</a>=NULL, bool rewind=false)</td></tr>
 <tr class="memdesc:a7e6c86510e531ce075df3567edc2af14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the specified file consists of two or more columns.  <a href="classFiASCFile.html#a7e6c86510e531ce075df3567edc2af14">More...</a><br /></td></tr>
 <tr class="separator:a7e6c86510e531ce075df3567edc2af14"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a59858f1054ce8facc3d5e196707fc9c5"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a59858f1054ce8facc3d5e196707fc9c5">readHeader</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, <a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a> &amp;header)</td></tr>
+<tr class="memitem:a59858f1054ce8facc3d5e196707fc9c5"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a59858f1054ce8facc3d5e196707fc9c5">readHeader</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, <a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> &amp;header)</td></tr>
 <tr class="memdesc:a59858f1054ce8facc3d5e196707fc9c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the header section of a specified file.  <a href="classFiASCFile.html#a59858f1054ce8facc3d5e196707fc9c5">More...</a><br /></td></tr>
 <tr class="separator:a59858f1054ce8facc3d5e196707fc9c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc175dc0d358532413c561116f3b1b22"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#acc175dc0d358532413c561116f3b1b22">readNext</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, const std::vector&lt; int &gt; &amp;columns, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;values)</td></tr>
+<tr class="memitem:acc175dc0d358532413c561116f3b1b22"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#acc175dc0d358532413c561116f3b1b22">readNext</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, const std::vector&lt; int &gt; &amp;columns, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;values)</td></tr>
 <tr class="memdesc:acc175dc0d358532413c561116f3b1b22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the next line of data from specified file.  <a href="classFiASCFile.html#acc175dc0d358532413c561116f3b1b22">More...</a><br /></td></tr>
 <tr class="separator:acc175dc0d358532413c561116f3b1b22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -236,34 +255,35 @@ Protected Member Functions</h2></td></tr>
 <tr class="separator:a0a861c247488e67e8608ee4f0688d1d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
 <tr class="memitem:a7bbd03913a1d078ad55e54f589b407dd inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a7bbd03913a1d078ad55e54f589b407dd">FiDeviceFunctionBase</a> (const char *devicename=NULL)</td></tr>
+<tr class="memdesc:a7bbd03913a1d078ad55e54f589b407dd inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default constructor initialize the data members.  <a href="classFiDeviceFunctionBase.html#a7bbd03913a1d078ad55e54f589b407dd">More...</a><br /></td></tr>
 <tr class="separator:a7bbd03913a1d078ad55e54f589b407dd inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac816352bd0aace4f64ee642f0884947e inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ac816352bd0aace4f64ee642f0884947e">FiDeviceFunctionBase</a> (const <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a> &amp;)=delete</td></tr>
+<tr class="memdesc:ac816352bd0aace4f64ee642f0884947e inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted copy constructor.  <a href="classFiDeviceFunctionBase.html#ac816352bd0aace4f64ee642f0884947e">More...</a><br /></td></tr>
 <tr class="separator:ac816352bd0aace4f64ee642f0884947e inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3f18dff37febd58f6937984266277ad5 inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a3f18dff37febd58f6937984266277ad5">operator=</a> (const <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a3f18dff37febd58f6937984266277ad5 inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted assignment operator.  <a href="classFiDeviceFunctionBase.html#a3f18dff37febd58f6937984266277ad5">More...</a><br /></td></tr>
 <tr class="separator:a3f18dff37febd58f6937984266277ad5 inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab84417712085b05bcb0b029a17835bcd inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ab84417712085b05bcb0b029a17835bcd">interpolate</a> (double x, double x0, double f0, double x1, double f1) const</td></tr>
+<tr class="memdesc:ab84417712085b05bcb0b029a17835bcd inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the function value at <em>x</em> by interpolation.  <a href="classFiDeviceFunctionBase.html#ab84417712085b05bcb0b029a17835bcd">More...</a><br /></td></tr>
 <tr class="separator:ab84417712085b05bcb0b029a17835bcd inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88f06ac19aef6bb682b4c5ca8850491b inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a88f06ac19aef6bb682b4c5ca8850491b">extrapolate</a> (double x, double x0, double f0, double x1, double f1) const</td></tr>
+<tr class="memdesc:a88f06ac19aef6bb682b4c5ca8850491b inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the function value at <em>x</em> by extrapolation.  <a href="classFiDeviceFunctionBase.html#a88f06ac19aef6bb682b4c5ca8850491b">More...</a><br /></td></tr>
 <tr class="separator:a88f06ac19aef6bb682b4c5ca8850491b inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5d60884412ee4a41c485c7cbfb0250a1 inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a5d60884412ee4a41c485c7cbfb0250a1">writeString</a> (const char *str)</td></tr>
+<tr class="memdesc:a5d60884412ee4a41c485c7cbfb0250a1 inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience method for a writing text header.  <a href="classFiDeviceFunctionBase.html#a5d60884412ee4a41c485c7cbfb0250a1">More...</a><br /></td></tr>
 <tr class="separator:a5d60884412ee4a41c485c7cbfb0250a1 inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a825ed341fdffeef83ecfea9ed0fa39f8 inherit pro_methods_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a825ed341fdffeef83ecfea9ed0fa39f8">writeString</a> (const char *lab, const std::string &amp;val)</td></tr>
+<tr class="memdesc:a825ed341fdffeef83ecfea9ed0fa39f8 inherit pro_methods_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience method for writing text headers.  <a href="classFiDeviceFunctionBase.html#a825ed341fdffeef83ecfea9ed0fa39f8">More...</a><br /></td></tr>
 <tr class="separator:a825ed341fdffeef83ecfea9ed0fa39f8 inherit pro_methods_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-types"></a>
 Private Types</h2></td></tr>
-<tr class="memitem:a6208db376e86874bfcb67687a9a85078"><td class="memItemLeft" align="right" valign="top">typedef std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a></td></tr>
-<tr class="memdesc:a6208db376e86874bfcb67687a9a85078"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type definition.  <a href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">More...</a><br /></td></tr>
-<tr class="separator:a6208db376e86874bfcb67687a9a85078"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa299b55659dc70a6c2c1588f297b98b8"><td class="memItemLeft" align="right" valign="top">typedef std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a></td></tr>
-<tr class="memdesc:aa299b55659dc70a6c2c1588f297b98b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type definition.  <a href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">More...</a><br /></td></tr>
-<tr class="separator:aa299b55659dc70a6c2c1588f297b98b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac0e5e2e69d586097b773341b7753bcb4"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; double, <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#ac0e5e2e69d586097b773341b7753bcb4">ValuesMap</a></td></tr>
-<tr class="memdesc:ac0e5e2e69d586097b773341b7753bcb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mapping from x-value (time) to channel values.  <a href="classFiASCFile.html#ac0e5e2e69d586097b773341b7753bcb4">More...</a><br /></td></tr>
-<tr class="separator:ac0e5e2e69d586097b773341b7753bcb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a42e7132612699b642638ec05edbbb2cc"><td class="memItemLeft" align="right" valign="top">typedef ValuesMap::iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">ValuesIter</a></td></tr>
-<tr class="memdesc:a42e7132612699b642638ec05edbbb2cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type definition.  <a href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">More...</a><br /></td></tr>
-<tr class="separator:a42e7132612699b642638ec05edbbb2cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2b30a167cf7c13b939a0bd50247588c"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#af2b30a167cf7c13b939a0bd50247588c">ValuesMap</a> = std::map&lt; double, <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &gt;</td></tr>
+<tr class="memdesc:af2b30a167cf7c13b939a0bd50247588c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mapping from x-value (time) to channel values.  <a href="classFiASCFile.html#af2b30a167cf7c13b939a0bd50247588c">More...</a><br /></td></tr>
+<tr class="separator:af2b30a167cf7c13b939a0bd50247588c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ddbe20c97304ee213077cec91566a76"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">ValuesIter</a> = ValuesMap::iterator</td></tr>
+<tr class="memdesc:a1ddbe20c97304ee213077cec91566a76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">More...</a><br /></td></tr>
+<tr class="separator:a1ddbe20c97304ee213077cec91566a76"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -271,27 +291,18 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:adc51de766c7f8e575eeefbe59fdc9b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the specified <em>channel</em> into core.  <a href="classFiASCFile.html#adc51de766c7f8e575eeefbe59fdc9b3e">More...</a><br /></td></tr>
 <tr class="separator:adc51de766c7f8e575eeefbe59fdc9b3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
-Static Private Member Functions</h2></td></tr>
-<tr class="memitem:aa425cb412236bb7b357b3d9de6a13671"><td class="memItemLeft" align="right" valign="top">static char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aa425cb412236bb7b357b3d9de6a13671">readLine</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd, bool commentsOnly=false)</td></tr>
-<tr class="memdesc:aa425cb412236bb7b357b3d9de6a13671"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads one line of data from specified file.  <a href="classFiASCFile.html#aa425cb412236bb7b357b3d9de6a13671">More...</a><br /></td></tr>
-<tr class="separator:aa425cb412236bb7b357b3d9de6a13671"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaeba1315d61c42b5f3ee8139e8fe3449"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aaeba1315d61c42b5f3ee8139e8fe3449">countColumns</a> (<a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd)</td></tr>
-<tr class="memdesc:aaeba1315d61c42b5f3ee8139e8fe3449"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of columns in the file <em>fd</em>.  <a href="classFiASCFile.html#aaeba1315d61c42b5f3ee8139e8fe3449">More...</a><br /></td></tr>
-<tr class="separator:aaeba1315d61c42b5f3ee8139e8fe3449"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:aff649c8b201295efb6a82417f8413e4c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aff649c8b201295efb6a82417f8413e4c">chn</a></td></tr>
+<tr class="memitem:aff649c8b201295efb6a82417f8413e4c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aff649c8b201295efb6a82417f8413e4c">chn</a></td></tr>
 <tr class="memdesc:aff649c8b201295efb6a82417f8413e4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Channel names (columns labels)  <a href="classFiASCFile.html#aff649c8b201295efb6a82417f8413e4c">More...</a><br /></td></tr>
 <tr class="separator:aff649c8b201295efb6a82417f8413e4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee6d5feb0a6fb6ed71a32c261a1f27cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#ac0e5e2e69d586097b773341b7753bcb4">ValuesMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aee6d5feb0a6fb6ed71a32c261a1f27cd">myValues</a></td></tr>
+<tr class="memitem:aee6d5feb0a6fb6ed71a32c261a1f27cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#af2b30a167cf7c13b939a0bd50247588c">ValuesMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aee6d5feb0a6fb6ed71a32c261a1f27cd">myValues</a></td></tr>
 <tr class="memdesc:aee6d5feb0a6fb6ed71a32c261a1f27cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Curve data, either for all or one channel.  <a href="classFiASCFile.html#aee6d5feb0a6fb6ed71a32c261a1f27cd">More...</a><br /></td></tr>
 <tr class="separator:aee6d5feb0a6fb6ed71a32c261a1f27cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aea25e3b74c1f8660383870a88e78e16a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">ValuesIter</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aea25e3b74c1f8660383870a88e78e16a">vit0</a></td></tr>
+<tr class="memitem:aea25e3b74c1f8660383870a88e78e16a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">ValuesIter</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#aea25e3b74c1f8660383870a88e78e16a">vit0</a></td></tr>
 <tr class="memdesc:aea25e3b74c1f8660383870a88e78e16a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start iterator of last evaluation interval.  <a href="classFiASCFile.html#aea25e3b74c1f8660383870a88e78e16a">More...</a><br /></td></tr>
 <tr class="separator:aea25e3b74c1f8660383870a88e78e16a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa4a3c347931997a5dbc846c65440917"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">ValuesIter</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#afa4a3c347931997a5dbc846c65440917">vit1</a></td></tr>
+<tr class="memitem:afa4a3c347931997a5dbc846c65440917"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">ValuesIter</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#afa4a3c347931997a5dbc846c65440917">vit1</a></td></tr>
 <tr class="memdesc:afa4a3c347931997a5dbc846c65440917"><td class="mdescLeft">&#160;</td><td class="mdescRight">End iterator of last evaluation interval.  <a href="classFiASCFile.html#afa4a3c347931997a5dbc846c65440917">More...</a><br /></td></tr>
 <tr class="separator:afa4a3c347931997a5dbc846c65440917"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f3fc9dc10a118ee07e4e196e54c2a1e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiASCFile.html#a1f3fc9dc10a118ee07e4e196e54c2a1e">myChannel</a></td></tr>
@@ -310,55 +321,69 @@ Private Attributes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_types_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
-<tr class="memitem:a3997a9fa16442582cbd899025db10a23 inherit pub_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a3997a9fa16442582cbd899025db10a23">Axis</a> { <a class="el" href="classFiDeviceFunctionBase.html#a3997a9fa16442582cbd899025db10a23a49439f14f86ace2ec257ec3e9ce07a45">X</a> =0
-, <a class="el" href="classFiDeviceFunctionBase.html#a3997a9fa16442582cbd899025db10a23a5f1567f08554e2da74e68e0d4575ec6f">Y</a> =1
- }</td></tr>
-<tr class="separator:a3997a9fa16442582cbd899025db10a23 inherit pub_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1b14d8c89c5da215dce42ecc23b64e79 inherit pub_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79">Endianness</a> { <a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79ac58c247b8b6b67f461697f4b73df3841">LittleEndian</a>
 , <a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79ab8e7246a8187bf27b3e61184d42399df">BigEndian</a>
  }</td></tr>
+<tr class="memdesc:a1b14d8c89c5da215dce42ecc23b64e79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerator for endianness values.  <a href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79">More...</a><br /></td></tr>
 <tr class="separator:a1b14d8c89c5da215dce42ecc23b64e79 inherit pub_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaeb59cb58c4b01358376199c6addc41c inherit pub_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#aaeb59cb58c4b01358376199c6addc41c">FileFormat</a> { <a class="el" href="classFiDeviceFunctionBase.html#aaeb59cb58c4b01358376199c6addc41ca0f40d3829e5b45b9d7bd68eb2c2f6d6c">ascii</a>
 , <a class="el" href="classFiDeviceFunctionBase.html#aaeb59cb58c4b01358376199c6addc41ca5cc05511d788d94420be4b6f84a41d52">binary</a>
  }</td></tr>
+<tr class="memdesc:aaeb59cb58c4b01358376199c6addc41c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerator for the file formats.  <a href="classFiDeviceFunctionBase.html#aaeb59cb58c4b01358376199c6addc41c">More...</a><br /></td></tr>
 <tr class="separator:aaeb59cb58c4b01358376199c6addc41c inherit pub_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adebe57651dc3a94db55731a64106ba0b inherit pub_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0b">FileStatus</a> { <a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0ba4cb86ff36ec99d61d94139224b470a3d">Not_Loaded</a> =-1
 , <a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0bad45f4a3ab185f986919b5fb232762c5b">Not_Open</a> =0
 , <a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0ba46f1fff34465dc6086cf735a790a2a15">Read_Only</a> =1
 , <a class="el" href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0ba165d7fc795f1ee9327081c1ea3915c99">Write_Only</a> =2
  }</td></tr>
+<tr class="memdesc:adebe57651dc3a94db55731a64106ba0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerator for file opening statuses.  <a href="classFiDeviceFunctionBase.html#adebe57651dc3a94db55731a64106ba0b">More...</a><br /></td></tr>
 <tr class="separator:adebe57651dc3a94db55731a64106ba0b inherit pub_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac59b32952a37da9402d5c2b204efb2f4 inherit pub_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4">InterpolationPolicy</a> { <a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4aa53851b7fe6dcd1fc2c272f4376db809">Constant</a>
 , <a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4acb7178ca0707bfd0aaccdae41385458f">Linear</a>
 , <a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4ae5fdc236dcbeb94502cf99ff44947c4e">Previous_Value</a>
 , <a class="el" href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4a6941c2ea559cad16aa1a03e105ac1776">Next_Value</a>
  }</td></tr>
+<tr class="memdesc:ac59b32952a37da9402d5c2b204efb2f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerator for interpolation and extrapolation policies.  <a href="classFiDeviceFunctionBase.html#ac59b32952a37da9402d5c2b204efb2f4">More...</a><br /></td></tr>
 <tr class="separator:ac59b32952a37da9402d5c2b204efb2f4 inherit pub_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_types_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_types_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Protected Types inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
+<tr class="memitem:a42e7d364db956d05f151f43b374463ce inherit pro_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> = std::vector&lt; double &gt;</td></tr>
+<tr class="memdesc:a42e7d364db956d05f151f43b374463ce inherit pro_types_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">More...</a><br /></td></tr>
+<tr class="separator:a42e7d364db956d05f151f43b374463ce inherit pro_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ee22827e6b81c1cf5e6fbf467fd6abd inherit pro_types_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> = std::vector&lt; std::string &gt;</td></tr>
+<tr class="memdesc:a4ee22827e6b81c1cf5e6fbf467fd6abd inherit pro_types_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">More...</a><br /></td></tr>
+<tr class="separator:a4ee22827e6b81c1cf5e6fbf467fd6abd inherit pro_types_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
 <tr class="memitem:a82733b2413ff946ab4d82169361ca55b inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top"><a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a82733b2413ff946ab4d82169361ca55b">myFile</a></td></tr>
+<tr class="memdesc:a82733b2413ff946ab4d82169361ca55b inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">File handle of this device function.  <a href="classFiDeviceFunctionBase.html#a82733b2413ff946ab4d82169361ca55b">More...</a><br /></td></tr>
 <tr class="separator:a82733b2413ff946ab4d82169361ca55b inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6e5ee2dd1a42ade71c6241efe4e74ef inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ae6e5ee2dd1a42ade71c6241efe4e74ef">myParent</a></td></tr>
+<tr class="memdesc:ae6e5ee2dd1a42ade71c6241efe4e74ef inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of FEDEM model that owns this function.  <a href="classFiDeviceFunctionBase.html#ae6e5ee2dd1a42ade71c6241efe4e74ef">More...</a><br /></td></tr>
 <tr class="separator:ae6e5ee2dd1a42ade71c6241efe4e74ef inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a974664639ecb0b91e583a482624b46d7 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a974664639ecb0b91e583a482624b46d7">myDatasetDevice</a></td></tr>
+<tr class="memdesc:a974664639ecb0b91e583a482624b46d7 inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of file associated with <a class="el" href="classFiDeviceFunctionBase.html#a82733b2413ff946ab4d82169361ca55b" title="File handle of this device function.">myFile</a>.  <a href="classFiDeviceFunctionBase.html#a974664639ecb0b91e583a482624b46d7">More...</a><br /></td></tr>
 <tr class="separator:a974664639ecb0b91e583a482624b46d7 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2fe0526bf0104f3b174330bf16f7102c inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79">Endianness</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a2fe0526bf0104f3b174330bf16f7102c">myOutputEndian</a></td></tr>
+<tr class="memdesc:a2fe0526bf0104f3b174330bf16f7102c inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Endianness assumed for binary output.  <a href="classFiDeviceFunctionBase.html#a2fe0526bf0104f3b174330bf16f7102c">More...</a><br /></td></tr>
 <tr class="separator:a2fe0526bf0104f3b174330bf16f7102c inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16f8189ba4c48a84f68470b8791b5ff8 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79">Endianness</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a16f8189ba4c48a84f68470b8791b5ff8">myInputEndian</a></td></tr>
+<tr class="memdesc:a16f8189ba4c48a84f68470b8791b5ff8 inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Endianness assumed for binary input.  <a href="classFiDeviceFunctionBase.html#a16f8189ba4c48a84f68470b8791b5ff8">More...</a><br /></td></tr>
 <tr class="separator:a16f8189ba4c48a84f68470b8791b5ff8 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a09b0938381193b6f35139322b6a3c833 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a09b0938381193b6f35139322b6a3c833">myStep</a></td></tr>
+<tr class="memdesc:a09b0938381193b6f35139322b6a3c833 inherit pro_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time series information.  <a href="classFiDeviceFunctionBase.html#a09b0938381193b6f35139322b6a3c833">More...</a><br /></td></tr>
 <tr class="separator:a09b0938381193b6f35139322b6a3c833 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aead8b46cd1fe48e8ef27eedcf809a6d6 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">std::map&lt; int, <a class="el" href="structFiDeviceFunctionBase_1_1axisInfo.html">axisInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#aead8b46cd1fe48e8ef27eedcf809a6d6">myAxisInfo</a></td></tr>
-<tr class="separator:aead8b46cd1fe48e8ef27eedcf809a6d6 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b612ec024c23b16bfa7c6fb253f0a39 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structFiDeviceFunctionBase_1_1AxisInfo.html">AxisInfo</a>, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#a4b612ec024c23b16bfa7c6fb253f0a39">myAxisInfo</a></td></tr>
+<tr class="separator:a4b612ec024c23b16bfa7c6fb253f0a39 inherit pro_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_static_attribs_classFiDeviceFunctionBase"><td colspan="2" onclick="javascript:toggleInherit('pro_static_attribs_classFiDeviceFunctionBase')"><img src="closed.png" alt="-"/>&#160;Static Protected Attributes inherited from <a class="el" href="classFiDeviceFunctionBase.html">FiDeviceFunctionBase</a></td></tr>
 <tr class="memitem:ac0610319ecab45b519dc2cd51d10f2f7 inherit pro_static_attribs_classFiDeviceFunctionBase"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classFiDeviceFunctionBase.html#a1b14d8c89c5da215dce42ecc23b64e79">Endianness</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiDeviceFunctionBase.html#ac0610319ecab45b519dc2cd51d10f2f7">myMachineEndian</a></td></tr>
+<tr class="memdesc:ac0610319ecab45b519dc2cd51d10f2f7 inherit pro_static_attribs_classFiDeviceFunctionBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Endianness for the running computer.  <a href="classFiDeviceFunctionBase.html#ac0610319ecab45b519dc2cd51d10f2f7">More...</a><br /></td></tr>
 <tr class="separator:ac0610319ecab45b519dc2cd51d10f2f7 inherit pro_static_attribs_classFiDeviceFunctionBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Class representing external device functions based on ASCII files. </p>
 <p>This class is used to represent a polyline (or piece-wise linear) function defined through a sequence of (x,y) points, where the x- and y-values are stored as two columns of a multi-column ASCII file (the file itself may contain two or more columns of data). The first column of the file is always the x-values, which need to be monotonically increasing, i.e., <em>x<sub>i-1</sub> &le; x<sub>i</sub> &le; x<sub>i+1</sub></em> for all <em>i</em>. </p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
-<a id="a6208db376e86874bfcb67687a9a85078"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6208db376e86874bfcb67687a9a85078">&#9670;&nbsp;</a></span>Doubles</h2>
+<a id="a1ddbe20c97304ee213077cec91566a76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ddbe20c97304ee213077cec91566a76">&#9670;&nbsp;</a></span>ValuesIter</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -367,7 +392,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::vector&lt;double&gt; <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">FiASCFile::Doubles</a></td>
+          <td class="memname">using <a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">FiASCFile::ValuesIter</a> =  ValuesMap::iterator</td>
         </tr>
       </table>
   </td>
@@ -377,12 +402,12 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Convenience type definition. </p>
+<p>Convenience type alias. </p>
 
 </div>
 </div>
-<a id="aa299b55659dc70a6c2c1588f297b98b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa299b55659dc70a6c2c1588f297b98b8">&#9670;&nbsp;</a></span>Strings</h2>
+<a id="af2b30a167cf7c13b939a0bd50247588c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2b30a167cf7c13b939a0bd50247588c">&#9670;&nbsp;</a></span>ValuesMap</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -391,55 +416,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::vector&lt;std::string&gt; <a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">FiASCFile::Strings</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Convenience type definition. </p>
-
-</div>
-</div>
-<a id="a42e7132612699b642638ec05edbbb2cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a42e7132612699b642638ec05edbbb2cc">&#9670;&nbsp;</a></span>ValuesIter</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef ValuesMap::iterator <a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">FiASCFile::ValuesIter</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Convenience type definition. </p>
-
-</div>
-</div>
-<a id="ac0e5e2e69d586097b773341b7753bcb4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac0e5e2e69d586097b773341b7753bcb4">&#9670;&nbsp;</a></span>ValuesMap</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef std::map&lt;double,<a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a>&gt; <a class="el" href="classFiASCFile.html#ac0e5e2e69d586097b773341b7753bcb4">FiASCFile::ValuesMap</a></td>
+          <td class="memname">using <a class="el" href="classFiASCFile.html#af2b30a167cf7c13b939a0bd50247588c">FiASCFile::ValuesMap</a> =  std::map&lt;double,<a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a>&gt;</td>
         </tr>
       </table>
   </td>
@@ -459,6 +436,9 @@ Additional Inherited Members</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">FiASCFile::FiASCFile </td>
@@ -478,6 +458,11 @@ Additional Inherited Members</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Default constructor. </p>
@@ -488,33 +473,6 @@ Additional Inherited Members</h2></td></tr>
   </table>
   </dd>
 </dl>
-
-</div>
-</div>
-<a id="a7ba2e5c737105d617e549d199f5445e0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7ba2e5c737105d617e549d199f5445e0">&#9670;&nbsp;</a></span>~FiASCFile()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual FiASCFile::~FiASCFile </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Empty destructor. </p>
 
 </div>
 </div>
@@ -549,34 +507,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="aaeba1315d61c42b5f3ee8139e8fe3449"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaeba1315d61c42b5f3ee8139e8fe3449">&#9670;&nbsp;</a></span>countColumns()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int FiASCFile::countColumns </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a>&#160;</td>
-          <td class="paramname"><em>fd</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Returns the number of columns in the file <em>fd</em>. </p>
-
-</div>
-</div>
 <a id="a1a15ebeec8ba0dad1821b1ba3db238d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1a15ebeec8ba0dad1821b1ba3db238d2">&#9670;&nbsp;</a></span>getChannelList()</h2>
 
@@ -589,7 +519,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">bool FiASCFile::getChannelList </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> &amp;&#160;</td>
           <td class="paramname"><em>list</em></td><td>)</td>
           <td></td>
         </tr>
@@ -602,6 +532,8 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Extracts the <em>list</em> of channel names (file column labels). </p>
+
+<p>Reimplemented from <a class="el" href="classFiDeviceFunctionBase.html#a8705e21141b16f1571350cb7c94b9791">FiDeviceFunctionBase</a>.</p>
 
 </div>
 </div>
@@ -617,13 +549,13 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void FiASCFile::getData </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>y</em>, </td>
         </tr>
         <tr>
@@ -669,7 +601,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classFiDeviceFunctionBase.html#a6fab73d149231596aadd29569eea54c6">FiDeviceFunctionBase</a>.</p>
+<p>Reimplemented from <a class="el" href="classFiDeviceFunctionBase.html#a51c47654c03d828e587951dad974ff5e">FiDeviceFunctionBase</a>.</p>
 
 </div>
 </div>
@@ -713,13 +645,13 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void FiASCFile::getRawData </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>y</em>, </td>
         </tr>
         <tr>
@@ -765,7 +697,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#a3ac3b4c147148506b735896ad2e0459a">FiDeviceFunctionBase</a>.</p>
+<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#a60f41befa136d01f44208bbd45f916ab">FiDeviceFunctionBase</a>.</p>
 
 </div>
 </div>
@@ -890,13 +822,13 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>y</em>, </td>
         </tr>
         <tr>
@@ -952,7 +884,7 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <p>This method is equivalent to the <a class="el" href="classFiASCFile.html#a18e1b76b608baa0cf858343425d9b2ad" title="Extracts all function data point values within specified interval.">getRawData()</a> method if invoked with <em>zeroAdj</em> = <em>false</em>, <em>shift</em> = 0.0 and <em>scale</em> = 1.0, however, the former method will be more efficient in that case. </p>
 
-<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#a3785735dd3b8cb04ca86721f1ebcf7a4">FiDeviceFunctionBase</a>.</p>
+<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#ac34d03b4795c1224c579661053fc1fec">FiDeviceFunctionBase</a>.</p>
 
 </div>
 </div>
@@ -1164,7 +1096,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> &amp;&#160;</td>
           <td class="paramname"><em>header</em>&#160;</td>
         </tr>
         <tr>
@@ -1192,52 +1124,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="aa425cb412236bb7b357b3d9de6a13671"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa425cb412236bb7b357b3d9de6a13671">&#9670;&nbsp;</a></span>readLine()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">char * FiASCFile::readLine </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a>&#160;</td>
-          <td class="paramname"><em>fd</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>commentsOnly</em> = <code>false</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Reads one line of data from specified file. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">fd</td><td>File descriptor to read from </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">commentsOnly</td><td>If <em>true</em>, only read comment lines </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Pointer to a static buffer containing the last read line </dd></dl>
-
-</div>
-</div>
 <a id="acc175dc0d358532413c561116f3b1b22"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acc175dc0d358532413c561116f3b1b22">&#9670;&nbsp;</a></span>readNext()</h2>
 
@@ -1262,7 +1148,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>values</em>&#160;</td>
         </tr>
         <tr>
@@ -1303,13 +1189,13 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">bool FiASCFile::setData </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>x</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="classFiASCFile.html#a6208db376e86874bfcb67687a9a85078">Doubles</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classFiDeviceFunctionBase.html#a42e7d364db956d05f151f43b374463ce">Doubles</a> &amp;&#160;</td>
           <td class="paramname"><em>y</em>&#160;</td>
         </tr>
         <tr>
@@ -1327,7 +1213,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Adds a channel to current file by interpolation. </p>
 
-<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#a739586a16f30d5030441fb9cb2e3d2c4">FiDeviceFunctionBase</a>.</p>
+<p>Implements <a class="el" href="classFiDeviceFunctionBase.html#a7afd1b372a094dd29b9d69de0f3be275">FiDeviceFunctionBase</a>.</p>
 
 </div>
 </div>
@@ -1496,7 +1382,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFiASCFile.html#aa299b55659dc70a6c2c1588f297b98b8">Strings</a> FiASCFile::chn</td>
+          <td class="memname"><a class="el" href="classFiDeviceFunctionBase.html#a4ee22827e6b81c1cf5e6fbf467fd6abd">Strings</a> FiASCFile::chn</td>
         </tr>
       </table>
   </td>
@@ -1592,7 +1478,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFiASCFile.html#ac0e5e2e69d586097b773341b7753bcb4">ValuesMap</a> FiASCFile::myValues</td>
+          <td class="memname"><a class="el" href="classFiASCFile.html#af2b30a167cf7c13b939a0bd50247588c">ValuesMap</a> FiASCFile::myValues</td>
         </tr>
       </table>
   </td>
@@ -1640,7 +1526,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">ValuesIter</a> FiASCFile::vit0</td>
+          <td class="memname"><a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">ValuesIter</a> FiASCFile::vit0</td>
         </tr>
       </table>
   </td>
@@ -1664,7 +1550,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFiASCFile.html#a42e7132612699b642638ec05edbbb2cc">ValuesIter</a> FiASCFile::vit1</td>
+          <td class="memname"><a class="el" href="classFiASCFile.html#a1ddbe20c97304ee213077cec91566a76">ValuesIter</a> FiASCFile::vit1</td>
         </tr>
       </table>
   </td>
@@ -1685,7 +1571,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

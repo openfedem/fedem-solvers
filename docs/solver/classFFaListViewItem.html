@@ -153,16 +153,16 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-types"></a>
 Private Types</h2></td></tr>
-<tr class="memitem:a25dd4c64fc0b90662d9666fcf2853a4a"><td class="memItemLeft" align="right" valign="top">typedef std::pair&lt; int, bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a25dd4c64fc0b90662d9666fcf2853a4a">FFaPosExpPair</a></td></tr>
-<tr class="memdesc:a25dd4c64fc0b90662d9666fcf2853a4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Position in list view and whether the item is expanded or not.  <a href="classFFaListViewItem.html#a25dd4c64fc0b90662d9666fcf2853a4a">More...</a><br /></td></tr>
-<tr class="separator:a25dd4c64fc0b90662d9666fcf2853a4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a46d7d382a1b1b710da6bd7d518bd8d4a"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; char const  *, <a class="el" href="classFFaListViewItem.html#a25dd4c64fc0b90662d9666fcf2853a4a">FFaPosExpPair</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a46d7d382a1b1b710da6bd7d518bd8d4a">FFaPosExpMap</a></td></tr>
-<tr class="memdesc:a46d7d382a1b1b710da6bd7d518bd8d4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">List view name to position and whether the item is expanded mapping.  <a href="classFFaListViewItem.html#a46d7d382a1b1b710da6bd7d518bd8d4a">More...</a><br /></td></tr>
-<tr class="separator:a46d7d382a1b1b710da6bd7d518bd8d4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a666c3ce879b81700c7a81db6680fab79"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a666c3ce879b81700c7a81db6680fab79">FFaPosExpPair</a> = std::pair&lt; int, bool &gt;</td></tr>
+<tr class="memdesc:a666c3ce879b81700c7a81db6680fab79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Position in list view and whether the item is expanded or not.  <a href="classFFaListViewItem.html#a666c3ce879b81700c7a81db6680fab79">More...</a><br /></td></tr>
+<tr class="separator:a666c3ce879b81700c7a81db6680fab79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fabed9b5c1e5443c254beea3d750271"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a8fabed9b5c1e5443c254beea3d750271">FFaPosExpMap</a> = std::map&lt; char const  *, <a class="el" href="classFFaListViewItem.html#a666c3ce879b81700c7a81db6680fab79">FFaPosExpPair</a> &gt;</td></tr>
+<tr class="memdesc:a8fabed9b5c1e5443c254beea3d750271"><td class="mdescLeft">&#160;</td><td class="mdescRight">List view name to position and whether the item is expanded mapping.  <a href="classFFaListViewItem.html#a8fabed9b5c1e5443c254beea3d750271">More...</a><br /></td></tr>
+<tr class="separator:a8fabed9b5c1e5443c254beea3d750271"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a5bc5b0b7a60f9a799fd2aa8da7d0501f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaListViewItem.html#a46d7d382a1b1b710da6bd7d518bd8d4a">FFaPosExpMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a5bc5b0b7a60f9a799fd2aa8da7d0501f">posExpInfo</a></td></tr>
+<tr class="memitem:a5bc5b0b7a60f9a799fd2aa8da7d0501f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaListViewItem.html#a8fabed9b5c1e5443c254beea3d750271">FFaPosExpMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaListViewItem.html#a5bc5b0b7a60f9a799fd2aa8da7d0501f">posExpInfo</a></td></tr>
 <tr class="memdesc:a5bc5b0b7a60f9a799fd2aa8da7d0501f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Position and expand status mapping.  <a href="classFFaListViewItem.html#a5bc5b0b7a60f9a799fd2aa8da7d0501f">More...</a><br /></td></tr>
 <tr class="separator:a5bc5b0b7a60f9a799fd2aa8da7d0501f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -186,8 +186,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p>Base class for list view items. </p>
 <p>Every item that should live inside a list view must be an <a class="el" href="classFFaListViewItem.html" title="Base class for list view items.">FFaListViewItem</a>. The item can have an explicit list view position, but if it doesn't the list view will sort on item IDs, and if that doesn't exist either, the items will be positioned in the order of occurence. </p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
-<a id="a46d7d382a1b1b710da6bd7d518bd8d4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46d7d382a1b1b710da6bd7d518bd8d4a">&#9670;&nbsp;</a></span>FFaPosExpMap</h2>
+<a id="a8fabed9b5c1e5443c254beea3d750271"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fabed9b5c1e5443c254beea3d750271">&#9670;&nbsp;</a></span>FFaPosExpMap</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,7 +196,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::map&lt;char const*,<a class="el" href="classFFaListViewItem.html#a25dd4c64fc0b90662d9666fcf2853a4a">FFaPosExpPair</a>&gt; <a class="el" href="classFFaListViewItem.html#a46d7d382a1b1b710da6bd7d518bd8d4a">FFaListViewItem::FFaPosExpMap</a></td>
+          <td class="memname">using <a class="el" href="classFFaListViewItem.html#a8fabed9b5c1e5443c254beea3d750271">FFaListViewItem::FFaPosExpMap</a> =  std::map&lt;char const*,<a class="el" href="classFFaListViewItem.html#a666c3ce879b81700c7a81db6680fab79">FFaPosExpPair</a>&gt;</td>
         </tr>
       </table>
   </td>
@@ -210,8 +210,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a25dd4c64fc0b90662d9666fcf2853a4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25dd4c64fc0b90662d9666fcf2853a4a">&#9670;&nbsp;</a></span>FFaPosExpPair</h2>
+<a id="a666c3ce879b81700c7a81db6680fab79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a666c3ce879b81700c7a81db6680fab79">&#9670;&nbsp;</a></span>FFaPosExpPair</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220,7 +220,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::pair&lt;int,bool&gt; <a class="el" href="classFFaListViewItem.html#a25dd4c64fc0b90662d9666fcf2853a4a">FFaListViewItem::FFaPosExpPair</a></td>
+          <td class="memname">using <a class="el" href="classFFaListViewItem.html#a666c3ce879b81700c7a81db6680fab79">FFaListViewItem::FFaPosExpPair</a> =  std::pair&lt;int,bool&gt;</td>
         </tr>
       </table>
   </td>
@@ -456,7 +456,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFFaListViewItem.html#a46d7d382a1b1b710da6bd7d518bd8d4a">FFaPosExpMap</a>* FFaListViewItem::posExpInfo</td>
+          <td class="memname"><a class="el" href="classFFaListViewItem.html#a8fabed9b5c1e5443c254beea3d750271">FFaPosExpMap</a>* FFaListViewItem::posExpInfo</td>
         </tr>
       </table>
   </td>
@@ -477,7 +477,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

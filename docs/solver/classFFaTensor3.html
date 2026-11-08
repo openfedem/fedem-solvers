@@ -73,118 +73,164 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Class to represent a 3D symmetric tensor.  
+ <a href="classFFaTensor3.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFaTensor3_8H_source.html">FFaTensor3.H</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3935a00482522b1ae87f5c3396e85b90"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a3935a00482522b1ae87f5c3396e85b90">FFaTensor3</a> (double d=0.0)</td></tr>
+<tr class="memdesc:a3935a00482522b1ae87f5c3396e85b90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor initializing the tensor to 0 (or given value).  <a href="classFFaTensor3.html#a3935a00482522b1ae87f5c3396e85b90">More...</a><br /></td></tr>
 <tr class="separator:a3935a00482522b1ae87f5c3396e85b90"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a472e78dcab8ea53606bb4f43e61faf2a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a472e78dcab8ea53606bb4f43e61faf2a">FFaTensor3</a> (const float *t)</td></tr>
+<tr class="memdesc:a472e78dcab8ea53606bb4f43e61faf2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a tensor from a float array.  <a href="classFFaTensor3.html#a472e78dcab8ea53606bb4f43e61faf2a">More...</a><br /></td></tr>
 <tr class="separator:a472e78dcab8ea53606bb4f43e61faf2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae5a51e776131e057dd461eaa9cb7b1af"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ae5a51e776131e057dd461eaa9cb7b1af">FFaTensor3</a> (const double *t)</td></tr>
+<tr class="memdesc:ae5a51e776131e057dd461eaa9cb7b1af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a tensor from a double array.  <a href="classFFaTensor3.html#ae5a51e776131e057dd461eaa9cb7b1af">More...</a><br /></td></tr>
 <tr class="separator:ae5a51e776131e057dd461eaa9cb7b1af"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a794ae3a47e89078cabc68b470a487a26"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a794ae3a47e89078cabc68b470a487a26">FFaTensor3</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;t)</td></tr>
-<tr class="separator:a794ae3a47e89078cabc68b470a487a26"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc4c18282bc5517d61de9bd189aefd2c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#abc4c18282bc5517d61de9bd189aefd2c">FFaTensor3</a> (const <a class="el" href="classFFaTensor2.html">FFaTensor2</a> &amp;t)</td></tr>
+<tr class="memdesc:abc4c18282bc5517d61de9bd189aefd2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor for casting from <a class="el" href="classFFaTensor2.html" title="Class to represent a 2D symmetrical tensor.">FFaTensor2</a>.  <a href="classFFaTensor3.html#abc4c18282bc5517d61de9bd189aefd2c">More...</a><br /></td></tr>
 <tr class="separator:abc4c18282bc5517d61de9bd189aefd2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7ad83e95ebbda09cafdeb9d1e823dc31"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a7ad83e95ebbda09cafdeb9d1e823dc31">FFaTensor3</a> (const <a class="el" href="classFFaTensor1.html">FFaTensor1</a> &amp;t)</td></tr>
+<tr class="memdesc:a7ad83e95ebbda09cafdeb9d1e823dc31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy constructor for casting from <a class="el" href="classFFaTensor1.html" title="Class to represent a 1D simple tensor.">FFaTensor1</a>.  <a href="classFFaTensor3.html#a7ad83e95ebbda09cafdeb9d1e823dc31">More...</a><br /></td></tr>
 <tr class="separator:a7ad83e95ebbda09cafdeb9d1e823dc31"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae0611249732436cec0857c12d7774427"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ae0611249732436cec0857c12d7774427">FFaTensor3</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v)</td></tr>
+<tr class="memdesc:ae0611249732436cec0857c12d7774427"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a diagonal tensor from a vector.  <a href="classFFaTensor3.html#ae0611249732436cec0857c12d7774427">More...</a><br /></td></tr>
 <tr class="separator:ae0611249732436cec0857c12d7774427"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a37e10fc28ebf6177cdf0d3d708a080aa"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a37e10fc28ebf6177cdf0d3d708a080aa">FFaTensor3</a> (double t11, double t22, double t33, double t12=0.0, double t13=0.0, double t23=0.0)</td></tr>
+<tr class="memdesc:a37e10fc28ebf6177cdf0d3d708a080aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating a tensor from 3 to 6 component values.  <a href="classFFaTensor3.html#a37e10fc28ebf6177cdf0d3d708a080aa">More...</a><br /></td></tr>
 <tr class="separator:a37e10fc28ebf6177cdf0d3d708a080aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a99889ce0ca6a8df1fbdc72525d5f7f5e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a99889ce0ca6a8df1fbdc72525d5f7f5e">FFaTensor3</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v3)</td></tr>
+<tr class="memdesc:a99889ce0ca6a8df1fbdc72525d5f7f5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor creating an intertia tensor of a tetrahedron.  <a href="classFFaTensor3.html#a99889ce0ca6a8df1fbdc72525d5f7f5e">More...</a><br /></td></tr>
 <tr class="separator:a99889ce0ca6a8df1fbdc72525d5f7f5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa7451a3837cda123f0108491fea10149"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aa7451a3837cda123f0108491fea10149">fill</a> (double d)</td></tr>
+<tr class="memdesc:aa7451a3837cda123f0108491fea10149"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes all tensor components to the given value.  <a href="classFFaTensor3.html#aa7451a3837cda123f0108491fea10149">More...</a><br /></td></tr>
 <tr class="separator:aa7451a3837cda123f0108491fea10149"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aec6c2f4836f6c277455e491f78c5ac31"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aec6c2f4836f6c277455e491f78c5ac31">operator=</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;t)</td></tr>
-<tr class="separator:aec6c2f4836f6c277455e491f78c5ac31"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1d70334d4c56d2b91e49fd5dfe7b330c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a1d70334d4c56d2b91e49fd5dfe7b330c">operator=</a> (const <a class="el" href="classFFaTensor1.html">FFaTensor1</a> &amp;t)</td></tr>
+<tr class="memdesc:a1d70334d4c56d2b91e49fd5dfe7b330c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Overloaded assignment operator.  <a href="classFFaTensor3.html#a1d70334d4c56d2b91e49fd5dfe7b330c">More...</a><br /></td></tr>
 <tr class="separator:a1d70334d4c56d2b91e49fd5dfe7b330c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adb858854925deaa0114b6c45e0786921"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#adb858854925deaa0114b6c45e0786921">operator=</a> (const <a class="el" href="classFFaTensor2.html">FFaTensor2</a> &amp;t)</td></tr>
+<tr class="memdesc:adb858854925deaa0114b6c45e0786921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Overloaded assignment operator.  <a href="classFFaTensor3.html#adb858854925deaa0114b6c45e0786921">More...</a><br /></td></tr>
 <tr class="separator:adb858854925deaa0114b6c45e0786921"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a781ad55a3612641c03056bf02d48c667"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a781ad55a3612641c03056bf02d48c667">operator+=</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;t)</td></tr>
+<tr class="memdesc:a781ad55a3612641c03056bf02d48c667"><td class="mdescLeft">&#160;</td><td class="mdescRight">Addition operator.  <a href="classFFaTensor3.html#a781ad55a3612641c03056bf02d48c667">More...</a><br /></td></tr>
 <tr class="separator:a781ad55a3612641c03056bf02d48c667"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9809213cea6b2d78cd89c3ca5e0be818"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a9809213cea6b2d78cd89c3ca5e0be818">operator-=</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;t)</td></tr>
+<tr class="memdesc:a9809213cea6b2d78cd89c3ca5e0be818"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtraction operator.  <a href="classFFaTensor3.html#a9809213cea6b2d78cd89c3ca5e0be818">More...</a><br /></td></tr>
 <tr class="separator:a9809213cea6b2d78cd89c3ca5e0be818"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7214da16fb85ac0c8a1680aacc6f4bd0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a7214da16fb85ac0c8a1680aacc6f4bd0">operator*=</a> (double d)</td></tr>
+<tr class="memdesc:a7214da16fb85ac0c8a1680aacc6f4bd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator (multiplication by a scalar).  <a href="classFFaTensor3.html#a7214da16fb85ac0c8a1680aacc6f4bd0">More...</a><br /></td></tr>
 <tr class="separator:a7214da16fb85ac0c8a1680aacc6f4bd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf06c1604f05f0d07535f3ad6b83321a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aaf06c1604f05f0d07535f3ad6b83321a">operator/=</a> (double d)</td></tr>
+<tr class="memdesc:aaf06c1604f05f0d07535f3ad6b83321a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator (division by a scalar).  <a href="classFFaTensor3.html#aaf06c1604f05f0d07535f3ad6b83321a">More...</a><br /></td></tr>
 <tr class="separator:aaf06c1604f05f0d07535f3ad6b83321a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab0fe6bf86c9b15045978df5c28badca2"><td class="memItemLeft" align="right" valign="top">const double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ab0fe6bf86c9b15045978df5c28badca2">getPt</a> () const</td></tr>
+<tr class="memdesc:ab0fe6bf86c9b15045978df5c28badca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accesses the internal array (read only).  <a href="classFFaTensor3.html#ab0fe6bf86c9b15045978df5c28badca2">More...</a><br /></td></tr>
 <tr class="separator:ab0fe6bf86c9b15045978df5c28badca2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4ba0573f3d9c855324d2098a7647999"><td class="memItemLeft" align="right" valign="top">double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aa4ba0573f3d9c855324d2098a7647999">getPt</a> ()</td></tr>
+<tr class="memdesc:aa4ba0573f3d9c855324d2098a7647999"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accesses the internal array (for update).  <a href="classFFaTensor3.html#aa4ba0573f3d9c855324d2098a7647999">More...</a><br /></td></tr>
 <tr class="separator:aa4ba0573f3d9c855324d2098a7647999"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa0c8aa0ef8533db5ee4713cad9f0ad03"><td class="memItemLeft" align="right" valign="top">const double &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aa0c8aa0ef8533db5ee4713cad9f0ad03">operator[]</a> (int i) const</td></tr>
+<tr class="memdesc:aa0c8aa0ef8533db5ee4713cad9f0ad03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero-based indexing operator (read only).  <a href="classFFaTensor3.html#aa0c8aa0ef8533db5ee4713cad9f0ad03">More...</a><br /></td></tr>
 <tr class="separator:aa0c8aa0ef8533db5ee4713cad9f0ad03"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a593fa9f7b78f92f8461666304891bd1b"><td class="memItemLeft" align="right" valign="top">double &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a593fa9f7b78f92f8461666304891bd1b">operator[]</a> (int i)</td></tr>
+<tr class="memdesc:a593fa9f7b78f92f8461666304891bd1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zero-based indexing operator (for update).  <a href="classFFaTensor3.html#a593fa9f7b78f92f8461666304891bd1b">More...</a><br /></td></tr>
 <tr class="separator:a593fa9f7b78f92f8461666304891bd1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a25907f92da5d196148ab91b2472e0876"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a25907f92da5d196148ab91b2472e0876">rotate</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;rotMx)</td></tr>
+<tr class="memdesc:a25907f92da5d196148ab91b2472e0876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotates the tensor to the given coordinate system.  <a href="classFFaTensor3.html#a25907f92da5d196148ab91b2472e0876">More...</a><br /></td></tr>
 <tr class="separator:a25907f92da5d196148ab91b2472e0876"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7dd684b45d97fa8b78f7c6138cfbd38a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a7dd684b45d97fa8b78f7c6138cfbd38a">rotate</a> (const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;rotMx)</td></tr>
+<tr class="memdesc:a7dd684b45d97fa8b78f7c6138cfbd38a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rotates the tensor to the given coordinate system.  <a href="classFFaTensor3.html#a7dd684b45d97fa8b78f7c6138cfbd38a">More...</a><br /></td></tr>
 <tr class="separator:a7dd684b45d97fa8b78f7c6138cfbd38a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30726dda91843764db4ca7b94d0bfcca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a30726dda91843764db4ca7b94d0bfcca">makeInertia</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v1, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v2, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v3)</td></tr>
+<tr class="memdesc:a30726dda91843764db4ca7b94d0bfcca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes the inertia tensor of a tetrahedron defined by three points.  <a href="classFFaTensor3.html#a30726dda91843764db4ca7b94d0bfcca">More...</a><br /></td></tr>
 <tr class="separator:a30726dda91843764db4ca7b94d0bfcca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2af73f2973d5563d1af3062bf6ee11ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a2af73f2973d5563d1af3062bf6ee11ce">translateInertia</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;x, double mass)</td></tr>
+<tr class="memdesc:a2af73f2973d5563d1af3062bf6ee11ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translates an inertia tensor using the parallel-axis theorem.  <a href="classFFaTensor3.html#a2af73f2973d5563d1af3062bf6ee11ce">More...</a><br /></td></tr>
 <tr class="separator:a2af73f2973d5563d1af3062bf6ee11ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a13238e742f8b0a0e2e30b01a538967e5"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a13238e742f8b0a0e2e30b01a538967e5">vonMises</a> () const</td></tr>
+<tr class="memdesc:a13238e742f8b0a0e2e30b01a538967e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the von Mises value of the tensor.  <a href="classFFaTensor3.html#a13238e742f8b0a0e2e30b01a538967e5">More...</a><br /></td></tr>
 <tr class="separator:a13238e742f8b0a0e2e30b01a538967e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2c67d774ed7acfd379b3db03181f593"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#aa2c67d774ed7acfd379b3db03181f593">maxShear</a> () const</td></tr>
+<tr class="memdesc:aa2c67d774ed7acfd379b3db03181f593"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the max shear value of the tensor.  <a href="classFFaTensor3.html#aa2c67d774ed7acfd379b3db03181f593">More...</a><br /></td></tr>
 <tr class="separator:aa2c67d774ed7acfd379b3db03181f593"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae68bfd9d7665535935ef9386f17c1ff6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ae68bfd9d7665535935ef9386f17c1ff6">maxShear</a> (<a class="el" href="classFaVec3.html">FaVec3</a> &amp;v) const</td></tr>
+<tr class="memdesc:ae68bfd9d7665535935ef9386f17c1ff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the max shear of the tensor as a directed vector.  <a href="classFFaTensor3.html#ae68bfd9d7665535935ef9386f17c1ff6">More...</a><br /></td></tr>
 <tr class="separator:ae68bfd9d7665535935ef9386f17c1ff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39c72d098db8943805ceca61dab71616"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a39c72d098db8943805ceca61dab71616">maxPrinsipal</a> (bool absMax=false) const</td></tr>
+<tr class="memdesc:a39c72d098db8943805ceca61dab71616"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the max or absolute max principal value of the tensor.  <a href="classFFaTensor3.html#a39c72d098db8943805ceca61dab71616">More...</a><br /></td></tr>
 <tr class="separator:a39c72d098db8943805ceca61dab71616"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ac766421e04c5ebad5159a4eaca48aa"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a6ac766421e04c5ebad5159a4eaca48aa">middlePrinsipal</a> () const</td></tr>
+<tr class="memdesc:a6ac766421e04c5ebad5159a4eaca48aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the middle principal value of the tensor.  <a href="classFFaTensor3.html#a6ac766421e04c5ebad5159a4eaca48aa">More...</a><br /></td></tr>
 <tr class="separator:a6ac766421e04c5ebad5159a4eaca48aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a01a200409a5147441ae8e87034b26f66"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a01a200409a5147441ae8e87034b26f66">minPrinsipal</a> () const</td></tr>
+<tr class="memdesc:a01a200409a5147441ae8e87034b26f66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the min principal value of the tensor.  <a href="classFFaTensor3.html#a01a200409a5147441ae8e87034b26f66">More...</a><br /></td></tr>
 <tr class="separator:a01a200409a5147441ae8e87034b26f66"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a7cd34cc4adeb36f21600eb99645770"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a0a7cd34cc4adeb36f21600eb99645770">prinsipalValues</a> (double &amp;max, double &amp;middle, double &amp;min) const</td></tr>
+<tr class="memdesc:a0a7cd34cc4adeb36f21600eb99645770"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the principal values of the tensor.  <a href="classFFaTensor3.html#a0a7cd34cc4adeb36f21600eb99645770">More...</a><br /></td></tr>
 <tr class="separator:a0a7cd34cc4adeb36f21600eb99645770"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad6e4550e3ac0c3c15a916b6040c1e3d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ad6e4550e3ac0c3c15a916b6040c1e3d3">prinsipalValues</a> (<a class="el" href="classFaVec3.html">FaVec3</a> &amp;values, <a class="el" href="classFaMat33.html">FaMat33</a> &amp;rotation) const</td></tr>
+<tr class="memdesc:ad6e4550e3ac0c3c15a916b6040c1e3d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the principal directions and associated values of the tensor.  <a href="classFFaTensor3.html#ad6e4550e3ac0c3c15a916b6040c1e3d3">More...</a><br /></td></tr>
 <tr class="separator:ad6e4550e3ac0c3c15a916b6040c1e3d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:ad1fab5358a2a9dba4859fcddf9d3fbda"><td class="memItemLeft" align="right" valign="top">std::array&lt; double, 6 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ad1fab5358a2a9dba4859fcddf9d3fbda">myT</a></td></tr>
+<tr class="memdesc:ad1fab5358a2a9dba4859fcddf9d3fbda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tensor component values (11,22,33,12,13,23)  <a href="classFFaTensor3.html#ad1fab5358a2a9dba4859fcddf9d3fbda">More...</a><br /></td></tr>
 <tr class="separator:ad1fab5358a2a9dba4859fcddf9d3fbda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:ae8e6c636998eed05a41581c752b9413f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ae8e6c636998eed05a41581c752b9413f">operator-</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:ae8e6c636998eed05a41581c752b9413f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unary negation operator.  <a href="classFFaTensor3.html#ae8e6c636998eed05a41581c752b9413f">More...</a><br /></td></tr>
 <tr class="separator:ae8e6c636998eed05a41581c752b9413f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a40686ab51254d04fe8b8c0b4ef172cff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a40686ab51254d04fe8b8c0b4ef172cff">operator+</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a40686ab51254d04fe8b8c0b4ef172cff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global addition operator.  <a href="classFFaTensor3.html#a40686ab51254d04fe8b8c0b4ef172cff">More...</a><br /></td></tr>
 <tr class="separator:a40686ab51254d04fe8b8c0b4ef172cff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a66a2485086e7ce7ee50f38c99c406910"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a66a2485086e7ce7ee50f38c99c406910">operator-</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a66a2485086e7ce7ee50f38c99c406910"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global subtraction operator.  <a href="classFFaTensor3.html#a66a2485086e7ce7ee50f38c99c406910">More...</a><br /></td></tr>
 <tr class="separator:a66a2485086e7ce7ee50f38c99c406910"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab25c6c3b886b02f7ed991d1536c2a4a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ab25c6c3b886b02f7ed991d1536c2a4a4">operator*</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, double)</td></tr>
+<tr class="memdesc:ab25c6c3b886b02f7ed991d1536c2a4a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, multiplication of a tensor and a scalar.  <a href="classFFaTensor3.html#ab25c6c3b886b02f7ed991d1536c2a4a4">More...</a><br /></td></tr>
 <tr class="separator:ab25c6c3b886b02f7ed991d1536c2a4a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a163dffaab15209dcbd7d03b262a1a70f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a163dffaab15209dcbd7d03b262a1a70f">operator*</a> (double, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a163dffaab15209dcbd7d03b262a1a70f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, multiplication of a scalar and a tensor.  <a href="classFFaTensor3.html#a163dffaab15209dcbd7d03b262a1a70f">More...</a><br /></td></tr>
 <tr class="separator:a163dffaab15209dcbd7d03b262a1a70f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6402219c8e4eb37ebbe054fae054a377"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a6402219c8e4eb37ebbe054fae054a377">operator/</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, double)</td></tr>
+<tr class="memdesc:a6402219c8e4eb37ebbe054fae054a377"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scaling operator, division by a scalar.  <a href="classFFaTensor3.html#a6402219c8e4eb37ebbe054fae054a377">More...</a><br /></td></tr>
 <tr class="separator:a6402219c8e4eb37ebbe054fae054a377"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a895e0dec28f08b663aaca1942d56128d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a895e0dec28f08b663aaca1942d56128d">operator==</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a895e0dec28f08b663aaca1942d56128d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality operator,.  <a href="classFFaTensor3.html#a895e0dec28f08b663aaca1942d56128d">More...</a><br /></td></tr>
 <tr class="separator:a895e0dec28f08b663aaca1942d56128d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a96adbf91570aed8aa51c64b3e0900a72"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a96adbf91570aed8aa51c64b3e0900a72">operator!=</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a96adbf91570aed8aa51c64b3e0900a72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inequality operator,.  <a href="classFFaTensor3.html#a96adbf91570aed8aa51c64b3e0900a72">More...</a><br /></td></tr>
 <tr class="separator:a96adbf91570aed8aa51c64b3e0900a72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6fd0d68524cbc461ade9dafb9bb51154"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a6fd0d68524cbc461ade9dafb9bb51154">operator*</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;)</td></tr>
+<tr class="memdesc:a6fd0d68524cbc461ade9dafb9bb51154"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a tensor and a rotation matrix.  <a href="classFFaTensor3.html#a6fd0d68524cbc461ade9dafb9bb51154">More...</a><br /></td></tr>
 <tr class="separator:a6fd0d68524cbc461ade9dafb9bb51154"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a037773996e5c4770423362114e478fea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a037773996e5c4770423362114e478fea">operator*</a> (const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;, const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;)</td></tr>
+<tr class="memdesc:a037773996e5c4770423362114e478fea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a tensor and a position matrix.  <a href="classFFaTensor3.html#a037773996e5c4770423362114e478fea">More...</a><br /></td></tr>
 <tr class="separator:a037773996e5c4770423362114e478fea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac27a6050b80e5156a461ad941791986e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ac27a6050b80e5156a461ad941791986e">operator*</a> (const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:ac27a6050b80e5156a461ad941791986e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a rotation matrix and a tensor.  <a href="classFFaTensor3.html#ac27a6050b80e5156a461ad941791986e">More...</a><br /></td></tr>
 <tr class="separator:ac27a6050b80e5156a461ad941791986e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ef039e1fbcba3c2d45bc85146afe50d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaTensor3.html">FFaTensor3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a6ef039e1fbcba3c2d45bc85146afe50d">operator*</a> (const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a6ef039e1fbcba3c2d45bc85146afe50d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplication of a position matrix and a tensor.  <a href="classFFaTensor3.html#a6ef039e1fbcba3c2d45bc85146afe50d">More...</a><br /></td></tr>
 <tr class="separator:a6ef039e1fbcba3c2d45bc85146afe50d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a610b60215012aac79191f4a4dc4f236b"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#a610b60215012aac79191f4a4dc4f236b">operator&lt;&lt;</a> (std::ostream &amp;, const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:a610b60215012aac79191f4a4dc4f236b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Printing operator.  <a href="classFFaTensor3.html#a610b60215012aac79191f4a4dc4f236b">More...</a><br /></td></tr>
 <tr class="separator:a610b60215012aac79191f4a4dc4f236b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ada3a2c6c234e9cf7fb614030ae0d1718"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaTensor3.html#ada3a2c6c234e9cf7fb614030ae0d1718">operator&gt;&gt;</a> (std::istream &amp;, <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;)</td></tr>
+<tr class="memdesc:ada3a2c6c234e9cf7fb614030ae0d1718"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reading operator.  <a href="classFFaTensor3.html#ada3a2c6c234e9cf7fb614030ae0d1718">More...</a><br /></td></tr>
 <tr class="separator:ada3a2c6c234e9cf7fb614030ae0d1718"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Class to represent a 3D symmetrical tensor. Tensor layout: T = {t11, t22, t33, t12, t13, t23} </p>
-</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<div class="textblock"><p>Class to represent a 3D symmetric tensor. </p>
+<p>Tensor layout: </p><div class="fragment"><div class="line">T = {t11, t22, t33, t12, t13, t23}</div>
+</div><!-- fragment --> </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3935a00482522b1ae87f5c3396e85b90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3935a00482522b1ae87f5c3396e85b90">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[1/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3935a00482522b1ae87f5c3396e85b90">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[1/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -207,10 +253,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Default constructor initializing the tensor to 0 (or given value). </p>
+
 </div>
 </div>
 <a id="a472e78dcab8ea53606bb4f43e61faf2a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a472e78dcab8ea53606bb4f43e61faf2a">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[2/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a472e78dcab8ea53606bb4f43e61faf2a">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[2/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -233,10 +281,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Constructor creating a tensor from a float array. </p>
+
 </div>
 </div>
 <a id="ae5a51e776131e057dd461eaa9cb7b1af"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae5a51e776131e057dd461eaa9cb7b1af">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[3/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5a51e776131e057dd461eaa9cb7b1af">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[3/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -259,36 +309,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a794ae3a47e89078cabc68b470a487a26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a794ae3a47e89078cabc68b470a487a26">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[4/9]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">FFaTensor3::FFaTensor3 </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>t</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Constructor creating a tensor from a double array. </p>
 
 </div>
 </div>
 <a id="abc4c18282bc5517d61de9bd189aefd2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc4c18282bc5517d61de9bd189aefd2c">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[5/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abc4c18282bc5517d61de9bd189aefd2c">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[4/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -303,10 +329,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Copy constructor for casting from <a class="el" href="classFFaTensor2.html" title="Class to represent a 2D symmetrical tensor.">FFaTensor2</a>. </p>
+
 </div>
 </div>
 <a id="a7ad83e95ebbda09cafdeb9d1e823dc31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7ad83e95ebbda09cafdeb9d1e823dc31">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[6/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ad83e95ebbda09cafdeb9d1e823dc31">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[5/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -321,10 +349,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Copy constructor for casting from <a class="el" href="classFFaTensor1.html" title="Class to represent a 1D simple tensor.">FFaTensor1</a>. </p>
+
 </div>
 </div>
 <a id="ae0611249732436cec0857c12d7774427"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0611249732436cec0857c12d7774427">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[7/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0611249732436cec0857c12d7774427">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[6/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -339,10 +369,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Constructor creating a diagonal tensor from a vector. </p>
+
 </div>
 </div>
 <a id="a37e10fc28ebf6177cdf0d3d708a080aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a37e10fc28ebf6177cdf0d3d708a080aa">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[8/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a37e10fc28ebf6177cdf0d3d708a080aa">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[7/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -399,10 +431,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Constructor creating a tensor from 3 to 6 component values. </p>
+
 </div>
 </div>
 <a id="a99889ce0ca6a8df1fbdc72525d5f7f5e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a99889ce0ca6a8df1fbdc72525d5f7f5e">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[9/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a99889ce0ca6a8df1fbdc72525d5f7f5e">&#9670;&nbsp;</a></span>FFaTensor3() <span class="overload">[8/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -441,6 +475,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Constructor creating an intertia tensor of a tetrahedron. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
@@ -468,6 +504,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Initializes all tensor components to the given value. </p>
+
 </div>
 </div>
 <a id="aa4ba0573f3d9c855324d2098a7647999"></a>
@@ -493,6 +531,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Accesses the internal array (for update). </p>
+
 </div>
 </div>
 <a id="ab0fe6bf86c9b15045978df5c28badca2"></a>
@@ -517,6 +557,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Accesses the internal array (read only). </p>
 
 </div>
 </div>
@@ -551,7 +593,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Create the inertia tensor of a tetrahedron spanned by the origin (0,0,0) and the given three points <em>v1</em>, <em>v2</em> and <em>v3</em>. </p>
+
+<p>Makes the inertia tensor of a tetrahedron defined by three points. </p>
+<p>This method create the inertia tensor of the tetrahedron spanned by the origin (0,0,0) and the given three points <em>v1</em>, <em>v2</em> and <em>v3</em>. </p>
 
 </div>
 </div>
@@ -570,7 +614,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the (absolute) max principal of the tensor. If it can't be found, HUGE_VAL will be returned. </p>
+
+<p>Returns the max or absolute max principal value of the tensor. </p>
+<p>HUGE_VAL will be returned if the principal value can not be found. </p>
 
 </div>
 </div>
@@ -588,7 +634,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the max shear value of the tensor. If it can't be found, HUGE_VAL will be returned. </p>
+
+<p>Returns the max shear value of the tensor. </p>
+<p>HUGE_VAL will be returned if the max shear value can not be found. </p>
 
 </div>
 </div>
@@ -607,7 +655,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the max shear of the tensor as a directed vector. If it can't be found, a 0-vector will be returned. </p>
+
+<p>Gets the max shear of the tensor as a directed vector. </p>
+<p>The vector is set to zero if the max shear directions can not be found. </p>
 
 </div>
 </div>
@@ -625,7 +675,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the middle principal of the tensor. If it can't be found, HUGE_VAL will be returned. </p>
+
+<p>Returns the middle principal value of the tensor. </p>
+<p>HUGE_VAL will be returned if the principal value can not be found. </p>
 
 </div>
 </div>
@@ -643,7 +695,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the min principal of the tensor. If it can't be found, HUGE_VAL will be returned. </p>
+
+<p>Returns the min principal value of the tensor. </p>
+<p>HUGE_VAL will be returned if the principal value can not be found. </p>
 
 </div>
 </div>
@@ -671,6 +725,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Scaling operator (multiplication by a scalar). </p>
+
 </div>
 </div>
 <a id="a781ad55a3612641c03056bf02d48c667"></a>
@@ -696,6 +752,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Addition operator. </p>
 
 </div>
 </div>
@@ -723,6 +781,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Subtraction operator. </p>
+
 </div>
 </div>
 <a id="aaf06c1604f05f0d07535f3ad6b83321a"></a>
@@ -749,10 +809,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Scaling operator (division by a scalar). </p>
+
 </div>
 </div>
 <a id="a1d70334d4c56d2b91e49fd5dfe7b330c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d70334d4c56d2b91e49fd5dfe7b330c">&#9670;&nbsp;</a></span>operator=() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d70334d4c56d2b91e49fd5dfe7b330c">&#9670;&nbsp;</a></span>operator=() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -767,10 +829,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Overloaded assignment operator. </p>
+
 </div>
 </div>
 <a id="adb858854925deaa0114b6c45e0786921"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adb858854925deaa0114b6c45e0786921">&#9670;&nbsp;</a></span>operator=() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#adb858854925deaa0114b6c45e0786921">&#9670;&nbsp;</a></span>operator=() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -785,23 +849,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="aec6c2f4836f6c277455e491f78c5ac31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aec6c2f4836f6c277455e491f78c5ac31">&#9670;&nbsp;</a></span>operator=() <span class="overload">[3/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp; FFaTensor3::operator= </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>t</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
+<p>Overloaded assignment operator. </p>
 
 </div>
 </div>
@@ -829,6 +877,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Zero-based indexing operator (for update). </p>
+
 </div>
 </div>
 <a id="aa0c8aa0ef8533db5ee4713cad9f0ad03"></a>
@@ -854,6 +904,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Zero-based indexing operator (read only). </p>
 
 </div>
 </div>
@@ -888,7 +940,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the principal values of the tensor. If they can't be found, HUGE_VAL will be returned. </p>
+
+<p>Gets the principal values of the tensor. </p>
+<p>HUGE_VAL will be returned if the principal values can not be found. </p>
 
 </div>
 </div>
@@ -917,7 +971,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get a valid rotation matrix corresponding to the principal axes of the tensor. The associated principal values are also found in the corresponding order. If the matrix can't be found, the identity will be returned, along with a vector of HUGE_VAL. </p>
+
+<p>Gets the principal directions and associated values of the tensor. </p>
+<p>A valid rotation matrix corresponding to the principal axes of the tensor is calculated. The associated principal values are also found in the corresponding order. If the rotation matrix can't be found, the identity will be returned, along with a vector of HUGE_VAL. </p>
 
 </div>
 </div>
@@ -936,7 +992,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Rotate the tensor to the given CS. </p>
+
+<p>Rotates the tensor to the given coordinate system. </p>
 
 </div>
 </div>
@@ -955,6 +1012,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Rotates the tensor to the given coordinate system. </p>
 
 </div>
 </div>
@@ -983,7 +1042,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Translate an inertia tensor according to the parallel-axis theorem. </p>
+
+<p>Translates an inertia tensor using the parallel-axis theorem. </p>
 
 </div>
 </div>
@@ -1001,7 +1061,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Get the von Mises value of the tensor. </p>
+
+<p>Returns the von Mises value of the tensor. </p>
 
 </div>
 </div>
@@ -1019,13 +1080,13 @@ Friends</h2></td></tr>
           <td class="memname">bool operator!= </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1039,6 +1100,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Inequality operator,. </p>
 
 </div>
 </div>
@@ -1055,13 +1118,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1075,6 +1138,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Multiplication of a rotation matrix and a tensor. </p>
 
 </div>
 </div>
@@ -1091,13 +1156,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1111,6 +1176,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Multiplication of a position matrix and a tensor. </p>
 
 </div>
 </div>
@@ -1127,13 +1194,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1147,6 +1214,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Multiplication of a tensor and a rotation matrix. </p>
 
 </div>
 </div>
@@ -1163,13 +1232,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFaMat34.html">FaMat34</a> &amp;&#160;</td>
-          <td class="paramname"><em>m</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1183,6 +1252,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Multiplication of a tensor and a position matrix. </p>
 
 </div>
 </div>
@@ -1199,13 +1270,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>d</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1219,6 +1290,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, multiplication of a tensor and a scalar. </p>
 
 </div>
 </div>
@@ -1235,13 +1308,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator* </td>
           <td>(</td>
           <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>d</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1255,6 +1328,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, multiplication of a scalar and a tensor. </p>
 
 </div>
 </div>
@@ -1271,13 +1346,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator+ </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1291,6 +1366,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Global addition operator. </p>
 
 </div>
 </div>
@@ -1307,7 +1384,7 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator- </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>t</em></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -1317,7 +1394,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Global operators. </p>
+
+<p>Unary negation operator. </p>
 
 </div>
 </div>
@@ -1334,13 +1412,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator- </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1354,6 +1432,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Global subtraction operator. </p>
 
 </div>
 </div>
@@ -1370,13 +1450,13 @@ Friends</h2></td></tr>
           <td class="memname"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> operator/ </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>d</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1390,6 +1470,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Scaling operator, division by a scalar. </p>
 
 </div>
 </div>
@@ -1406,13 +1488,13 @@ Friends</h2></td></tr>
           <td class="memname">std::ostream&amp; operator&lt;&lt; </td>
           <td>(</td>
           <td class="paramtype">std::ostream &amp;&#160;</td>
-          <td class="paramname"><em>s</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>t</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1426,6 +1508,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Printing operator. </p>
 
 </div>
 </div>
@@ -1442,13 +1526,13 @@ Friends</h2></td></tr>
           <td class="memname">bool operator== </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1462,6 +1546,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Equality operator,. </p>
 
 </div>
 </div>
@@ -1478,13 +1564,13 @@ Friends</h2></td></tr>
           <td class="memname">std::istream&amp; operator&gt;&gt; </td>
           <td>(</td>
           <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>s</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="classFFaTensor3.html">FFaTensor3</a> &amp;&#160;</td>
-          <td class="paramname"><em>t</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -1498,6 +1584,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Reading operator. </p>
 
 </div>
 </div>
@@ -1522,6 +1610,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Tensor component values (11,22,33,12,13,23) </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -1531,7 +1621,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

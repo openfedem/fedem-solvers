@@ -67,12 +67,13 @@ $(function() {
 </div>
 </div><!-- top -->
 <div class="header">
-  <div class="summary">
-<a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">FFaBodyParser.C File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Input and output of <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> objects from file.  
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;fstream&gt;</code><br />
 <code>#include &lt;sstream&gt;</code><br />
@@ -85,213 +86,31 @@ Include dependency graph for FFaBodyParser.C:</div>
 <div class="dyncontent">
 <div class="center"><img src="FFaBodyParser_8C__incl.png" border="0" usemap="#afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBodyParser_8C" alt=""/></div>
 <map name="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBodyParser_8C" id="afedem-foundation_2src_2FFaLib_2FFaAlgebra_2FFaBodyParser_8C">
-<area shape="rect" title=" " alt="" coords="215,5,469,47"/>
+<area shape="rect" title="Input and output of FFaBody objects from file." alt="" coords="215,5,469,47"/>
 <area shape="rect" title=" " alt="" coords="5,95,92,121"/>
 <area shape="rect" title=" " alt="" coords="116,95,189,121"/>
 <area shape="rect" title=" " alt="" coords="214,95,289,121"/>
 <area shape="rect" title=" " alt="" coords="313,95,371,121"/>
 <area shape="rect" title=" " alt="" coords="396,95,461,121"/>
-<area shape="rect" href="FFaBody_8H.html" title=" " alt="" coords="394,169,605,196"/>
-<area shape="rect" href="FFaMat34_8H.html" title=" " alt="" coords="537,95,757,121"/>
+<area shape="rect" href="FFaBody_8H.html" title="Surface tesselation and intersection of volumetric objects." alt="" coords="394,169,605,196"/>
+<area shape="rect" href="FFaMat34_8H.html" title="Position matrices in 3D space." alt="" coords="537,95,757,121"/>
 <area shape="rect" title=" " alt="" coords="240,244,303,271"/>
 <area shape="rect" title=" " alt="" coords="327,244,386,271"/>
-<area shape="rect" href="FFaTensor3_8H.html" title=" " alt="" coords="410,244,639,271"/>
+<area shape="rect" href="FFaTensor3_8H.html" title="2nd order symmetric tensors in 3D space." alt="" coords="410,244,639,271"/>
 <area shape="rect" href="FFaVec3_8H.html" title="Point vectors in 3D space." alt="" coords="663,244,874,271"/>
 <area shape="rect" title=" " alt="" coords="497,319,553,345"/>
 <area shape="rect" title=" " alt="" coords="605,319,685,345"/>
 <area shape="rect" title=" " alt="" coords="737,319,800,345"/>
-<area shape="rect" href="FFaMat33_8H.html" title=" " alt="" coords="683,169,903,196"/>
+<area shape="rect" href="FFaMat33_8H.html" title="Point transformations in 3D space." alt="" coords="683,169,903,196"/>
 </map>
 </div>
-</div><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
-Functions</h2></td></tr>
-<tr class="memitem:a0713b85c6fb4f84af15f91841090640d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaBodyParser_8C.html#a0713b85c6fb4f84af15f91841090640d">getIdentifier</a> (std::istream &amp;in, std::string &amp;identifier, char endChar='}')</td></tr>
-<tr class="separator:a0713b85c6fb4f84af15f91841090640d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9b69f0405fea89dca7e19aa1c6d6a1df"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaBodyParser_8C.html#a9b69f0405fea89dca7e19aa1c6d6a1df">getIdentifier</a> (std::istream &amp;in, std::string &amp;identifier, std::string &amp;label, char &amp;type)</td></tr>
-<tr class="separator:a9b69f0405fea89dca7e19aa1c6d6a1df"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0a07a4dda9ae0fc3c3ba3d80f0dfd290"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaBodyParser_8C.html#a0a07a4dda9ae0fc3c3ba3d80f0dfd290">skipToData</a> (std::istream &amp;in, char beginChar='{')</td></tr>
-<tr class="separator:a0a07a4dda9ae0fc3c3ba3d80f0dfd290"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a70f6021f1f10703a098cc09b60e29661"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaBodyParser_8C.html#a70f6021f1f10703a098cc09b60e29661">skipToDataEnd</a> (std::istream &amp;in, char endChar='}', bool skipAllData=false)</td></tr>
-<tr class="separator:a70f6021f1f10703a098cc09b60e29661"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table>
-<h2 class="groupheader">Function Documentation</h2>
-<a id="a0713b85c6fb4f84af15f91841090640d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0713b85c6fb4f84af15f91841090640d">&#9670;&nbsp;</a></span>getIdentifier() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static bool getIdentifier </td>
-          <td>(</td>
-          <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>in</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::string &amp;&#160;</td>
-          <td class="paramname"><em>identifier</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">char&#160;</td>
-          <td class="paramname"><em>endChar</em> = <code>'}'</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Static helper for reading next keyword from a CAD file. </p>
-
-</div>
-</div>
-<a id="a9b69f0405fea89dca7e19aa1c6d6a1df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9b69f0405fea89dca7e19aa1c6d6a1df">&#9670;&nbsp;</a></span>getIdentifier() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static bool getIdentifier </td>
-          <td>(</td>
-          <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>in</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::string &amp;&#160;</td>
-          <td class="paramname"><em>identifier</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::string &amp;&#160;</td>
-          <td class="paramname"><em>label</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">char &amp;&#160;</td>
-          <td class="paramname"><em>type</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Static helper for reading next keyword and label from a CAD file. </p>
-
-</div>
-</div>
-<a id="a0a07a4dda9ae0fc3c3ba3d80f0dfd290"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0a07a4dda9ae0fc3c3ba3d80f0dfd290">&#9670;&nbsp;</a></span>skipToData()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void skipToData </td>
-          <td>(</td>
-          <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>in</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">char&#160;</td>
-          <td class="paramname"><em>beginChar</em> = <code>'{'</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Static helper moving file pointer to next <em>beginChar</em>. </p>
-
-</div>
-</div>
-<a id="a70f6021f1f10703a098cc09b60e29661"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a70f6021f1f10703a098cc09b60e29661">&#9670;&nbsp;</a></span>skipToDataEnd()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void skipToDataEnd </td>
-          <td>(</td>
-          <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>in</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">char&#160;</td>
-          <td class="paramname"><em>endChar</em> = <code>'}'</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>skipAllData</em> = <code>false</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Static helper moving file pointer to next <em>endChar</em>. </p>
-
-</div>
-</div>
-</div><!-- contents -->
+</div><a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Input and output of <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> objects from file. </p>
+<p>This file contains the definition of some <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> methods that deal with the parsing geometry files to create an instance. It also has a method for exporting the object to Fedem's internal CAD file format. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

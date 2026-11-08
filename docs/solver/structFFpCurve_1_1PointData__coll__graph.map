@@ -2,8 +2,8 @@
 <area shape="rect" id="node1" title=" " alt="" coords="215,184,371,211"/>
 <area shape="rect" id="node2" href="$classFFaOperation.html" title=" " alt="" coords="5,95,188,121"/>
 <area shape="rect" id="node3" href="$classFFaOperationBase.html" title="Base class for all operations." alt="" coords="27,5,167,32"/>
-<area shape="rect" id="node4" href="$classFFrVariableReference.html" title=" " alt="" coords="212,95,373,121"/>
-<area shape="rect" id="node5" href="$classFFrEntryBase.html" title=" " alt="" coords="215,5,323,32"/>
-<area shape="rect" id="node6" href="$classFFrVariable.html" title=" " alt="" coords="439,5,533,32"/>
+<area shape="rect" id="node4" href="$classFFrVariableReference.html" title="Class representing a variable reference in a result file hierarchy." alt="" coords="212,95,373,121"/>
+<area shape="rect" id="node5" href="$classFFrEntryBase.html" title="Base class for result file entries." alt="" coords="215,5,323,32"/>
+<area shape="rect" id="node6" href="$classFFrVariable.html" title="Class representing a physical variable in the result file hierarchy." alt="" coords="439,5,533,32"/>
 <area shape="rect" id="node7" href="$classFFaResultDescription.html" title="Class representing a result variable description." alt="" coords="455,95,613,121"/>
 </map>

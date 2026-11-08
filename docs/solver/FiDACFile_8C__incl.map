@@ -4,11 +4,11 @@
 <area shape="rect" id="node3" title=" " alt="" coords="97,95,159,121"/>
 <area shape="rect" id="node4" title=" " alt="" coords="184,95,243,121"/>
 <area shape="rect" id="node5" href="$FiDACFile_8H.html" title=" " alt="" coords="267,95,487,121"/>
-<area shape="rect" id="node12" href="$FiSwappedIO_8H.html" title=" " alt="" coords="468,169,711,196"/>
-<area shape="rect" id="node6" href="$FiDeviceFunctionBase_8H.html" title=" " alt="" coords="265,169,444,196"/>
+<area shape="rect" id="node12" href="$FiSwappedIO_8H.html" title="Utilities for byte swapping during read/write operations." alt="" coords="468,169,711,196"/>
+<area shape="rect" id="node6" href="$FiDeviceFunctionBase_8H.html" title="Base class for external device functions." alt="" coords="265,169,444,196"/>
 <area shape="rect" id="node7" title=" " alt="" coords="240,244,299,271"/>
 <area shape="rect" id="node8" title=" " alt="" coords="323,244,386,271"/>
-<area shape="rect" id="node9" title=" " alt="" coords="411,244,461,271"/>
-<area shape="rect" id="node10" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="498,244,659,271"/>
-<area shape="rect" id="node11" title=" " alt="" coords="545,319,612,345"/>
+<area shape="rect" id="node9" title=" " alt="" coords="411,244,467,271"/>
+<area shape="rect" id="node10" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="501,244,662,271"/>
+<area shape="rect" id="node11" title=" " alt="" coords="548,319,615,345"/>
 </map>

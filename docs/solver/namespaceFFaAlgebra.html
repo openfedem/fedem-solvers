@@ -76,8 +76,10 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a6b2af49b93505c01ce9b182ce0ca7d64"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaAlgebra.html#a6b2af49b93505c01ce9b182ce0ca7d64">eccTransform6</a> (double mat[6][6], const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;X)</td></tr>
+<tr class="memdesc:a6b2af49b93505c01ce9b182ce0ca7d64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs eccentricity transformation of a 6&times;6 element matrix.  <a href="namespaceFFaAlgebra.html#a6b2af49b93505c01ce9b182ce0ca7d64">More...</a><br /></td></tr>
 <tr class="separator:a6b2af49b93505c01ce9b182ce0ca7d64"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aecd7477331fa758fdc7c26deaae2b74b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaAlgebra.html#aecd7477331fa758fdc7c26deaae2b74b">congruenceTransform</a> (double **mat, const <a class="el" href="classFaMat33.html">FaMat33</a> &amp;T, int N, int node=0)</td></tr>
+<tr class="memdesc:aecd7477331fa758fdc7c26deaae2b74b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs congruence transformation of a symmetric <em>3N&times;3N</em> element matrix.  <a href="namespaceFFaAlgebra.html#aecd7477331fa758fdc7c26deaae2b74b">More...</a><br /></td></tr>
 <tr class="separator:aecd7477331fa758fdc7c26deaae2b74b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -120,7 +122,10 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Performs a congruence transformation of a symmetric (3*N)x(3*N) matrix. The transformation matrix consists of a 3*3 submatrix T, which is repeated along the diagonal (when node == 0). If node &gt; 0, the transformation matrix equals the identity matrix, but with the submatrix T inserted on the diagonal at position 3*(node-1)+1 to 3*node. </p>
+
+<p>Performs congruence transformation of a symmetric <em>3N&times;3N</em> element matrix. </p>
+<p>The transformation matrix consists of a 3&times;3 submatrix <b>T</b>, which is repeated along the diagonal (when <em>node</em> == 0). If <em>node</em> &gt; 0, the transformation matrix equals the identity matrix, but with the submatrix <b>T</b> inserted on the diagonal at position 3*(<em>node-1</em>)+1 to 3*<em>node</em>.</p>
+<p>The implementation of this function is based on the Fortran routine <a class="el" href="beamaux_8f.html#aad1bf9ce48ec891fe9d2c4c36e7a5a9e" title="Performs a congruence transformation of a symmetric matrix.">mpro30()</a> in the file <a class="el" href="beamaux_8f.html" title="Auxilliary subroutines for beam finite elements.">src/Femlib/beamaux.f</a> </p>
 
 </div>
 </div>
@@ -149,14 +154,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Performs an eccentricity transformation of a 6x6 element matrix. </p>
+
+<p>Performs eccentricity transformation of a 6&times;6 element matrix. </p>
+<p>The implementation of this function is based on the Fortran routine <a class="el" href="beamaux_8f.html#aa02621698cb9a7b72f8321e107c67503" title="Transforms an element matrix from end points to nodal points.">trix30()</a> in the file <a class="el" href="beamaux_8f.html" title="Auxilliary subroutines for beam finite elements.">src/Femlib/beamaux.f</a> </p><dl class="section note"><dt>Note</dt><dd>The vector <em>X</em> is here assumed to point FROM the nodal point location TO the actual element location (this is opposite to the case in <a class="el" href="beamaux_8f.html#aa02621698cb9a7b72f8321e107c67503" title="Transforms an element matrix from end points to nodal points.">trix30()</a>). </dd></dl>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

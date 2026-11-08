@@ -1,10 +1,8 @@
 <map id="fedem&#45;foundation/src/FFaLib/FFaDefinitions/FFaMsg_F.C" name="fedem&#45;foundation/src/FFaLib/FFaDefinitions/FFaMsg_F.C">
 <area shape="rect" id="node1" title="Fortran wrapper for the FFaMsg::list method." alt="" coords="89,5,252,61"/>
 <area shape="rect" id="node2" title=" " alt="" coords="5,117,67,143"/>
-<area shape="rect" id="node3" href="$FFaMsg_8H.html" title=" " alt="" coords="91,109,250,151"/>
-<area shape="rect" id="node8" href="$FFaFortran_8H.html" title="Macros to aid cross&#45;language linkage between C/C++ and Fortran." alt="" coords="274,117,467,143"/>
-<area shape="rect" id="node4" title=" " alt="" coords="13,199,72,225"/>
-<area shape="rect" id="node5" title=" " alt="" coords="97,199,159,225"/>
-<area shape="rect" id="node6" title=" " alt="" coords="183,199,241,225"/>
-<area shape="rect" id="node7" title=" " alt="" coords="265,199,316,225"/>
+<area shape="rect" id="node3" href="$FFaMsg_8H.html" title="Interface for various user feedback." alt="" coords="91,109,250,151"/>
+<area shape="rect" id="node6" href="$FFaFortran_8H.html" title="Macros to aid cross&#45;language linkage between C/C++ and Fortran." alt="" coords="274,117,467,143"/>
+<area shape="rect" id="node4" title=" " alt="" coords="99,199,157,225"/>
+<area shape="rect" id="node5" title=" " alt="" coords="182,199,245,225"/>
 </map>

@@ -1,19 +1,19 @@
 <map id="fedem&#45;foundation/src/FFrLib/FFrObjectGroup.C" name="fedem&#45;foundation/src/FFrLib/FFrObjectGroup.C">
-<area shape="rect" id="node1" title=" " alt="" coords="542,5,725,47"/>
-<area shape="rect" id="node2" href="$FFrObjectGroup_8H.html" title=" " alt="" coords="93,169,273,196"/>
+<area shape="rect" id="node1" title="Class representing mechanism objects in a result file hierarchy." alt="" coords="542,5,725,47"/>
+<area shape="rect" id="node2" href="$FFrObjectGroup_8H.html" title="Class representing mechanism objects in a result file hierarchy." alt="" coords="93,169,273,196"/>
 <area shape="rect" id="node11" href="$FFrResultContainer_8H.html" title="Results file data container." alt="" coords="720,95,923,121"/>
 <area shape="rect" id="node21" href="$FFaTokenizer_8H.html" title="One&#45;level token hierarchies." alt="" coords="529,319,756,345"/>
-<area shape="rect" id="node3" href="$FFrFieldEntryBase_8H.html" title=" " alt="" coords="409,244,605,271"/>
-<area shape="rect" id="node9" href="$FFrEnums_8H.html" title=" " alt="" coords="82,319,225,345"/>
+<area shape="rect" id="node3" href="$FFrFieldEntryBase_8H.html" title="Generic base class for non&#45;leaf result file entries." alt="" coords="409,244,605,271"/>
+<area shape="rect" id="node9" href="$FFrEnums_8H.html" title="Enums that may be used by several FFrLib classes." alt="" coords="82,319,225,345"/>
 <area shape="rect" id="node10" title=" " alt="" coords="215,393,276,420"/>
-<area shape="rect" id="node4" href="$FFrEntryBase_8H.html" title=" " alt="" coords="881,319,1047,345"/>
+<area shape="rect" id="node4" href="$FFrEntryBase_8H.html" title="Base class for result file entries." alt="" coords="881,319,1047,345"/>
 <area shape="rect" id="node5" title=" " alt="" coords="603,393,683,420"/>
 <area shape="rect" id="node6" title=" " alt="" coords="1143,393,1201,420"/>
 <area shape="rect" id="node7" title=" " alt="" coords="762,393,825,420"/>
 <area shape="rect" id="node8" title=" " alt="" coords="1063,393,1105,420"/>
 <area shape="rect" id="node12" title=" " alt="" coords="1153,169,1204,196"/>
-<area shape="rect" id="node13" href="$FFrVariable_8H.html" title=" " alt="" coords="232,244,384,271"/>
-<area shape="rect" id="node18" href="$FFrItemGroup_8H.html" title=" " alt="" coords="343,169,511,196"/>
+<area shape="rect" id="node13" href="$FFrVariable_8H.html" title="Class representing a physical variable in the result file hierarchy." alt="" coords="232,244,384,271"/>
+<area shape="rect" id="node18" href="$FFrItemGroup_8H.html" title="Class representing an item group in a result file hierarchy." alt="" coords="343,169,511,196"/>
 <area shape="rect" id="node19" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="671,169,833,196"/>
 <area shape="rect" id="node14" href="$FFaEnum_8H.html" title="Enum variables with text representations." alt="" coords="301,319,505,345"/>
 <area shape="rect" id="node15" title=" " alt="" coords="390,393,450,420"/>

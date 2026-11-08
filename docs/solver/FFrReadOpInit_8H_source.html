@@ -77,24 +77,24 @@ $(function() {
 <div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="comment">//</span></div>
 <div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="comment">// This file is part of FEDEM - https://openfedem.org</span></div>
 <div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="comment"></span> </div>
-<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="preprocessor">#ifndef FFR_READ_OP_INIT_H</span></div>
-<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="preprocessor">#define FFR_READ_OP_INIT_H</span></div>
-<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160; </div>
-<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160; </div>
-<div class="line"><a name="l00012"></a><span class="lineno"><a class="line" href="namespaceFFr.html">   12</a></span>&#160;<span class="keyword">namespace </span><a class="code" href="namespaceFFr.html">FFr</a></div>
-<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;{</div>
-<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="namespaceFFr.html#a658eb79122c9025d811a689d1a0dcaf6">initReadOps</a>();</div>
-<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="namespaceFFr.html#aba376d18cc7a62a0ddd36658f2b349c4">clearReadOps</a>();</div>
-<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;}</div>
-<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160; </div>
-<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="anamespaceFFr_html"><div class="ttname"><a href="namespaceFFr.html">FFr</a></div><div class="ttdef"><b>Definition:</b> FFrReadOpInit.H:13</div></div>
-<div class="ttc" id="anamespaceFFr_html_a658eb79122c9025d811a689d1a0dcaf6"><div class="ttname"><a href="namespaceFFr.html#a658eb79122c9025d811a689d1a0dcaf6">FFr::initReadOps</a></div><div class="ttdeci">void initReadOps()</div><div class="ttdef"><b>Definition:</b> FFrReadOpImpl.C:24</div></div>
-<div class="ttc" id="anamespaceFFr_html_aba376d18cc7a62a0ddd36658f2b349c4"><div class="ttname"><a href="namespaceFFr.html#aba376d18cc7a62a0ddd36658f2b349c4">FFr::clearReadOps</a></div><div class="ttdeci">void clearReadOps()</div><div class="ttdef"><b>Definition:</b> FFrReadOpImpl.C:69</div></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#ifndef FFR_READ_OP_INIT_H</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#define FFR_READ_OP_INIT_H</span></div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160; </div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160; </div>
+<div class="line"><a name="l00017"></a><span class="lineno"><a class="line" href="namespaceFFr.html">   17</a></span>&#160;<span class="keyword">namespace </span><a class="code" href="namespaceFFr.html">FFr</a> </div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;{</div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="namespaceFFr.html#a658eb79122c9025d811a689d1a0dcaf6">initReadOps</a>();</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="namespaceFFr.html#aba376d18cc7a62a0ddd36658f2b349c4">clearReadOps</a>();</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;}</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160; </div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="anamespaceFFr_html"><div class="ttname"><a href="namespaceFFr.html">FFr</a></div><div class="ttdoc">Utilities for initializing the read operations.</div><div class="ttdef"><b>Definition:</b> FFrReadOpInit.H:18</div></div>
+<div class="ttc" id="anamespaceFFr_html_a658eb79122c9025d811a689d1a0dcaf6"><div class="ttname"><a href="namespaceFFr.html#a658eb79122c9025d811a689d1a0dcaf6">FFr::initReadOps</a></div><div class="ttdeci">void initReadOps()</div><div class="ttdoc">Initializes the read operation factory.</div><div class="ttdef"><b>Definition:</b> FFrReadOpImpl.C:86</div></div>
+<div class="ttc" id="anamespaceFFr_html_aba376d18cc7a62a0ddd36658f2b349c4"><div class="ttname"><a href="namespaceFFr.html#aba376d18cc7a62a0ddd36658f2b349c4">FFr::clearReadOps</a></div><div class="ttdeci">void clearReadOps()</div><div class="ttdoc">Releases the read operation factory.</div><div class="ttdef"><b>Definition:</b> FFrReadOpImpl.C:126</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:13 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:31 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

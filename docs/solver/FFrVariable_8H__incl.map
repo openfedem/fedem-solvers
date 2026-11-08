@@ -1,6 +1,6 @@
 <map id="fedem&#45;foundation/src/FFrLib/FFrVariable.H" name="fedem&#45;foundation/src/FFrLib/FFrVariable.H">
-<area shape="rect" id="node1" title=" " alt="" coords="314,5,477,47"/>
-<area shape="rect" id="node2" href="$FFrEnums_8H.html" title=" " alt="" coords="5,95,148,121"/>
+<area shape="rect" id="node1" title="Class representing a physical variable in the result file hierarchy." alt="" coords="314,5,477,47"/>
+<area shape="rect" id="node2" href="$FFrEnums_8H.html" title="Enums that may be used by several FFrLib classes." alt="" coords="5,95,148,121"/>
 <area shape="rect" id="node3" href="$FFaEnum_8H.html" title="Enum variables with text representations." alt="" coords="224,95,428,121"/>
 <area shape="rect" id="node4" title=" " alt="" coords="76,169,139,196"/>
 <area shape="rect" id="node8" title=" " alt="" coords="533,169,594,196"/>

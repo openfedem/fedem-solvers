@@ -74,13 +74,16 @@ $(function() {
 <div class="title">FiSwappedIO.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Utilities for byte swapping during read/write operations.  
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="FFaIO_8H_source.html">FFaLib/FFaOS/FFaIO.H</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for FiSwappedIO.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="FiSwappedIO_8H__incl.png" border="0" usemap="#afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8H" alt=""/></div>
 <map name="afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8H" id="afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8H">
-<area shape="rect" title=" " alt="" coords="5,5,252,47"/>
+<area shape="rect" title="Utilities for byte swapping during read/write operations." alt="" coords="5,5,252,47"/>
 <area shape="rect" href="FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="48,95,209,121"/>
 <area shape="rect" title=" " alt="" coords="95,169,162,196"/>
 </map>
@@ -90,7 +93,7 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="FiSwappedIO_8H__dep__incl.png" border="0" usemap="#afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8Hdep" alt=""/></div>
 <map name="afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8Hdep" id="afedem-foundation_2src_2FiDeviceFunctions_2FiSwappedIO_8Hdep">
-<area shape="rect" title=" " alt="" coords="119,5,365,47"/>
+<area shape="rect" title="Utilities for byte swapping during read/write operations." alt="" coords="119,5,365,47"/>
 <area shape="rect" href="FiDACFile_8C.html" title=" " alt="" coords="5,95,228,136"/>
 <area shape="rect" href="FiRPC3File_8C.html" title=" " alt="" coords="253,95,482,136"/>
 </map>
@@ -101,21 +104,26 @@ This graph shows which files directly or indirectly include this file:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespaceFi"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFi.html">Fi</a></td></tr>
+<tr class="memdesc:namespaceFi"><td class="mdescLeft">&#160;</td><td class="mdescRight">File handling utilities. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:af5702f6719102a1c9634e1e2d1118f1e"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
 <tr class="memitem:af5702f6719102a1c9634e1e2d1118f1e"><td class="memTemplItemLeft" align="right" valign="top">size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceFi.html#af5702f6719102a1c9634e1e2d1118f1e">Fi::readSwapped</a> (char *q, T &amp;, <a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd)</td></tr>
+<tr class="memdesc:af5702f6719102a1c9634e1e2d1118f1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a data word of type <em>T</em> with byte swapping.  <a href="namespaceFi.html#af5702f6719102a1c9634e1e2d1118f1e">More...</a><br /></td></tr>
 <tr class="separator:af5702f6719102a1c9634e1e2d1118f1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a718de89ac2fe19f87a443d1c7176f939"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
 <tr class="memitem:a718de89ac2fe19f87a443d1c7176f939"><td class="memTemplItemLeft" align="right" valign="top">size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceFi.html#a718de89ac2fe19f87a443d1c7176f939">Fi::writeSwapped</a> (const T val, <a class="el" href="FFaIO_8H.html#a08c909d90dee1193a5a791b5c55e985f">FT_FILE</a> fd)</td></tr>
+<tr class="memdesc:a718de89ac2fe19f87a443d1c7176f939"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the data word <em>val</em> with byte swapping.  <a href="namespaceFi.html#a718de89ac2fe19f87a443d1c7176f939">More...</a><br /></td></tr>
 <tr class="separator:a718de89ac2fe19f87a443d1c7176f939"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Utilities for byte swapping during read/write operations. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

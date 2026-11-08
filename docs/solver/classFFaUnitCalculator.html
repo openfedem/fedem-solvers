@@ -75,74 +75,99 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Class holding a set of unit conversions for physical properties.  
+ <a href="classFFaUnitCalculator.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFaUnitCalculator_8H_source.html">FFaUnitCalculator.H</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFFaUnitCalculator_1_1SingleUnit.html">SingleUnit</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Struct representing a single unit conversion.  <a href="structFFaUnitCalculator_1_1SingleUnit.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa2bc223a2aa1ca57595db0d54e34f972"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#aa2bc223a2aa1ca57595db0d54e34f972">FFaUnitCalculator</a> (const char *n=NULL)</td></tr>
+<tr class="memdesc:aa2bc223a2aa1ca57595db0d54e34f972"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor.  <a href="classFFaUnitCalculator.html#aa2bc223a2aa1ca57595db0d54e34f972">More...</a><br /></td></tr>
 <tr class="separator:aa2bc223a2aa1ca57595db0d54e34f972"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a33bcde5f0756f35cb0ec4cec6ae9074a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a33bcde5f0756f35cb0ec4cec6ae9074a">operator==</a> (const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;cal) const</td></tr>
-<tr class="separator:a33bcde5f0756f35cb0ec4cec6ae9074a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2a42b373fbb00bf0c62f3f08206e660"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#aa2a42b373fbb00bf0c62f3f08206e660">isValid</a> () const</td></tr>
+<tr class="memdesc:aa2a42b373fbb00bf0c62f3f08206e660"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <em>true</em> if <em>*this</em> is valid, i.e., <a class="el" href="classFFaUnitCalculator.html#af62653c717630163ae268666ca568092">name</a> is defined.  <a href="classFFaUnitCalculator.html#aa2a42b373fbb00bf0c62f3f08206e660">More...</a><br /></td></tr>
 <tr class="separator:aa2a42b373fbb00bf0c62f3f08206e660"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33bcde5f0756f35cb0ec4cec6ae9074a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a33bcde5f0756f35cb0ec4cec6ae9074a">operator==</a> (const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;cal) const</td></tr>
+<tr class="memdesc:a33bcde5f0756f35cb0ec4cec6ae9074a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Equality operator.  <a href="classFFaUnitCalculator.html#a33bcde5f0756f35cb0ec4cec6ae9074a">More...</a><br /></td></tr>
+<tr class="separator:a33bcde5f0756f35cb0ec4cec6ae9074a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9891ea32fa9b0c96d9ee097092aff992"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a9891ea32fa9b0c96d9ee097092aff992">getName</a> () const</td></tr>
+<tr class="memdesc:a9891ea32fa9b0c96d9ee097092aff992"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the unit calculator.  <a href="classFFaUnitCalculator.html#a9891ea32fa9b0c96d9ee097092aff992">More...</a><br /></td></tr>
 <tr class="separator:a9891ea32fa9b0c96d9ee097092aff992"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae84eec87379ac8bf1824672b368a89b1"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#ae84eec87379ac8bf1824672b368a89b1">getOrigUnits</a> () const</td></tr>
+<tr class="memdesc:ae84eec87379ac8bf1824672b368a89b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the original unit set.  <a href="classFFaUnitCalculator.html#ae84eec87379ac8bf1824672b368a89b1">More...</a><br /></td></tr>
 <tr class="separator:ae84eec87379ac8bf1824672b368a89b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a28b53db7a6984e6dbacfea99159cd145"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a28b53db7a6984e6dbacfea99159cd145">getConvUnits</a> () const</td></tr>
+<tr class="memdesc:a28b53db7a6984e6dbacfea99159cd145"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the name of the converted-to unit set.  <a href="classFFaUnitCalculator.html#a28b53db7a6984e6dbacfea99159cd145">More...</a><br /></td></tr>
 <tr class="separator:a28b53db7a6984e6dbacfea99159cd145"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a54f0dab1738551405d84d0658b8be95c"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
 <tr class="memitem:a54f0dab1738551405d84d0658b8be95c"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a54f0dab1738551405d84d0658b8be95c">convert</a> (T &amp;value, const std::string &amp;aName) const</td></tr>
+<tr class="memdesc:a54f0dab1738551405d84d0658b8be95c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converts a named physical property.  <a href="classFFaUnitCalculator.html#a54f0dab1738551405d84d0658b8be95c">More...</a><br /></td></tr>
 <tr class="separator:a54f0dab1738551405d84d0658b8be95c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc29d929cf136c00393709e00dbe8862"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#afc29d929cf136c00393709e00dbe8862">convert</a> (double &amp;value, const std::string &amp;aName, int prec) const</td></tr>
 <tr class="memdesc:afc29d929cf136c00393709e00dbe8862"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion with rounding to <em>prec</em> significant digits.  <a href="classFFaUnitCalculator.html#afc29d929cf136c00393709e00dbe8862">More...</a><br /></td></tr>
 <tr class="separator:afc29d929cf136c00393709e00dbe8862"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a074252e46d86d1b264b2e51ad358c0ea"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
 <tr class="memitem:a074252e46d86d1b264b2e51ad358c0ea"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a074252e46d86d1b264b2e51ad358c0ea">inverse</a> (T &amp;value, const std::string &amp;aName) const</td></tr>
-<tr class="memdesc:a074252e46d86d1b264b2e51ad358c0ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reversed conversion.  <a href="classFFaUnitCalculator.html#a074252e46d86d1b264b2e51ad358c0ea">More...</a><br /></td></tr>
+<tr class="memdesc:a074252e46d86d1b264b2e51ad358c0ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reversed conversion for a named physical property.  <a href="classFFaUnitCalculator.html#a074252e46d86d1b264b2e51ad358c0ea">More...</a><br /></td></tr>
 <tr class="separator:a074252e46d86d1b264b2e51ad358c0ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acf35d25c37223f0f09dcf0f987c32a49"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#acf35d25c37223f0f09dcf0f987c32a49">convFactor</a> (const std::string &amp;aName) const</td></tr>
+<tr class="memdesc:acf35d25c37223f0f09dcf0f987c32a49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the conversion factor for a named physical property.  <a href="classFFaUnitCalculator.html#acf35d25c37223f0f09dcf0f987c32a49">More...</a><br /></td></tr>
 <tr class="separator:acf35d25c37223f0f09dcf0f987c32a49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9fce7b4db14b8e25e4b6b7ec7dfb4dcd"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a9fce7b4db14b8e25e4b6b7ec7dfb4dcd">origUnitName</a> (const std::string &amp;aName) const</td></tr>
+<tr class="memdesc:a9fce7b4db14b8e25e4b6b7ec7dfb4dcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the original unit name for a named physical property.  <a href="classFFaUnitCalculator.html#a9fce7b4db14b8e25e4b6b7ec7dfb4dcd">More...</a><br /></td></tr>
 <tr class="separator:a9fce7b4db14b8e25e4b6b7ec7dfb4dcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3e5027ed58965c97734a82ed00e12771"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a3e5027ed58965c97734a82ed00e12771">convUnitName</a> (const std::string &amp;aName) const</td></tr>
+<tr class="memdesc:a3e5027ed58965c97734a82ed00e12771"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the converted-to unit name for a named physical property.  <a href="classFFaUnitCalculator.html#a3e5027ed58965c97734a82ed00e12771">More...</a><br /></td></tr>
 <tr class="separator:a3e5027ed58965c97734a82ed00e12771"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af480aee2e3390e6efa1f8ba8ecdae755"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#af480aee2e3390e6efa1f8ba8ecdae755">addConversion</a> (const std::string &amp;propName, double sf, const std::string &amp;origUnit=&quot;&quot;, const std::string &amp;convUnit=&quot;&quot;)</td></tr>
+<tr class="memdesc:af480aee2e3390e6efa1f8ba8ecdae755"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a unit conversion to the set of conversion rules.  <a href="classFFaUnitCalculator.html#af480aee2e3390e6efa1f8ba8ecdae755">More...</a><br /></td></tr>
 <tr class="separator:af480aee2e3390e6efa1f8ba8ecdae755"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-types"></a>
 Private Types</h2></td></tr>
-<tr class="memitem:a581a44448758b3380c5cae4b020ff155"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; std::string, <a class="el" href="structFFaUnitCalculator_1_1SingleUnit.html">SingleUnit</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a581a44448758b3380c5cae4b020ff155">SingleUnitMap</a></td></tr>
-<tr class="separator:a581a44448758b3380c5cae4b020ff155"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac0e9bb54895e1ab952986bd826ecc795"><td class="memItemLeft" align="right" valign="top">typedef SingleUnitMap::const_iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#ac0e9bb54895e1ab952986bd826ecc795">SingleUnitMapIter</a></td></tr>
-<tr class="separator:ac0e9bb54895e1ab952986bd826ecc795"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6952ed93bc020d1dd390a8d3b6efdcc2"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a6952ed93bc020d1dd390a8d3b6efdcc2">SingleUnitMap</a> = std::map&lt; std::string, <a class="el" href="structFFaUnitCalculator_1_1SingleUnit.html">SingleUnit</a> &gt;</td></tr>
+<tr class="memdesc:a6952ed93bc020d1dd390a8d3b6efdcc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="classFFaUnitCalculator.html#a6952ed93bc020d1dd390a8d3b6efdcc2">More...</a><br /></td></tr>
+<tr class="separator:a6952ed93bc020d1dd390a8d3b6efdcc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c41d86a51cf0d817cd36d40079c2016"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a3c41d86a51cf0d817cd36d40079c2016">SingleUnitIter</a> = SingleUnitMap::const_iterator</td></tr>
+<tr class="memdesc:a3c41d86a51cf0d817cd36d40079c2016"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="classFFaUnitCalculator.html#a3c41d86a51cf0d817cd36d40079c2016">More...</a><br /></td></tr>
+<tr class="separator:a3c41d86a51cf0d817cd36d40079c2016"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:af62653c717630163ae268666ca568092"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#af62653c717630163ae268666ca568092">name</a></td></tr>
+<tr class="memdesc:af62653c717630163ae268666ca568092"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the unit calculator.  <a href="classFFaUnitCalculator.html#af62653c717630163ae268666ca568092">More...</a><br /></td></tr>
 <tr class="separator:af62653c717630163ae268666ca568092"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17f2d894fa2d65accb32cc0c0c6e1ba8"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a17f2d894fa2d65accb32cc0c0c6e1ba8">origGroup</a></td></tr>
+<tr class="memdesc:a17f2d894fa2d65accb32cc0c0c6e1ba8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the original unit set.  <a href="classFFaUnitCalculator.html#a17f2d894fa2d65accb32cc0c0c6e1ba8">More...</a><br /></td></tr>
 <tr class="separator:a17f2d894fa2d65accb32cc0c0c6e1ba8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa159b594ad6cf032af00d9465c01e888"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#aa159b594ad6cf032af00d9465c01e888">convGroup</a></td></tr>
+<tr class="memdesc:aa159b594ad6cf032af00d9465c01e888"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the converted-to unit set.  <a href="classFFaUnitCalculator.html#aa159b594ad6cf032af00d9465c01e888">More...</a><br /></td></tr>
 <tr class="separator:aa159b594ad6cf032af00d9465c01e888"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a752e0a704df5ec9f407b5446515fc715"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaUnitCalculator.html#a581a44448758b3380c5cae4b020ff155">SingleUnitMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a752e0a704df5ec9f407b5446515fc715">myConvFactors</a></td></tr>
+<tr class="memitem:a752e0a704df5ec9f407b5446515fc715"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaUnitCalculator.html#a6952ed93bc020d1dd390a8d3b6efdcc2">SingleUnitMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a752e0a704df5ec9f407b5446515fc715">myConvFactors</a></td></tr>
+<tr class="memdesc:a752e0a704df5ec9f407b5446515fc715"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unit converter container.  <a href="classFFaUnitCalculator.html#a752e0a704df5ec9f407b5446515fc715">More...</a><br /></td></tr>
 <tr class="separator:a752e0a704df5ec9f407b5446515fc715"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:af8cc75ddab209b6f25a78fd7aca230ee"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#af8cc75ddab209b6f25a78fd7aca230ee">operator&lt;&lt;</a> (std::ostream &amp;os, const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;field)</td></tr>
-<tr class="separator:af8cc75ddab209b6f25a78fd7aca230ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6f73fd8cc1af1f1b73b951a88e5073d6"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#a6f73fd8cc1af1f1b73b951a88e5073d6">operator&gt;&gt;</a> (std::istream &amp;is, <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;field)</td></tr>
-<tr class="separator:a6f73fd8cc1af1f1b73b951a88e5073d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe5934b06efa5d3265f7057dc2f52d05"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#abe5934b06efa5d3265f7057dc2f52d05">operator&lt;&lt;</a> (std::ostream &amp;, const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;)</td></tr>
+<tr class="memdesc:abe5934b06efa5d3265f7057dc2f52d05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global printing operator.  <a href="classFFaUnitCalculator.html#abe5934b06efa5d3265f7057dc2f52d05">More...</a><br /></td></tr>
+<tr class="separator:abe5934b06efa5d3265f7057dc2f52d05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7affed575dfabfadf44e3ee0d05955e"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculator.html#af7affed575dfabfadf44e3ee0d05955e">operator&gt;&gt;</a> (std::istream &amp;, <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;)</td></tr>
+<tr class="memdesc:af7affed575dfabfadf44e3ee0d05955e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global reading operator.  <a href="classFFaUnitCalculator.html#af7affed575dfabfadf44e3ee0d05955e">More...</a><br /></td></tr>
+<tr class="separator:af7affed575dfabfadf44e3ee0d05955e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Member Typedef Documentation</h2>
-<a id="a581a44448758b3380c5cae4b020ff155"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a581a44448758b3380c5cae4b020ff155">&#9670;&nbsp;</a></span>SingleUnitMap</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Class holding a set of unit conversions for physical properties. </p>
+</div><h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="a3c41d86a51cf0d817cd36d40079c2016"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c41d86a51cf0d817cd36d40079c2016">&#9670;&nbsp;</a></span>SingleUnitIter</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151,7 +176,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::map&lt;std::string,<a class="el" href="structFFaUnitCalculator_1_1SingleUnit.html">SingleUnit</a>&gt; <a class="el" href="classFFaUnitCalculator.html#a581a44448758b3380c5cae4b020ff155">FFaUnitCalculator::SingleUnitMap</a></td>
+          <td class="memname">using <a class="el" href="classFFaUnitCalculator.html#a3c41d86a51cf0d817cd36d40079c2016">FFaUnitCalculator::SingleUnitIter</a> =  SingleUnitMap::const_iterator</td>
         </tr>
       </table>
   </td>
@@ -161,10 +186,12 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Convenience type alias. </p>
+
 </div>
 </div>
-<a id="ac0e9bb54895e1ab952986bd826ecc795"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac0e9bb54895e1ab952986bd826ecc795">&#9670;&nbsp;</a></span>SingleUnitMapIter</h2>
+<a id="a6952ed93bc020d1dd390a8d3b6efdcc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6952ed93bc020d1dd390a8d3b6efdcc2">&#9670;&nbsp;</a></span>SingleUnitMap</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -173,7 +200,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef SingleUnitMap::const_iterator <a class="el" href="classFFaUnitCalculator.html#ac0e9bb54895e1ab952986bd826ecc795">FFaUnitCalculator::SingleUnitMapIter</a></td>
+          <td class="memname">using <a class="el" href="classFFaUnitCalculator.html#a6952ed93bc020d1dd390a8d3b6efdcc2">FFaUnitCalculator::SingleUnitMap</a> =  std::map&lt;std::string,<a class="el" href="structFFaUnitCalculator_1_1SingleUnit.html">SingleUnit</a>&gt;</td>
         </tr>
       </table>
   </td>
@@ -182,6 +209,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Convenience type alias. </p>
 
 </div>
 </div>
@@ -205,10 +234,12 @@ Friends</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Default constructor. </p>
 
 </div>
 </div>
@@ -250,6 +281,17 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Adds a unit conversion to the set of conversion rules. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">propName</td><td>Name of the physical property to convert </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sf</td><td>Conversion factor for the property parameter </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">origUnit</td><td>Original unit name for the property parameter </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">convUnit</td><td>Converted-to unit name for the property parameter </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -325,6 +367,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Converts a named physical property. </p>
+
 </div>
 </div>
 <a id="acf35d25c37223f0f09dcf0f987c32a49"></a>
@@ -350,6 +394,8 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the conversion factor for a named physical property. </p>
 
 </div>
 </div>
@@ -377,6 +423,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the converted-to unit name for a named physical property. </p>
+
 </div>
 </div>
 <a id="a28b53db7a6984e6dbacfea99159cd145"></a>
@@ -401,6 +449,8 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the name of the converted-to unit set. </p>
 
 </div>
 </div>
@@ -427,6 +477,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the name of the unit calculator. </p>
+
 </div>
 </div>
 <a id="ae84eec87379ac8bf1824672b368a89b1"></a>
@@ -451,6 +503,8 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the name of the original unit set. </p>
 
 </div>
 </div>
@@ -490,7 +544,7 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Reversed conversion. </p>
+<p>Reversed conversion for a named physical property. </p>
 
 </div>
 </div>
@@ -517,6 +571,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Returns <em>true</em> if <em>*this</em> is valid, i.e., <a class="el" href="classFFaUnitCalculator.html#af62653c717630163ae268666ca568092">name</a> is defined. </p>
+
 </div>
 </div>
 <a id="a33bcde5f0756f35cb0ec4cec6ae9074a"></a>
@@ -534,6 +590,8 @@ template&lt;class T &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Equality operator. </p>
 
 </div>
 </div>
@@ -561,11 +619,13 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the original unit name for a named physical property. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Function Documentation</h2>
-<a id="af8cc75ddab209b6f25a78fd7aca230ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8cc75ddab209b6f25a78fd7aca230ee">&#9670;&nbsp;</a></span>operator&lt;&lt;</h2>
+<a id="abe5934b06efa5d3265f7057dc2f52d05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe5934b06efa5d3265f7057dc2f52d05">&#9670;&nbsp;</a></span>operator&lt;&lt;</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -577,13 +637,13 @@ template&lt;class T &gt; </div>
           <td class="memname">std::ostream&amp; operator&lt;&lt; </td>
           <td>(</td>
           <td class="paramtype">std::ostream &amp;&#160;</td>
-          <td class="paramname"><em>os</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;&#160;</td>
-          <td class="paramname"><em>field</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -598,10 +658,12 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Global printing operator. </p>
+
 </div>
 </div>
-<a id="a6f73fd8cc1af1f1b73b951a88e5073d6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f73fd8cc1af1f1b73b951a88e5073d6">&#9670;&nbsp;</a></span>operator&gt;&gt;</h2>
+<a id="af7affed575dfabfadf44e3ee0d05955e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7affed575dfabfadf44e3ee0d05955e">&#9670;&nbsp;</a></span>operator&gt;&gt;</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -613,13 +675,13 @@ template&lt;class T &gt; </div>
           <td class="memname">std::istream&amp; operator&gt;&gt; </td>
           <td>(</td>
           <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>is</em>, </td>
+          <td class="paramname">, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;&#160;</td>
-          <td class="paramname"><em>field</em>&#160;</td>
+          <td class="paramname">&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -633,6 +695,8 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Global reading operator. </p>
 
 </div>
 </div>
@@ -657,6 +721,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Name of the converted-to unit set. </p>
+
 </div>
 </div>
 <a id="a752e0a704df5ec9f407b5446515fc715"></a>
@@ -669,7 +735,7 @@ template&lt;class T &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFFaUnitCalculator.html#a581a44448758b3380c5cae4b020ff155">SingleUnitMap</a> FFaUnitCalculator::myConvFactors</td>
+          <td class="memname"><a class="el" href="classFFaUnitCalculator.html#a6952ed93bc020d1dd390a8d3b6efdcc2">SingleUnitMap</a> FFaUnitCalculator::myConvFactors</td>
         </tr>
       </table>
   </td>
@@ -678,6 +744,8 @@ template&lt;class T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Unit converter container. </p>
 
 </div>
 </div>
@@ -701,6 +769,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Name of the unit calculator. </p>
+
 </div>
 </div>
 <a id="a17f2d894fa2d65accb32cc0c0c6e1ba8"></a>
@@ -723,6 +793,8 @@ template&lt;class T &gt; </div>
 </table>
 </div><div class="memdoc">
 
+<p>Name of the original unit set. </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -732,7 +804,7 @@ template&lt;class T &gt; </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

@@ -74,15 +74,18 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Class representing a surface segment of a <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> object.  
+ <a href="classFaFace.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFaBody_8H_source.html">FFaBody.H</a>&gt;</code></p>
 <div class="dynheader">
 Collaboration diagram for FaFace:</div>
 <div class="dyncontent">
 <div class="center"><img src="classFaFace__coll__graph.png" border="0" usemap="#aFaFace_coll__map" alt="Collaboration graph"/></div>
 <map name="aFaFace_coll__map" id="aFaFace_coll__map">
-<area shape="rect" title=" " alt="" coords="72,213,137,240"/>
-<area shape="rect" href="classFFaBody.html" title=" " alt="" coords="66,124,143,151"/>
-<area shape="rect" href="classFFaTensor3.html" title=" " alt="" coords="5,5,100,32"/>
+<area shape="rect" title="Class representing a surface segment of a FFaBody object." alt="" coords="72,213,137,240"/>
+<area shape="rect" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object." alt="" coords="66,124,143,151"/>
+<area shape="rect" href="classFFaTensor3.html" title="Class to represent a 3D symmetric tensor." alt="" coords="5,5,100,32"/>
 <area shape="rect" href="classFaVec3.html" title="Class for point vectors in 3D space." alt="" coords="125,5,191,32"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
@@ -90,39 +93,55 @@ Collaboration diagram for FaFace:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a5774ae2eb126d2ba59db2c63eb251638"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a5774ae2eb126d2ba59db2c63eb251638">FaFace</a> ()</td></tr>
+<tr class="memdesc:a5774ae2eb126d2ba59db2c63eb251638"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default face constructor.  <a href="classFaFace.html#a5774ae2eb126d2ba59db2c63eb251638">More...</a><br /></td></tr>
 <tr class="separator:a5774ae2eb126d2ba59db2c63eb251638"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a61e5924cf6f3441a3f3ea9e5e9bc1207"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a61e5924cf6f3441a3f3ea9e5e9bc1207">FaFace</a> (<a class="el" href="classFFaBody.html">FFaBody</a> *body, size_t i1, size_t i2, size_t i3, int i4=-1)</td></tr>
+<tr class="memdesc:a61e5924cf6f3441a3f3ea9e5e9bc1207"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor defining a face spanned by three or four vertices.  <a href="classFaFace.html#a61e5924cf6f3441a3f3ea9e5e9bc1207">More...</a><br /></td></tr>
 <tr class="separator:a61e5924cf6f3441a3f3ea9e5e9bc1207"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36124d54364addafdc7a23bae125835c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a36124d54364addafdc7a23bae125835c">intersect</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;normal, double z0, double zeroTol=1.0e-16)</td></tr>
+<tr class="memdesc:a36124d54364addafdc7a23bae125835c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the intersection with a given plane.  <a href="classFaFace.html#a36124d54364addafdc7a23bae125835c">More...</a><br /></td></tr>
 <tr class="separator:a36124d54364addafdc7a23bae125835c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0b7eb7771d7ef01478c6d8610e1343fc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a0b7eb7771d7ef01478c6d8610e1343fc">isIntersected</a> () const</td></tr>
+<tr class="memdesc:a0b7eb7771d7ef01478c6d8610e1343fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <em>true</em> if face is intersected by the intersection plane.  <a href="classFaFace.html#a0b7eb7771d7ef01478c6d8610e1343fc">More...</a><br /></td></tr>
 <tr class="separator:a0b7eb7771d7ef01478c6d8610e1343fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a667fe878c5f294ce0ae84beb40217242"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a667fe878c5f294ce0ae84beb40217242">isBelow</a> () const</td></tr>
+<tr class="memdesc:a667fe878c5f294ce0ae84beb40217242"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <em>true</em> if face is totally below the intersection plane.  <a href="classFaFace.html#a667fe878c5f294ce0ae84beb40217242">More...</a><br /></td></tr>
 <tr class="separator:a667fe878c5f294ce0ae84beb40217242"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a50a0ee57fadc309b96a52737fcf59ff8"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a50a0ee57fadc309b96a52737fcf59ff8">size</a> () const</td></tr>
+<tr class="memdesc:a50a0ee57fadc309b96a52737fcf59ff8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of face vertices.  <a href="classFaFace.html#a50a0ee57fadc309b96a52737fcf59ff8">More...</a><br /></td></tr>
 <tr class="separator:a50a0ee57fadc309b96a52737fcf59ff8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3ddba81a57df345df9a0232258fa227d"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a3ddba81a57df345df9a0232258fa227d">operator[]</a> (int i) const</td></tr>
+<tr class="memdesc:a3ddba81a57df345df9a0232258fa227d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the global index of the <em>i'th</em> vertex of this face.  <a href="classFaFace.html#a3ddba81a57df345df9a0232258fa227d">More...</a><br /></td></tr>
 <tr class="separator:a3ddba81a57df345df9a0232258fa227d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b51e709e7f97d118909dcf675ce0d64"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a3b51e709e7f97d118909dcf675ce0d64">vertex</a> (int i) const</td></tr>
+<tr class="memdesc:a3b51e709e7f97d118909dcf675ce0d64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the coordinates of the <em>i'th</em> vertex of this face.  <a href="classFaFace.html#a3b51e709e7f97d118909dcf675ce0d64">More...</a><br /></td></tr>
 <tr class="separator:a3b51e709e7f97d118909dcf675ce0d64"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9cdf6fdb4533e6fb509bc7ebb38cf9ce"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a9cdf6fdb4533e6fb509bc7ebb38cf9ce">accumulateArea</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;vn, const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v0, <a class="el" href="classFaVec3.html">FaVec3</a> &amp;X) const</td></tr>
+<tr class="memdesc:a9cdf6fdb4533e6fb509bc7ebb38cf9ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates area of an intersection surface.  <a href="classFaFace.html#a9cdf6fdb4533e6fb509bc7ebb38cf9ce">More...</a><br /></td></tr>
 <tr class="separator:a9cdf6fdb4533e6fb509bc7ebb38cf9ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f1190d0289a1ee1c35e9eb2516f1334"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a9f1190d0289a1ee1c35e9eb2516f1334">accumulateVolume</a> (const <a class="el" href="classFaVec3.html">FaVec3</a> &amp;v0, <a class="el" href="classFaVec3.html">FaVec3</a> &amp;X, <a class="el" href="classFFaTensor3.html">FFaTensor3</a> *I) const</td></tr>
+<tr class="memdesc:a9f1190d0289a1ee1c35e9eb2516f1334"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accumulates volume with contribution from *this as surface segment.  <a href="classFaFace.html#a9f1190d0289a1ee1c35e9eb2516f1334">More...</a><br /></td></tr>
 <tr class="separator:a9f1190d0289a1ee1c35e9eb2516f1334"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a302d4f27d4c5057bab2ab08b0c03f2ee"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="classFaFace.html">FaFace</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a302d4f27d4c5057bab2ab08b0c03f2ee">getSubFaces</a> () const</td></tr>
+<tr class="memdesc:a302d4f27d4c5057bab2ab08b0c03f2ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sub-faces of the face when it is intersected.  <a href="classFaFace.html#a302d4f27d4c5057bab2ab08b0c03f2ee">More...</a><br /></td></tr>
 <tr class="separator:a302d4f27d4c5057bab2ab08b0c03f2ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacaecdccf8e33bbaf32ced5756933f3f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="FFaBody_8H.html#ae88930a62c3c2506383bf24c544e2690">FaEdge</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#aacaecdccf8e33bbaf32ced5756933f3f">getIntEdge</a> () const</td></tr>
+<tr class="memdesc:aacaecdccf8e33bbaf32ced5756933f3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the index of the intersecting edge.  <a href="classFaFace.html#aacaecdccf8e33bbaf32ced5756933f3f">More...</a><br /></td></tr>
 <tr class="separator:aacaecdccf8e33bbaf32ced5756933f3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74a47b33b540598891215b741752c323"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaVec3.html">FaVec3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a74a47b33b540598891215b741752c323">getIntEdgeCoord</a> () const</td></tr>
+<tr class="memdesc:a74a47b33b540598891215b741752c323"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sum of the end points of the intersecting edge.  <a href="classFaFace.html#a74a47b33b540598891215b741752c323">More...</a><br /></td></tr>
 <tr class="separator:a74a47b33b540598891215b741752c323"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a471dc88b5d6a305931b4ef4b04314871"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaBody.html">FFaBody</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a471dc88b5d6a305931b4ef4b04314871">getBody</a> () const</td></tr>
+<tr class="memdesc:a471dc88b5d6a305931b4ef4b04314871"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <a class="el" href="classFaFace.html#a1d91e24c90e6a7edb0de0ff4537b62d0">owner</a> of this face.  <a href="classFaFace.html#a471dc88b5d6a305931b4ef4b04314871">More...</a><br /></td></tr>
 <tr class="separator:a471dc88b5d6a305931b4ef4b04314871"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a6b0dccbf063797a9d6e4c03e8e966624"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a6b0dccbf063797a9d6e4c03e8e966624">quad2Quads</a> (const char *status, const double *<a class="el" href="rotationModule_8f90.html#a69a8f26154994f801e3e73838bd6c047">dist</a>)</td></tr>
+<tr class="memdesc:a6b0dccbf063797a9d6e4c03e8e966624"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides the face into two quadrilateral sub-faces.  <a href="classFaFace.html#a6b0dccbf063797a9d6e4c03e8e966624">More...</a><br /></td></tr>
 <tr class="separator:a6b0dccbf063797a9d6e4c03e8e966624"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad5c31450a7b3e45c88670289af8d6617"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#ad5c31450a7b3e45c88670289af8d6617">quad2QuadTria</a> (const char *status, const double *<a class="el" href="rotationModule_8f90.html#a69a8f26154994f801e3e73838bd6c047">dist</a>, bool oneAbove)</td></tr>
+<tr class="memdesc:ad5c31450a7b3e45c88670289af8d6617"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides the face into one triangle and two quadrilaterals.  <a href="classFaFace.html#ad5c31450a7b3e45c88670289af8d6617">More...</a><br /></td></tr>
 <tr class="separator:ad5c31450a7b3e45c88670289af8d6617"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
@@ -146,9 +165,13 @@ Private Attributes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:a566d93911b07592ee2050a30228e6ca7"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFaFace.html#a566d93911b07592ee2050a30228e6ca7">operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="classFaFace.html">FaFace</a> &amp;f)</td></tr>
+<tr class="memdesc:a566d93911b07592ee2050a30228e6ca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global stream operator printing the face definition.  <a href="classFaFace.html#a566d93911b07592ee2050a30228e6ca7">More...</a><br /></td></tr>
 <tr class="separator:a566d93911b07592ee2050a30228e6ca7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Class representing a surface segment of a <a class="el" href="classFFaBody.html" title="Class representing the surface geometry a volumetric object.">FFaBody</a> object. </p>
+<p>The class also have data and methods for calculating the intersection of the face with a given plane. </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a5774ae2eb126d2ba59db2c63eb251638"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5774ae2eb126d2ba59db2c63eb251638">&#9670;&nbsp;</a></span>FaFace() <span class="overload">[1/2]</span></h2>
 
@@ -163,6 +186,7 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
 <p>Default face constructor. </p>
 
 </div>
@@ -210,6 +234,7 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
 <p>Constructor defining a face spanned by three or four vertices. </p>
 
 </div>
@@ -246,7 +271,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Accumulates area and centroid with contributions from a triangle defined by the two internal vertices of this face, the center vertex <em>v0</em>, and the normal vector <em>vn</em> of the face. </p>
+
+<p>Accumulates area of an intersection surface. </p>
+<p>This method accumulates area and centroid with contributions from a triangle defined by the two internal vertices of this face, the center vertex <em>v0</em>, and the normal vector <em>vn</em> of the face. </p>
 
 </div>
 </div>
@@ -281,7 +308,9 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Accumulates volume, volume centroid, and optionally volume inertia with contributions from a tetrahedron defined by this face and the center vertex <em>v0</em>. </p>
+
+<p>Accumulates volume with contribution from *this as surface segment. </p>
+<p>This method accumulates volume, volume centroid, and optionally volume inertia with contributions from a tetrahedron defined by this face and the center vertex <em>v0</em>. </p>
 
 </div>
 </div>
@@ -308,6 +337,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the <a class="el" href="classFaFace.html#a1d91e24c90e6a7edb0de0ff4537b62d0">owner</a> of this face. </p>
+
 </div>
 </div>
 <a id="aacaecdccf8e33bbaf32ced5756933f3f"></a>
@@ -333,6 +364,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the index of the intersecting edge. </p>
+
 </div>
 </div>
 <a id="a74a47b33b540598891215b741752c323"></a>
@@ -349,6 +382,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Returns the sum of the end points of the intersecting edge. </p>
 
 </div>
 </div>
@@ -374,6 +409,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the sub-faces of the face when it is intersected. </p>
 
 </div>
 </div>
@@ -408,17 +445,19 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>This method determines the intersection between a triangular face and a plane defined by a <em>normal</em> vector and the distance <em>z0</em> from the origin along the global z-axis. If the face is intersected, it is subdivided into two or three sub-faces with one or two new vertices. </p><dl class="section return"><dt>Returns</dt><dd>{-4: Intersection of quadrilateral not implemented} </dd>
+
+<p>Calculates the intersection with a given plane. </p>
+<p>This method determines the intersection between a triangular face and a plane defined by a <em>normal</em> vector and the distance <em>z0</em> from the origin along the global z-axis. If the face is intersected, it is subdivided into two or three sub-faces with one or two new vertices. </p><dl class="section return"><dt>Returns</dt><dd>-4: Intersection of quadrilateral not implemented </dd>
 <dd>
-{-1: The triangle is entirely below the plane} </dd>
+-1: The triangle is entirely below the plane </dd>
 <dd>
-{ 1: The triangle is entirely above the plane} </dd>
+1: The triangle is entirely above the plane </dd>
 <dd>
-{ 0: The triangle lies in the plane} </dd>
+0: The triangle lies in the plane </dd>
 <dd>
-{ 2: The triangle is intersected and divided in two sub-triangles} </dd>
+2: The triangle is intersected and divided in two sub-triangles </dd>
 <dd>
-{ 3: The triangle is intersected and divided in three sub-triangles} </dd></dl>
+3: The triangle is intersected and divided in three sub-triangles </dd></dl>
 
 </div>
 </div>
@@ -445,6 +484,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns <em>true</em> if face is totally below the intersection plane. </p>
+
 </div>
 </div>
 <a id="a0b7eb7771d7ef01478c6d8610e1343fc"></a>
@@ -469,6 +510,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns <em>true</em> if face is intersected by the intersection plane. </p>
 
 </div>
 </div>
@@ -495,6 +538,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the global index of the <em>i'th</em> vertex of this face. </p>
 
 </div>
 </div>
@@ -531,6 +576,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Divides the face into two quadrilateral sub-faces. </p>
 
 </div>
 </div>
@@ -574,6 +621,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Divides the face into one triangle and two quadrilaterals. </p>
+
 </div>
 </div>
 <a id="a50a0ee57fadc309b96a52737fcf59ff8"></a>
@@ -598,6 +647,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the number of face vertices. </p>
 
 </div>
 </div>
@@ -624,6 +675,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Returns the coordinates of the <em>i'th</em> vertex of this face. </p>
 
 </div>
 </div>
@@ -661,6 +714,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
 <p>Global stream operator printing the face definition. </p>
 
 </div>
@@ -793,7 +847,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

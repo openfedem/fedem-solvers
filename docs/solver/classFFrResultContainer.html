@@ -84,9 +84,9 @@ Collaboration diagram for FFrResultContainer:</div>
 <div class="center"><img src="classFFrResultContainer__coll__graph.png" border="0" usemap="#aFFrResultContainer_coll__map" alt="Collaboration graph"/></div>
 <map name="aFFrResultContainer_coll__map" id="aFFrResultContainer_coll__map">
 <area shape="rect" title="Class holding the data of a Fedem results file." alt="" coords="201,184,347,211"/>
-<area shape="rect" href="classFFrVariableReference.html" title=" " alt="" coords="87,95,248,121"/>
-<area shape="rect" href="classFFrEntryBase.html" title=" " alt="" coords="5,5,113,32"/>
-<area shape="rect" href="classFFrVariable.html" title=" " alt="" coords="229,5,324,32"/>
+<area shape="rect" href="classFFrVariableReference.html" title="Class representing a variable reference in a result file hierarchy." alt="" coords="87,95,248,121"/>
+<area shape="rect" href="classFFrEntryBase.html" title="Base class for result file entries." alt="" coords="5,5,113,32"/>
+<area shape="rect" href="classFFrVariable.html" title="Class representing a physical variable in the result file hierarchy." alt="" coords="229,5,324,32"/>
 <area shape="rect" href="classFFrExtractor.html" title="Front&#45;end for the result extraction module." alt="" coords="330,95,431,121"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
@@ -549,9 +549,9 @@ Private Attributes</h2></td></tr>
 <p>Builds and resolves the results hierarchy of the file. </p>
 <p>Recursively builds and resolves the file's hierarchy. The return value is the length of one binary line (e.g., one time step) in the file.</p>
 <p>Resolving:</p><ul>
-<li>For <a class="el" href="classFFrFieldEntryBase.html">FFrFieldEntryBase</a> objects (OG or IG on first level) traverse depth-first on all data fields.</li>
+<li>For <a class="el" href="classFFrFieldEntryBase.html" title="Generic base class for non-leaf result file entries.">FFrFieldEntryBase</a> objects (OG or IG on first level) traverse depth-first on all data fields.</li>
 <li>For IGs, copy the IG information (title) and VRs for that IG to a new IG.</li>
-<li>For VRs create a new <a class="el" href="classFFrVariableReference.html">FFrVariableReference</a> as a copy of the original and insert it into the dataField, adding file info and position. </li>
+<li>For VRs create a new <a class="el" href="classFFrVariableReference.html" title="Class representing a variable reference in a result file hierarchy.">FFrVariableReference</a> as a copy of the original and insert it into the dataField, adding file info and position. </li>
 </ul>
 
 </div>
@@ -2180,7 +2180,7 @@ Private Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

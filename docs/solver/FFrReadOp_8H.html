@@ -68,28 +68,26 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#typedef-members">Typedefs</a>  </div>
+<a href="#nested-classes">Classes</a>  </div>
   <div class="headertitle">
 <div class="title">FFrReadOp.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Operation for reading result variables from the results database.  
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="FFaOperation_8H_source.html">FFaLib/FFaOperation/FFaOperation.H</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="FFaGenericFactory_8H_source.html">FFaLib/FFaPatterns/FFaGenericFactory.H</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for FFrReadOp.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="FFrReadOp_8H__incl.png" border="0" usemap="#afedem-foundation_2src_2FFrLib_2FFrReadOp_8H" alt=""/></div>
 <map name="afedem-foundation_2src_2FFrLib_2FFrReadOp_8H" id="afedem-foundation_2src_2FFrLib_2FFrReadOp_8H">
-<area shape="rect" title=" " alt="" coords="162,5,325,47"/>
-<area shape="rect" href="FFaOperation_8H.html" title="Classes that make up the core of a operation/transformation system." alt="" coords="77,95,231,136"/>
-<area shape="rect" href="FFaGenericFactory_8H.html" title=" " alt="" coords="255,95,413,136"/>
-<area shape="rect" title=" " alt="" coords="90,191,149,218"/>
-<area shape="rect" title=" " alt="" coords="173,191,236,218"/>
-<area shape="rect" title=" " alt="" coords="5,191,65,218"/>
-<area shape="rect" href="FFaDynCB_8H.html" title="Macros for definition of dynamic callback objects." alt="" coords="261,184,407,225"/>
-<area shape="rect" title=" " alt="" coords="431,191,482,218"/>
-<area shape="rect" href="FFaSingelton_8H.html" title=" " alt="" coords="507,184,649,225"/>
+<area shape="rect" title="Operation for reading result variables from the results database." alt="" coords="81,5,244,47"/>
+<area shape="rect" href="FFaOperation_8H.html" title="Classes that make up the core of a operation/transformation system." alt="" coords="86,95,239,136"/>
+<area shape="rect" title=" " alt="" coords="5,191,64,218"/>
+<area shape="rect" title=" " alt="" coords="89,191,151,218"/>
+<area shape="rect" title=" " alt="" coords="175,191,235,218"/>
+<area shape="rect" href="FFaDynCB_8H.html" title="Macros for definition of dynamic callback objects." alt="" coords="260,184,407,225"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -97,10 +95,9 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="FFrReadOp_8H__dep__incl.png" border="0" usemap="#afedem-foundation_2src_2FFrLib_2FFrReadOp_8Hdep" alt=""/></div>
 <map name="afedem-foundation_2src_2FFrLib_2FFrReadOp_8Hdep" id="afedem-foundation_2src_2FFrLib_2FFrReadOp_8Hdep">
-<area shape="rect" title=" " alt="" coords="203,5,365,47"/>
+<area shape="rect" title="Operation for reading result variables from the results database." alt="" coords="104,5,267,47"/>
 <area shape="rect" href="FFrExtractor_8C.html" title="Front&#45;end for the result extraction module." alt="" coords="5,95,168,136"/>
-<area shape="rect" href="FFrReadOpImpl_8C.html" title=" " alt="" coords="193,95,375,136"/>
-<area shape="rect" href="FFrVariableReference_8C.html" title=" " alt="" coords="400,95,621,136"/>
+<area shape="rect" href="FFrReadOpImpl_8C.html" title="Implementation of read operations for different variable types." alt="" coords="193,95,375,136"/>
 </map>
 </div>
 </div>
@@ -108,35 +105,16 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classReadOpCreatorType.html">ReadOpCreatorType</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrReadOp.html">FFrReadOp&lt; RetType &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Template class representing an operation for reading a result variable.  <a href="classFFrReadOp.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:a7d94e74549023db80b411132b36e5f49"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="classFFaGenericFactory.html">FFaGenericFactory</a>&lt; <a class="el" href="classFFaOperationBase.html">FFaOperationBase</a>, <a class="el" href="classReadOpCreatorType.html">ReadOpCreatorType</a>, <a class="el" href="classFFrVariableReference.html">FFrVariableReference</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFrReadOp_8H.html#a7d94e74549023db80b411132b36e5f49">OperationFactory</a></td></tr>
-<tr class="separator:a7d94e74549023db80b411132b36e5f49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Typedef Documentation</h2>
-<a id="a7d94e74549023db80b411132b36e5f49"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d94e74549023db80b411132b36e5f49">&#9670;&nbsp;</a></span>OperationFactory</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef <a class="el" href="classFFaGenericFactory.html">FFaGenericFactory</a>&lt;<a class="el" href="classFFaOperationBase.html">FFaOperationBase</a>,<a class="el" href="classReadOpCreatorType.html">ReadOpCreatorType</a>,<a class="el" href="classFFrVariableReference.html">FFrVariableReference</a>*&gt; <a class="el" href="FFrReadOp_8H.html#a7d94e74549023db80b411132b36e5f49">OperationFactory</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Operation for reading result variables from the results database. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

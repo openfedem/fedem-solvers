@@ -1,8 +1,8 @@
 <map id="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaBody.H" name="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaBody.H">
-<area shape="rect" id="node1" title=" " alt="" coords="99,5,313,47"/>
+<area shape="rect" id="node1" title="Surface tesselation and intersection of volumetric objects." alt="" coords="99,5,313,47"/>
 <area shape="rect" id="node2" title=" " alt="" coords="5,95,68,121"/>
 <area shape="rect" id="node3" title=" " alt="" coords="93,95,151,121"/>
-<area shape="rect" id="node4" href="$FFaTensor3_8H.html" title=" " alt="" coords="175,95,405,121"/>
+<area shape="rect" id="node4" href="$FFaTensor3_8H.html" title="2nd order symmetric tensors in 3D space." alt="" coords="175,95,405,121"/>
 <area shape="rect" id="node7" href="$FFaVec3_8H.html" title="Point vectors in 3D space." alt="" coords="429,95,639,121"/>
 <area shape="rect" id="node5" title=" " alt="" coords="262,169,318,196"/>
 <area shape="rect" id="node6" title=" " alt="" coords="370,169,450,196"/>

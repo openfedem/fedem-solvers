@@ -69,18 +69,21 @@ $(function() {
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="classFFrVariable-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">FFrVariable Class Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
 
+<p>Class representing a physical variable in the result file hierarchy.  
+ <a href="classFFrVariable.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFrVariable_8H_source.html">FFrVariable.H</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structFFrVariable_1_1Less.html">Less</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Functor for comparison of two variable definitions.  <a href="structFFrVariable_1_1Less.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-types"></a>
@@ -95,55 +98,69 @@ Public Types</h2></td></tr>
 , <a class="el" href="classFFrVariable.html#a8860943ad2c8d8ad630bd825623d05f7ac54edf318b19a4b2483e9abd61cbf707">FLOAT</a>
 <br />
  }</td></tr>
+<tr class="memdesc:a8860943ad2c8d8ad630bd825623d05f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enum defining available the variable types.  <a href="classFFrVariable.html#a8860943ad2c8d8ad630bd825623d05f7">More...</a><br /></td></tr>
 <tr class="separator:a8860943ad2c8d8ad630bd825623d05f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af7a02d6f621e484251db3738960affa0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#af7a02d6f621e484251db3738960affa0">FFrVariable</a> ()</td></tr>
+<tr class="memdesc:af7a02d6f621e484251db3738960affa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default constructor initializing the members.  <a href="classFFrVariable.html#af7a02d6f621e484251db3738960affa0">More...</a><br /></td></tr>
 <tr class="separator:af7a02d6f621e484251db3738960affa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a743ea2fb680406331016e016929325"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a1a743ea2fb680406331016e016929325">fillObject</a> (const std::vector&lt; std::string &gt; &amp;tokens)</td></tr>
+<tr class="memdesc:a1a743ea2fb680406331016e016929325"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parses the variable definition from a list of strings.  <a href="classFFrVariable.html#a1a743ea2fb680406331016e016929325">More...</a><br /></td></tr>
 <tr class="separator:a1a743ea2fb680406331016e016929325"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a1100899a8b7e9afdee766348220ddf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a0a1100899a8b7e9afdee766348220ddf">dump</a> (std::ostream &amp;os=std::cout) const</td></tr>
+<tr class="memdesc:a0a1100899a8b7e9afdee766348220ddf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the variable defintion to the sepcified output stream.  <a href="classFFrVariable.html#a0a1100899a8b7e9afdee766348220ddf">More...</a><br /></td></tr>
 <tr class="separator:a0a1100899a8b7e9afdee766348220ddf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3b7345b7b60081bd52008847da1b8c0"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#ad3b7345b7b60081bd52008847da1b8c0">getTotalDataSize</a> () const</td></tr>
+<tr class="memdesc:ad3b7345b7b60081bd52008847da1b8c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total number of bits in the variable.  <a href="classFFrVariable.html#ad3b7345b7b60081bd52008847da1b8c0">More...</a><br /></td></tr>
 <tr class="separator:ad3b7345b7b60081bd52008847da1b8c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a96ce51979b155398e79908b177c63a09"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a96ce51979b155398e79908b177c63a09">getRepeats</a> () const</td></tr>
+<tr class="memdesc:a96ce51979b155398e79908b177c63a09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total number of words in the variable.  <a href="classFFrVariable.html#a96ce51979b155398e79908b177c63a09">More...</a><br /></td></tr>
 <tr class="separator:a96ce51979b155398e79908b177c63a09"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af9ca833bb1921619d43bb7367733e496"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#af9ca833bb1921619d43bb7367733e496">equal</a> (const <a class="el" href="classFFrVariable.html">FFrVariable</a> *that) const</td></tr>
+<tr class="memdesc:af9ca833bb1921619d43bb7367733e496"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return <em>true</em> if <em>*this</em> equals <em>*that</em>.  <a href="classFFrVariable.html#af9ca833bb1921619d43bb7367733e496">More...</a><br /></td></tr>
 <tr class="separator:af9ca833bb1921619d43bb7367733e496"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf4c1679aa5a0d3380aa486f0157c253"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#aaf4c1679aa5a0d3380aa486f0157c253">less</a> (const <a class="el" href="classFFrVariable.html">FFrVariable</a> *that) const</td></tr>
+<tr class="memdesc:aaf4c1679aa5a0d3380aa486f0157c253"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return <em>true</em> if <em>*this</em> is less than <em>*that</em>.  <a href="classFFrVariable.html#aaf4c1679aa5a0d3380aa486f0157c253">More...</a><br /></td></tr>
 <tr class="separator:aaf4c1679aa5a0d3380aa486f0157c253"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:af1906af93187e316b1a384da2140598e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="FFrEnums_8H.html#a8f1ddd66951a279c4456b0ca53f98d3c">FFrStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#af1906af93187e316b1a384da2140598e">create</a> (FILE *varStream, <a class="el" href="structFFrCreatorData.html">FFrCreatorData</a> &amp;cd, bool dataBlocks)</td></tr>
+<tr class="memdesc:af1906af93187e316b1a384da2140598e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Static method for parsing a variable definition from file.  <a href="classFFrVariable.html#af1906af93187e316b1a384da2140598e">More...</a><br /></td></tr>
 <tr class="separator:af1906af93187e316b1a384da2140598e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a65d1340a864de87d31a7e9df7f532b40"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a65d1340a864de87d31a7e9df7f532b40">name</a></td></tr>
+<tr class="memdesc:a65d1340a864de87d31a7e9df7f532b40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name or desription of the variable.  <a href="classFFrVariable.html#a65d1340a864de87d31a7e9df7f532b40">More...</a><br /></td></tr>
 <tr class="separator:a65d1340a864de87d31a7e9df7f532b40"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a662a8090f76ccbf5ecbc786e59222ddb"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a662a8090f76ccbf5ecbc786e59222ddb">unit</a></td></tr>
+<tr class="memdesc:a662a8090f76ccbf5ecbc786e59222ddb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unit of the variable (only for FLOAT variables)  <a href="classFFrVariable.html#a662a8090f76ccbf5ecbc786e59222ddb">More...</a><br /></td></tr>
 <tr class="separator:a662a8090f76ccbf5ecbc786e59222ddb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abfe707ef6c05b386ec8eb37bf69c501c"><td class="memItemLeft" align="right" valign="top">VDTypeEnum&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#abfe707ef6c05b386ec8eb37bf69c501c">dataType</a></td></tr>
+<tr class="memdesc:abfe707ef6c05b386ec8eb37bf69c501c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Basic data type of the variable.  <a href="classFFrVariable.html#abfe707ef6c05b386ec8eb37bf69c501c">More...</a><br /></td></tr>
 <tr class="separator:abfe707ef6c05b386ec8eb37bf69c501c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe84e956ea835dd2da6dfcb75cff677f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#afe84e956ea835dd2da6dfcb75cff677f">dataClass</a></td></tr>
+<tr class="memdesc:afe84e956ea835dd2da6dfcb75cff677f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class name (structured type) of the variable.  <a href="classFFrVariable.html#afe84e956ea835dd2da6dfcb75cff677f">More...</a><br /></td></tr>
 <tr class="separator:afe84e956ea835dd2da6dfcb75cff677f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a112ebbd5a961f86f294d2c5845090d84"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a112ebbd5a961f86f294d2c5845090d84">dataSize</a></td></tr>
+<tr class="memdesc:a112ebbd5a961f86f294d2c5845090d84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size (in bits) of each word of the variable.  <a href="classFFrVariable.html#a112ebbd5a961f86f294d2c5845090d84">More...</a><br /></td></tr>
 <tr class="separator:a112ebbd5a961f86f294d2c5845090d84"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a007ebe153eae57cb8480638d0fed3d7b"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a007ebe153eae57cb8480638d0fed3d7b">repeats</a></td></tr>
+<tr class="memdesc:a007ebe153eae57cb8480638d0fed3d7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total number of words in the variable.  <a href="classFFrVariable.html#a007ebe153eae57cb8480638d0fed3d7b">More...</a><br /></td></tr>
 <tr class="separator:a007ebe153eae57cb8480638d0fed3d7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa101dc21b86b3acf0eabb248eac25ae2"><td class="memItemLeft" align="right" valign="top">std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#aa101dc21b86b3acf0eabb248eac25ae2">dataBlockSizes</a></td></tr>
+<tr class="memdesc:aa101dc21b86b3acf0eabb248eac25ae2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of data words in each direction for multi-dimensional variables.  <a href="classFFrVariable.html#aa101dc21b86b3acf0eabb248eac25ae2">More...</a><br /></td></tr>
 <tr class="separator:aa101dc21b86b3acf0eabb248eac25ae2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a03f9f5cc2778263199f31a21ea6201f2"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a03f9f5cc2778263199f31a21ea6201f2">dataBlockDescription</a></td></tr>
+<tr class="memdesc:a03f9f5cc2778263199f31a21ea6201f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Component names for multi-dimensional variables.  <a href="classFFrVariable.html#a03f9f5cc2778263199f31a21ea6201f2">More...</a><br /></td></tr>
 <tr class="separator:a03f9f5cc2778263199f31a21ea6201f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
-Private Member Functions</h2></td></tr>
-<tr class="memitem:a796213dd8f33315787b25d3d097fdaf0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFrVariable.html#a796213dd8f33315787b25d3d097fdaf0">FFaEnumMapping</a> (<a class="el" href="classFFrVariable.html#a8860943ad2c8d8ad630bd825623d05f7">VDType</a>)</td></tr>
-<tr class="separator:a796213dd8f33315787b25d3d097fdaf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Member Enumeration Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Class representing a physical variable in the result file hierarchy. </p>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="a8860943ad2c8d8ad630bd825623d05f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8860943ad2c8d8ad630bd825623d05f7">&#9670;&nbsp;</a></span>VDType</h2>
 
@@ -155,13 +172,21 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Enum defining available the variable types. </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a796387bef62601820dc0ecf6f36ca824"></a>NONE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a98dc7933dd7068c04a526e8ce510ab13"></a>CHAR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a25e261c262fc5e876ffc07e87faab48c"></a>UCHAR&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a3f9d2a8a105077a3df4d6391ccd39eb2"></a>INT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a492bab2f4dfef09ad325d4da52f80097"></a>UINT&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7ac54edf318b19a4b2483e9abd61cbf707"></a>FLOAT&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a796387bef62601820dc0ecf6f36ca824"></a>NONE&#160;</td><td class="fielddoc"><p>None - undefined. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a98dc7933dd7068c04a526e8ce510ab13"></a>CHAR&#160;</td><td class="fielddoc"><p>Signed character. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a25e261c262fc5e876ffc07e87faab48c"></a>UCHAR&#160;</td><td class="fielddoc"><p>Unsigned character. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a3f9d2a8a105077a3df4d6391ccd39eb2"></a>INT&#160;</td><td class="fielddoc"><p>Signed integer. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7a492bab2f4dfef09ad325d4da52f80097"></a>UINT&#160;</td><td class="fielddoc"><p>Unsigned integer. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8860943ad2c8d8ad630bd825623d05f7ac54edf318b19a4b2483e9abd61cbf707"></a>FLOAT&#160;</td><td class="fielddoc"><p>Real, either single or double precision (float or double) </p>
+</td></tr>
 </table>
 
 </div>
@@ -189,6 +214,8 @@ Private Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Default constructor initializing the members. </p>
 
 </div>
 </div>
@@ -233,6 +260,9 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Static method for parsing a variable definition from file. </p>
+<p>If the parsing succedes, a new <a class="el" href="classFFrVariable.html" title="Class representing a physical variable in the result file hierarchy.">FFrVariable</a> instance is created and inserted into the the container <em>cd</em>, unless a matching entry already exists. The method may also detect references to variable and then creates a <a class="el" href="classFFrVariableReference.html" title="Class representing a variable reference in a result file hierarchy.">FFrVariableReference</a> for it. </p>
+
 </div>
 </div>
 <a id="a0a1100899a8b7e9afdee766348220ddf"></a>
@@ -250,6 +280,8 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Prints the variable defintion to the sepcified output stream. </p>
 
 </div>
 </div>
@@ -269,31 +301,7 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a796213dd8f33315787b25d3d097fdaf0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a796213dd8f33315787b25d3d097fdaf0">&#9670;&nbsp;</a></span>FFaEnumMapping()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">FFrVariable::FFaEnumMapping </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classFFrVariable.html#a8860943ad2c8d8ad630bd825623d05f7">VDType</a>&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Return <em>true</em> if <em>*this</em> equals <em>*that</em>. </p>
 
 </div>
 </div>
@@ -312,6 +320,8 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Parses the variable definition from a list of strings. </p>
 
 </div>
 </div>
@@ -338,6 +348,8 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the total number of words in the variable. </p>
+
 </div>
 </div>
 <a id="ad3b7345b7b60081bd52008847da1b8c0"></a>
@@ -363,6 +375,8 @@ Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Returns the total number of bits in the variable. </p>
+
 </div>
 </div>
 <a id="aaf4c1679aa5a0d3380aa486f0157c253"></a>
@@ -381,6 +395,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Return <em>true</em> if <em>*this</em> is less than <em>*that</em>. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
@@ -396,6 +412,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Component names for multi-dimensional variables. </p>
+
 </div>
 </div>
 <a id="aa101dc21b86b3acf0eabb248eac25ae2"></a>
@@ -409,6 +427,8 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Number of data words in each direction for multi-dimensional variables. </p>
 
 </div>
 </div>
@@ -424,6 +444,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Class name (structured type) of the variable. </p>
+
 </div>
 </div>
 <a id="a112ebbd5a961f86f294d2c5845090d84"></a>
@@ -437,6 +459,8 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Size (in bits) of each word of the variable. </p>
 
 </div>
 </div>
@@ -452,6 +476,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Basic data type of the variable. </p>
+
 </div>
 </div>
 <a id="a65d1340a864de87d31a7e9df7f532b40"></a>
@@ -465,6 +491,8 @@ Private Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Name or desription of the variable. </p>
 
 </div>
 </div>
@@ -480,6 +508,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Total number of words in the variable. </p>
+
 </div>
 </div>
 <a id="a662a8090f76ccbf5ecbc786e59222ddb"></a>
@@ -494,6 +524,8 @@ Private Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Unit of the variable (only for FLOAT variables) </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -503,7 +535,7 @@ Private Member Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

@@ -1,8 +1,8 @@
 <map id="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaTensor1.C" name="fedem&#45;foundation/src/FFaLib/FFaAlgebra/FFaTensor1.C">
-<area shape="rect" id="node1" title=" " alt="" coords="384,5,616,47"/>
-<area shape="rect" id="node2" href="$FFaTensor1_8H.html" title=" " alt="" coords="5,95,235,121"/>
-<area shape="rect" id="node4" href="$FFaTensor2_8H.html" title=" " alt="" coords="259,95,488,121"/>
-<area shape="rect" id="node6" href="$FFaTensor3_8H.html" title=" " alt="" coords="512,95,741,121"/>
+<area shape="rect" id="node1" title="2nd order symmetric tensors in 1D space." alt="" coords="384,5,616,47"/>
+<area shape="rect" id="node2" href="$FFaTensor1_8H.html" title="2nd order symmetric tensors in 1D space." alt="" coords="5,95,235,121"/>
+<area shape="rect" id="node4" href="$FFaTensor2_8H.html" title="2nd order symmetric tensors in 2D space." alt="" coords="259,95,488,121"/>
+<area shape="rect" id="node6" href="$FFaTensor3_8H.html" title="2nd order symmetric tensors in 3D space." alt="" coords="512,95,741,121"/>
 <area shape="rect" id="node7" title=" " alt="" coords="766,95,829,121"/>
 <area shape="rect" id="node3" title=" " alt="" coords="333,169,413,196"/>
 <area shape="rect" id="node5" title=" " alt="" coords="517,169,573,196"/>

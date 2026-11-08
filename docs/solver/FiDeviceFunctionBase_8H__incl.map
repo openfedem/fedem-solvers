@@ -1,8 +1,8 @@
 <map id="fedem&#45;foundation/src/FiDeviceFunctions/FiDeviceFunctionBase.H" name="fedem&#45;foundation/src/FiDeviceFunctions/FiDeviceFunctionBase.H">
-<area shape="rect" id="node1" title=" " alt="" coords="58,5,262,61"/>
+<area shape="rect" id="node1" title="Base class for external device functions." alt="" coords="59,5,263,61"/>
 <area shape="rect" id="node2" title=" " alt="" coords="5,109,64,136"/>
 <area shape="rect" id="node3" title=" " alt="" coords="89,109,151,136"/>
-<area shape="rect" id="node4" title=" " alt="" coords="176,109,227,136"/>
-<area shape="rect" id="node5" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="251,109,413,136"/>
-<area shape="rect" id="node6" title=" " alt="" coords="299,184,365,211"/>
+<area shape="rect" id="node4" title=" " alt="" coords="176,109,232,136"/>
+<area shape="rect" id="node5" href="$FFaIO_8H.html" title="Functions and data type for direct access of large binary files." alt="" coords="257,109,418,136"/>
+<area shape="rect" id="node6" title=" " alt="" coords="304,184,371,211"/>
 </map>

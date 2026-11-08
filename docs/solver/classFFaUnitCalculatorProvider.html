@@ -65,7 +65,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="classFFaUnitCalculatorProvider-members.html">List of all members</a>  </div>
@@ -74,13 +74,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Singelton class holding all unit calculators.  
+ <a href="classFFaUnitCalculatorProvider.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="FFaUnitCalculator_8H_source.html">FFaUnitCalculator.H</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for FFaUnitCalculatorProvider:</div>
 <div class="dyncontent">
 <div class="center"><img src="classFFaUnitCalculatorProvider__inherit__graph.png" border="0" usemap="#aFFaUnitCalculatorProvider_inherit__map" alt="Inheritance graph"/></div>
 <map name="aFFaUnitCalculatorProvider_inherit__map" id="aFFaUnitCalculatorProvider_inherit__map">
-<area shape="rect" title=" " alt="" coords="27,95,218,121"/>
+<area shape="rect" title="Singelton class holding all unit calculators." alt="" coords="27,95,218,121"/>
 <area shape="rect" href="classFFaSingelton.html" title=" " alt="" coords="5,5,240,47"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
@@ -89,7 +92,7 @@ Collaboration diagram for FFaUnitCalculatorProvider:</div>
 <div class="dyncontent">
 <div class="center"><img src="classFFaUnitCalculatorProvider__coll__graph.png" border="0" usemap="#aFFaUnitCalculatorProvider_coll__map" alt="Collaboration graph"/></div>
 <map name="aFFaUnitCalculatorProvider_coll__map" id="aFFaUnitCalculatorProvider_coll__map">
-<area shape="rect" title=" " alt="" coords="27,95,218,121"/>
+<area shape="rect" title="Singelton class holding all unit calculators." alt="" coords="27,95,218,121"/>
 <area shape="rect" href="classFFaSingelton.html" title=" " alt="" coords="5,5,240,47"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
@@ -97,13 +100,17 @@ Collaboration diagram for FFaUnitCalculatorProvider:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af7aa95198b7c256bc37c11af7c87b901"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#af7aa95198b7c256bc37c11af7c87b901">getCalculator</a> (const std::string &amp;calcName) const</td></tr>
+<tr class="memdesc:af7aa95198b7c256bc37c11af7c87b901"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a named unit calculator.  <a href="classFFaUnitCalculatorProvider.html#af7aa95198b7c256bc37c11af7c87b901">More...</a><br /></td></tr>
 <tr class="separator:af7aa95198b7c256bc37c11af7c87b901"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae291d562f04f47675bd16f5d2d7f233d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#ae291d562f04f47675bd16f5d2d7f233d">getCalculatorNames</a> (std::vector&lt; std::string &gt; &amp;definedCalcs) const</td></tr>
-<tr class="separator:ae291d562f04f47675bd16f5d2d7f233d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae9c31ddd8e351b610d047dcbe32d4b42"><td class="memItemLeft" align="right" valign="top">std::vector&lt; const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#ae9c31ddd8e351b610d047dcbe32d4b42">getCalculators</a> () const</td></tr>
+<tr class="memdesc:ae9c31ddd8e351b610d047dcbe32d4b42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a list of all unit calculators.  <a href="classFFaUnitCalculatorProvider.html#ae9c31ddd8e351b610d047dcbe32d4b42">More...</a><br /></td></tr>
 <tr class="separator:ae9c31ddd8e351b610d047dcbe32d4b42"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4dae1a0336f42500b41afd1615c89cd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a4dae1a0336f42500b41afd1615c89cd0">addCalculator</a> (const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;calc)</td></tr>
-<tr class="separator:a4dae1a0336f42500b41afd1615c89cd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae291d562f04f47675bd16f5d2d7f233d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#ae291d562f04f47675bd16f5d2d7f233d">getCalculatorNames</a> (std::vector&lt; std::string &gt; &amp;definedCalcs) const</td></tr>
+<tr class="memdesc:ae291d562f04f47675bd16f5d2d7f233d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a list of names for all unit calculators.  <a href="classFFaUnitCalculatorProvider.html#ae291d562f04f47675bd16f5d2d7f233d">More...</a><br /></td></tr>
+<tr class="separator:ae291d562f04f47675bd16f5d2d7f233d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a537681548e46a0fde0d2ca906e671fe3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a537681548e46a0fde0d2ca906e671fe3">addCalculator</a> (const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;c)</td></tr>
+<tr class="memdesc:a537681548e46a0fde0d2ca906e671fe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new unit calculator to the container.  <a href="classFFaUnitCalculatorProvider.html#a537681548e46a0fde0d2ca906e671fe3">More...</a><br /></td></tr>
+<tr class="separator:a537681548e46a0fde0d2ca906e671fe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac2af396dcf8f591dc2f75122ebd3443e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#ac2af396dcf8f591dc2f75122ebd3443e">readCalculatorDefs</a> (const std::string &amp;filename)</td></tr>
 <tr class="memdesc:ac2af396dcf8f591dc2f75122ebd3443e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads/writes calculator data from file.  <a href="classFFaUnitCalculatorProvider.html#ac2af396dcf8f591dc2f75122ebd3443e">More...</a><br /></td></tr>
 <tr class="separator:ac2af396dcf8f591dc2f75122ebd3443e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -111,32 +118,26 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:add4658758cf0fb3e2c0fc214cc6e50ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes calculator data to file.  <a href="classFFaUnitCalculatorProvider.html#add4658758cf0fb3e2c0fc214cc6e50ba">More...</a><br /></td></tr>
 <tr class="separator:add4658758cf0fb3e2c0fc214cc6e50ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
-Protected Member Functions</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
 <tr class="memitem:a0e995cb4547caf7748b8bf4d898c5552"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a0e995cb4547caf7748b8bf4d898c5552">FFaUnitCalculatorProvider</a> ()</td></tr>
+<tr class="memdesc:a0e995cb4547caf7748b8bf4d898c5552"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor is private to allow singelton construction only.  <a href="classFFaUnitCalculatorProvider.html#a0e995cb4547caf7748b8bf4d898c5552">More...</a><br /></td></tr>
 <tr class="separator:a0e995cb4547caf7748b8bf4d898c5552"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a21e99e6abaefb0496caa521a323363ad"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a21e99e6abaefb0496caa521a323363ad">~FFaUnitCalculatorProvider</a> ()</td></tr>
+<tr class="memdesc:a21e99e6abaefb0496caa521a323363ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">The destructor is private to allow singelton destruction only.  <a href="classFFaUnitCalculatorProvider.html#a21e99e6abaefb0496caa521a323363ad">More...</a><br /></td></tr>
 <tr class="separator:a21e99e6abaefb0496caa521a323363ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_methods_classFFaSingelton"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFFaSingelton')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classFFaSingelton.html">FFaSingelton&lt; FFaUnitCalculatorProvider &gt;</a></td></tr>
-<tr class="memitem:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#a676e543408d5b350012050977c6c604b">FFaSingelton</a> ()</td></tr>
-<tr class="memdesc:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor is protected to allow objects of sub-classes only.  <a href="classFFaSingelton.html#a676e543408d5b350012050977c6c604b">More...</a><br /></td></tr>
-<tr class="separator:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#adfc3bf976ed3bc0203cb329c5dff1b0b">FFaSingelton</a> (const <a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;)=delete</td></tr>
-<tr class="memdesc:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable default copy constructor.  <a href="classFFaSingelton.html#adfc3bf976ed3bc0203cb329c5dff1b0b">More...</a><br /></td></tr>
-<tr class="separator:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#a5fdc8569b719c2e66a58d68ff56c3612">operator=</a> (const <a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;)=delete</td></tr>
-<tr class="memdesc:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable default assignment operator.  <a href="classFFaSingelton.html#a5fdc8569b719c2e66a58d68ff56c3612">More...</a><br /></td></tr>
-<tr class="separator:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a8cd91b8829211d13458e1b38558cbbd4"><td class="memItemLeft" align="right" valign="top">std::map&lt; std::string, <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a8cd91b8829211d13458e1b38558cbbd4">myCalcs</a></td></tr>
+<tr class="memdesc:a8cd91b8829211d13458e1b38558cbbd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculator container.  <a href="classFFaUnitCalculatorProvider.html#a8cd91b8829211d13458e1b38558cbbd4">More...</a><br /></td></tr>
 <tr class="separator:a8cd91b8829211d13458e1b38558cbbd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:a606c28b3ea915b995e7860c797e3ddb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaUnitCalculatorProvider.html">FFaUnitCalculatorProvider</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a606c28b3ea915b995e7860c797e3ddb6">FFaSingelton</a> ()</td></tr>
-<tr class="separator:a606c28b3ea915b995e7860c797e3ddb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a006d4aadeda1e182d873cf1b740d7c7e"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaUnitCalculatorProvider.html#a006d4aadeda1e182d873cf1b740d7c7e">FFaSingelton&lt; FFaUnitCalculatorProvider &gt;</a></td></tr>
+<tr class="memdesc:a006d4aadeda1e182d873cf1b740d7c7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">To allow construction and destruction.  <a href="classFFaUnitCalculatorProvider.html#a006d4aadeda1e182d873cf1b740d7c7e">More...</a><br /></td></tr>
+<tr class="separator:a006d4aadeda1e182d873cf1b740d7c7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -150,8 +151,20 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a64597fd58abc771e900b4f3da447ce5e inherit pub_static_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#a64597fd58abc771e900b4f3da447ce5e">allocated</a> ()</td></tr>
 <tr class="memdesc:a64597fd58abc771e900b4f3da447ce5e inherit pub_static_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <em>true</em>, if the instance has been allocated.  <a href="classFFaSingelton.html#a64597fd58abc771e900b4f3da447ce5e">More...</a><br /></td></tr>
 <tr class="separator:a64597fd58abc771e900b4f3da447ce5e inherit pub_static_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classFFaSingelton"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classFFaSingelton')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classFFaSingelton.html">FFaSingelton&lt; FFaUnitCalculatorProvider &gt;</a></td></tr>
+<tr class="memitem:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#a676e543408d5b350012050977c6c604b">FFaSingelton</a> ()</td></tr>
+<tr class="memdesc:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor is protected to allow objects of sub-classes only.  <a href="classFFaSingelton.html#a676e543408d5b350012050977c6c604b">More...</a><br /></td></tr>
+<tr class="separator:a676e543408d5b350012050977c6c604b inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#adfc3bf976ed3bc0203cb329c5dff1b0b">FFaSingelton</a> (const <a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;)=delete</td></tr>
+<tr class="memdesc:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable default copy constructor.  <a href="classFFaSingelton.html#adfc3bf976ed3bc0203cb329c5dff1b0b">More...</a><br /></td></tr>
+<tr class="separator:adfc3bf976ed3bc0203cb329c5dff1b0b inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFFaSingelton.html#a5fdc8569b719c2e66a58d68ff56c3612">operator=</a> (const <a class="el" href="classFFaSingelton.html">FFaSingelton</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable default assignment operator.  <a href="classFFaSingelton.html#a5fdc8569b719c2e66a58d68ff56c3612">More...</a><br /></td></tr>
+<tr class="separator:a5fdc8569b719c2e66a58d68ff56c3612 inherit pro_methods_classFFaSingelton"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Singelton class holding all unit calculators. </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0e995cb4547caf7748b8bf4d898c5552"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0e995cb4547caf7748b8bf4d898c5552">&#9670;&nbsp;</a></span>FFaUnitCalculatorProvider()</h2>
 
@@ -170,10 +183,12 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>The constructor is private to allow singelton construction only. </p>
 
 </div>
 </div>
@@ -195,29 +210,41 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
+<p>The destructor is private to allow singelton destruction only. </p>
+
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a4dae1a0336f42500b41afd1615c89cd0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4dae1a0336f42500b41afd1615c89cd0">&#9670;&nbsp;</a></span>addCalculator()</h2>
+<a id="a537681548e46a0fde0d2ca906e671fe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a537681548e46a0fde0d2ca906e671fe3">&#9670;&nbsp;</a></span>addCalculator()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void FFaUnitCalculatorProvider::addCalculator </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classFFaUnitCalculator.html">FFaUnitCalculator</a> &amp;&#160;</td>
-          <td class="paramname"><em>calc</em></td><td>)</td>
+          <td class="paramname"><em>c</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
+
+<p>Adds a new unit calculator to the container. </p>
 
 </div>
 </div>
@@ -237,6 +264,8 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Returns a named unit calculator. </p>
+
 </div>
 </div>
 <a id="ae291d562f04f47675bd16f5d2d7f233d"></a>
@@ -255,6 +284,8 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Gets a list of names for all unit calculators. </p>
+
 </div>
 </div>
 <a id="ae9c31ddd8e351b610d047dcbe32d4b42"></a>
@@ -271,6 +302,8 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Returns a list of all unit calculators. </p>
 
 </div>
 </div>
@@ -315,8 +348,8 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Function Documentation</h2>
-<a id="a606c28b3ea915b995e7860c797e3ddb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a606c28b3ea915b995e7860c797e3ddb6">&#9670;&nbsp;</a></span>FFaSingelton</h2>
+<a id="a006d4aadeda1e182d873cf1b740d7c7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a006d4aadeda1e182d873cf1b740d7c7e">&#9670;&nbsp;</a></span>FFaSingelton&lt; FFaUnitCalculatorProvider &gt;</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,10 +358,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classFFaUnitCalculatorProvider.html">FFaUnitCalculatorProvider</a>* <a class="el" href="classFFaSingelton.html">FFaSingelton</a> </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
+          <td class="memname">friend class <a class="el" href="classFFaSingelton.html">FFaSingelton</a>&lt; <a class="el" href="classFFaUnitCalculatorProvider.html">FFaUnitCalculatorProvider</a> &gt;</td>
         </tr>
       </table>
   </td>
@@ -337,6 +367,8 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>To allow construction and destruction. </p>
 
 </div>
 </div>
@@ -361,6 +393,8 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Calculator container. </p>
+
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -370,7 +404,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Sep 15 2026 05:16:14 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>
