@@ -5,7 +5,7 @@
  * This file is part of FEDEM - https://openfedem.org
  */
 /*!
-  \file fmu_template.cpp
+  \file fmu2.C
   \brief FMU implementation for FEDEM.
   \details This file implements the subset of the functions declared in the file
   fmi2Functions.h from the FMI2 standard, necessary to run a FEDEM model as an
@@ -38,7 +38,6 @@ typedef void* LibHandle;
 #define DEBUG_STDOUT(x)
 #endif
 
-typedef void (*DLPROC)();
 typedef int (*DLPROC_INIT)(int,char**,const char*,
                            const double*,const int,
                            const double*,const int,
@@ -226,7 +225,7 @@ extern "C" {
     // Lambda function returning the parent path of given pathname.
     auto&& parentPath = [](const std::string& path)
     {
-      size_t pos = path.find_last_of("/\\");
+      const size_t pos = path.find_last_of("/\\");
       return path.substr(0, pos == std::string::npos ? 0 : pos);
     };
 
@@ -240,44 +239,43 @@ extern "C" {
 #endif
     };
 
-    // Get path to the fedem solver shared object library
-    const char* solverPath = getenv("FEDEM_SOLVER");
-    if (!solverPath)
-    {
-      std::cerr <<" *** Environment variable FEDEM_SOLVER not defined."<< std::endl;
-      return 0;
-    }
-    std::cout <<"Using "<< solverPath << std::endl;
-
     // Get path to the FMU library
+    char path[1024] = { '\0' };
 #if defined _MSC_VER
-    char path[1024];
-    HMODULE hm = NULL;
-    if (GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS |
+    if (HMODULE hm = NULL;
+        GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS |
                            GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
                            (LPCSTR)&fmi2GetTypesPlatform, &hm))
       GetModuleFileNameA(hm, path, sizeof(path));
-    else
+#elif defined __GNUC__
+    if (Dl_info info; dladdr((void*)fmi2Instantiate, &info))
+      strncpy(path, info.dli_fname, sizeof(path));
+#endif
+    if (strlen(path) == 0)
     {
       std::cerr <<" *** Could not retrieve path of running model."<< std::endl;
       return 0;
     }
-#elif defined __GNUC__
-    Dl_info info;
-    if (!dladdr((void*)fmi2Instantiate, &info))
+    std::string platformPath(parentPath(path));
+
+    // Check if the path to the shared object library of the
+    // fedem solver is defined as an environment variable
+    const char* solverPath = getenv("FEDEM_SOLVER");
+    if (!solverPath)
     {
-      std::cerr <<" *** Could not find location of FMU-library."<< std::endl;
-      return 0;
-    }
-    const char* path = info.dli_fname;
+      // No, assume it is embedded with the FMU
+      static std::string solver_library;
+#if defined _MSC_VER
+      solver_library = appendPath(platformPath,"fedem_solver_core.dll");
+#elif defined __GNUC__
+      solver_library = appendPath(platformPath,"libfedem_solver_core.so");
 #endif
-    DEBUG_STDOUT("FMU-library location: "<< path);
+      solverPath = solver_library.c_str();
+    }
+    std::cout <<"Using "<< solverPath << std::endl;
 
     // Get resource folder path
-    std::string platformPath(parentPath(path));
-    DEBUG_STDOUT("platformPath: " + platformPath);
     std::string binariesPath(parentPath(platformPath));
-    DEBUG_STDOUT("binariesPath: " + binariesPath);
     std::string rootPath(parentPath(binariesPath));
     std::string resourcePath(appendPath(rootPath,"resources"));
     // Get working directory for the solver
@@ -306,6 +304,7 @@ extern "C" {
     // Lambda function of optaining a function pointer from the solver library.
     auto&& getFuncAddress = [h_solver](const char* fName)
     {
+      typedef void (*DLPROC)();
 #ifdef _MSC_VER
       DLPROC address = (DLPROC)GetProcAddress(h_solver,fName);
 #else
@@ -333,8 +332,7 @@ extern "C" {
     auto&& addOptionFile=[&argvStart,appendPath](const char* opt,
                                                  const char* fileName)
     {
-      std::ifstream fs(appendPath(cwd,fileName));
-      if (fs.good())
+      if (std::ifstream fs(appendPath(cwd,fileName)); fs.good())
       {
         argvStart.push_back(const_cast<char*>(opt));
         argvStart.push_back(const_cast<char*>(fileName));
