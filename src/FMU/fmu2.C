@@ -249,7 +249,8 @@ extern "C" {
       GetModuleFileNameA(hm, path, sizeof(path));
 #elif defined __GNUC__
     if (Dl_info info; dladdr((void*)fmi2Instantiate, &info))
-      strncpy(path, info.dli_fname, sizeof(path));
+      if (strlen(info.dli_fname) < sizeof(path))
+        strcpy(path, info.dli_fname);
 #endif
     if (strlen(path) == 0)
     {
