@@ -548,7 +548,6 @@ contains
     integer                  :: i, j, NDOF1, NDOF2, NEQ1
     integer(i8)              :: nStiff
     integer(ik), allocatable :: meqErr(:)
-    real(dp)                 :: dummy(1,1)
     real(dp),    allocatable :: SM11(:,:), SM12(:,:), SM22(:,:)
     real(dp),    allocatable :: SK11(:,:), SK22(:,:)
     real(dp),    allocatable :: RHS1(:,:), RHS2(:,:), gFull(:,:)
@@ -613,7 +612,7 @@ contains
     call writeProgress('     Compute K22 = Kee + B`*Kie ,  B = -(Kii)^-1*Kie')
 
     nullify(vec_neq)
-    allocate(meqErr(ndof1),sk22(ndof2,ndof2),STAT=ierr)
+    allocate(meqErr(ndof1),sk22(ndof2,ndof2),rhs1(0,0),STAT=ierr)
     if (ierr /= 0) then
        ierr = AllocationError('CMSTRS: sk22')
        return
@@ -623,21 +622,19 @@ contains
     end if
     if (nrhs > 0) then
        allocate(rhs2(ndof2,nrhs),STAT=ierr)
-       if (ierr /= 0) then
-          ierr = AllocationError('CMSTRS: rhs2')
-          return
-       else if (doLogMem) then
-          call logAllocMem ('CMSTRS',0,size(rhs2),nbd_p)
-       end if
-
-       call csSolveSupEl (iopSing, skii, fullRHS, sk22, rhs2, &
-            &             sam%meqn1, sam%meqn2, nrhs, lpu, ierr, &
-            &             bmatDisk, meqnInErr=meqErr, tolFactorize=tolFactorize)
     else
-       call csSolveSupEl (iopSing, skii, fullRHS, sk22, dummy, &
-            &             sam%meqn1, sam%meqn2, nrhs, lpu, ierr, &
-            &             bmatDisk, meqnInErr=meqErr, tolFactorize=tolFactorize)
-    endif
+       allocate(rhs2(0,0),STAT=ierr)
+    end if
+    if (ierr /= 0) then
+       ierr = AllocationError('CMSTRS: rhs2')
+       return
+    else if (doLogMem) then
+       call logAllocMem ('CMSTRS',0,size(rhs2),nbd_p)
+    end if
+
+    call csSolveSupEl (iopSing, skii, fullRHS, sk22, rhs2, &
+         &             sam%meqn1, sam%meqn2, nrhs, lpu, ierr, &
+         &             bmatDisk, meqnInErr=meqErr, tolFactorize=tolFactorize)
 
     if (ierr /= 0) then
        if (ierr > 0 .or. ierr == -3) then
@@ -771,6 +768,7 @@ contains
 
           !! Compute RHS1 = PHI'*RHSi
 
+          deallocate(rhs1)
           allocate(rhs1(ngen,nrhs),STAT=ierr)
           if (ierr /= 0) then
              ierr = AllocationError('CMSTRS: rhs1')
@@ -956,7 +954,7 @@ contains
     call padRedMatrix (smmat,ndof2+ngen)
 
 800 continue
-    if (allocated(rhs2)) then
+    if (nrhs > 0 .and. allocated(rhs2)) then
 
        !! Add RHS2 into RHS
        do i = 1, nrhs
@@ -964,7 +962,7 @@ contains
        end do
 
     end if
-    if (allocated(rhs1)) then
+    if (nrhs > 0 .and. allocated(rhs1)) then
 
        !! Add RHS1 into RHS
        do i = 1, nrhs
@@ -1007,14 +1005,8 @@ contains
        if (doLogMem) call logAllocMem ('CMSTRS',size(sk22),0,nbd_p)
        deallocate(sk22)
     end if
-    if (allocated(rhs1)) then
-       if (doLogMem) call logAllocMem ('CMSTRS',size(rhs1),0,nbd_p)
-       deallocate(rhs1)
-    end if
-    if (allocated(rhs2)) then
-       if (doLogMem) call logAllocMem ('CMSTRS',size(rhs2),0,nbd_p)
-       deallocate(rhs2)
-    end if
+    if (doLogMem) call logAllocMem ('CMSTRS',size(rhs1)+size(rhs2),0,nbd_p)
+    deallocate(rhs1,rhs2)
 
     if (ierr < 0) call reportError (debugFileOnly_p,'CMSTRS')
 

@@ -321,7 +321,7 @@ bool writeMappingFile (std::string& mapFile, unsigned int cs,
   const char* fTag = "#FEDEM nodal mapping";
   std::string cNod = ";7.3;" + std::to_string(nnod) + ";\n";
   if (rotate) cNod[3] = '9';
-  if (FFaTag::write(fDes,fTag,strlen(fTag),cs,LEN_TAG) < 0 ||
+  if (FFaTag::write(fDes,fTag,strlen(fTag),cs) < 0 ||
       FT_write(cNod.c_str(),1,cNod.size(),fDes) < 8)
   {
     perror(mapFile.c_str());
@@ -438,7 +438,7 @@ size_t readMappingFile (std::string& mapFile, unsigned int& cs,
   char buf[16];
   float currVer;
   std::string myTag;
-  int nnod = FFaTag::read(fDes,myTag,cs,LEN_TAG);
+  int nnod = FFaTag::read(fDes,myTag,cs);
   if (nnod != FFaTag::endian() || myTag.find("#FEDEM nodal mapping") > 0)
     return failure("Invalid mapping file, tag = " + myTag);
   else if (!FT_gets(buf,16,fDes))
@@ -735,7 +735,7 @@ int main (int argc, char** argv)
   // Write file header identifying this file type
   const char* fileTag = "#FEDEM nodal displacements";
   const char* fileVer = rotations ? ";7.6;" : ";7.3;";
-  if (FFaTag::write(fileDes,fileTag,strlen(fileTag),globCS,LEN_TAG) < 0 ||
+  if (FFaTag::write(fileDes,fileTag,strlen(fileTag),globCS) < 0 ||
       FT_write(fileVer,1,5,fileDes) < 5)
   {
     perror(outFile.c_str());

@@ -285,6 +285,7 @@ contains
        ! The system mass matrix will then have a different sparsity pattern
        ! than the system stiffness matrix.
 
+       call writeProgress (' --> Creating lumped mass matrix data structures')
        if (matrixType == outOfCore_p+sparseMatrix_p) then
           ! Use the SPR solver for the mass matrix
           call castToInt8 (sam,ierr)

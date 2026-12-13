@@ -25,11 +25,6 @@
 
 #include "../solverInterface.h"
 
-#ifndef M_PI
-//! The value of &pi;
-#define M_PI 3.14159265358979323846
-#endif
-
 int compareResponse (const char*, const char*, double, int = 0);
 
 using Ipair  = std::pair<int,int>; //!< Convenience type definition
@@ -60,7 +55,7 @@ int main (int argc, char** argv)
     if (!isdigit(argv[iarg][0]) || !isdigit(argv[iarg+1][0]))
       return false;
 
-    ip.push_back({ atoi(argv[iarg]), atoi(argv[iarg+1]) });
+    ip.emplace_back(atoi(argv[iarg]), atoi(argv[iarg+1]));
     return true;
   };
 
@@ -89,31 +84,30 @@ int main (int argc, char** argv)
   const char* vfy = NULL;
   double eps = 0.0;
   Ipairs d, f;
-  int i, j;
 
-  for (i = 1; i < argc;)
+  for (int i = 1; i < argc;)
     if (!strncmp(argv[i],"-dis",4))
     {
       // Extract "-dis <t1> <d1> <t2> <d2> ..." from the command-line arguments
-      for (j = i+1; j+1 < argc && parseInts(j,d); j += 2);
+      for (int j = i+1; j+1 < argc && parseInts(j,d); j += 2);
       removeArgs(i,1+2*d.size());
     }
     else if (!strncmp(argv[i],"-forc",5))
     {
       // Extract "-forc <t1> <d1> <t2> <d2> ..." from the command-line arguments
-      for (j = i+1; j+1 < argc && parseInts(j,f); j += 2);
+      for (int j = i+1; j+1 < argc && parseInts(j,f); j += 2);
       removeArgs(i,1+2*f.size());
     }
     else if (!strcmp(argv[i],"-dfunc"))
     {
       // Extract "-dfunc <f1> <f2> ..." from the command-line argument list
-      for (j = i+1; j < argc && parseInt(j,dId); j++);
+      for (int j = i+1; j < argc && parseInt(j,dId); j++);
       removeArgs(i,1+dId.size());
     }
     else if (!strcmp(argv[i],"-output"))
     {
       // Extract "-output <f1> <f2> ..." from the command-line argument list
-      for (j = i+1; j < argc && parseInt(j,fId); j++);
+      for (int j = i+1; j < argc && parseInt(j,fId); j++);
       removeArgs(i,1+fId.size());
     }
     else if (!strcmp(argv[i],"-verify") && i+2 < argc)
@@ -147,6 +141,10 @@ int main (int argc, char** argv)
   }
   else
     vfy = NULL;
+
+#ifndef M_PI
+  constexpr double M_PI = 3.14159265358979323846;
+#endif
 
   // Time step loop
   std::vector<double> dis(d.size(),0.0);

@@ -299,7 +299,6 @@ subroutine solver (n,nodes,displ,ierr)
         ! Extract displacement values for control point output
         ! and print out the max value in each direction
         write(lpu,"()")
-        displ = 0.0_dp
         printDisp = 0.0_dp
         printNodes = -printNodes
         do k = 1, 6
@@ -312,14 +311,6 @@ subroutine solver (n,nodes,displ,ierr)
                     if (nMax == 0 .or. abs(rhs(ieq,1)) > dMax) then
                        nMax = sam%minex(i)
                        dMax = rhs(ieq,1)
-                    end if
-                    if (k <= 3) then
-                       do j = 1, n
-                          if (nodes(j) == sam%minex(i)) then
-                             displ(k,j) = rhs(ieq,1)
-                             exit
-                          end if
-                       end do
                     end if
                     do j = 1, 10
                        if (abs(printNodes(j)) == sam%minex(i)) then
@@ -354,6 +345,21 @@ subroutine solver (n,nodes,displ,ierr)
            call writeDeformation (chname,sam,sam%mpar(18),nrhs,mlc,rhs, &
                 &                 iprint,ierr)
         end if
+
+        displ = 0.0_dp
+        do j = 1, n
+           do i = 1, sam%nnod
+              if (nodes(j) == sam%minex(i)) then
+                 do k = 1, size(displ,1)
+                    if (sam%madof(i)+k <= sam%madof(i+1)) then
+                       ieq = sam%meqn(sam%madof(i)+k-1)
+                       if (ieq > 0 .and. ieq <= sam%neq) displ(k,j) = rhs(ieq,1)
+                    end if
+                 end do
+                 exit
+              end if
+           end do
+        end do
 
      end if
 
