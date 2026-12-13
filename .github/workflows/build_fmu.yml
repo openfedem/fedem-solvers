@@ -27,8 +27,8 @@ jobs:
           git config --global advice.detachedHead false
           git config --global init.defaultBranch main
 
-      - name: Check out source repository
-        uses: actions/checkout@v4
+      - name: Checkout source code repository
+        uses: actions/checkout@v6
         with:
           submodules: recursive
 
@@ -47,7 +47,7 @@ jobs:
   build-win:
     name: Build FMU for Windows
 
-    runs-on: windows-latest
+    runs-on: windows-2022
 
     steps:
       - name: Silence some advice and hint
@@ -55,8 +55,8 @@ jobs:
           git config --global advice.detachedHead false
           git config --global init.defaultBranch main
 
-      - name: Check out source repository
-        uses: actions/checkout@v4
+      - name: Checkout source code repository
+        uses: actions/checkout@v6
         with:
           submodules: recursive
 
@@ -85,13 +85,14 @@ jobs:
           git config --global advice.detachedHead false
           git config --global init.defaultBranch main
 
-      - name: Check out source repository
-        uses: actions/checkout@v4
+      - name: Checkout source code repository
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
+          fetch-tags: true
           token: ${{ secrets.ACCESS_PAT }}
 
-      - name: Get latest release tag
+      - name: Checkout latest FMU release tag
         run: |
           echo "MY_TAG=`git tag -l --sort=version:refname 'fmu-*' | tail -1`" >> $GITHUB_ENV
           git checkout ${{ env.MY_TAG }}
