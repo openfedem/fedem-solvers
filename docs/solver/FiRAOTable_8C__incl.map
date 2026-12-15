@@ -1,12 +1,13 @@
 <map id="fedem&#45;foundation/src/FiDeviceFunctions/FiRAOTable.C" name="fedem&#45;foundation/src/FiDeviceFunctions/FiRAOTable.C">
-<area shape="rect" id="node1" title=" " alt="" coords="244,5,479,47"/>
-<area shape="rect" id="node2" href="$FiRAOTable_8H.html" title=" " alt="" coords="57,95,167,121"/>
-<area shape="rect" id="node6" title=" " alt="" coords="191,95,265,121"/>
-<area shape="rect" id="node7" title=" " alt="" coords="289,95,348,121"/>
-<area shape="rect" id="node8" title=" " alt="" coords="372,95,439,121"/>
-<area shape="rect" id="node9" title=" " alt="" coords="463,95,529,121"/>
-<area shape="rect" id="node10" title=" " alt="" coords="553,95,618,121"/>
+<area shape="rect" id="node1" title="Container for Response Amplitude Operator (RAO) tables." alt="" coords="281,5,516,47"/>
+<area shape="rect" id="node2" href="$FiRAOTable_8H.html" title="Container for Response Amplitude Operator (RAO) tables." alt="" coords="95,95,204,121"/>
+<area shape="rect" id="node7" title=" " alt="" coords="229,95,302,121"/>
+<area shape="rect" id="node8" title=" " alt="" coords="327,95,385,121"/>
+<area shape="rect" id="node9" title=" " alt="" coords="409,95,476,121"/>
+<area shape="rect" id="node10" title=" " alt="" coords="501,95,566,121"/>
+<area shape="rect" id="node11" title=" " alt="" coords="590,95,655,121"/>
 <area shape="rect" id="node3" title=" " alt="" coords="5,169,56,196"/>
-<area shape="rect" id="node4" title=" " alt="" coords="81,169,143,196"/>
-<area shape="rect" id="node5" title=" " alt="" coords="168,169,248,196"/>
+<area shape="rect" id="node4" title=" " alt="" coords="80,169,136,196"/>
+<area shape="rect" id="node5" title=" " alt="" coords="161,169,223,196"/>
+<area shape="rect" id="node6" title=" " alt="" coords="248,169,328,196"/>
 </map>

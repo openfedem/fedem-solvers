@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['ptr_5ffunction_10042',['PTR_FUNCTION',['../FFaFortran_8H.html#a98bcf9323abc733fadabe948fd4a8ce3',1,'FFaFortran.H']]],
-  ['ptr_5fint_10043',['ptr_int',['../FFaFortran_8H.html#a742f4f663ce576bf9399f4b5a1953b0e',1,'FFaFortran.H']]]
+  ['rad_10022',['RAD',['../FFaMath_8H.html#ae5ceb4cf0f37f9065e7979df13dee154',1,'FFaMath.H']]],
+  ['register_5fcreator_10023',['REGISTER_CREATOR',['../FFrReadOpImpl_8C.html#a7707b73a40b98053b74506f39d64aef8',1,'FFrReadOpImpl.C']]]
 ];

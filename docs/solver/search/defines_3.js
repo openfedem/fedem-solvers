@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['dllexport_9964',['DLLexport',['../solverInterface_8C.html#a4b60c41b59dcd769b9136fea301094e0',1,'DLLexport():&#160;solverInterface.C'],['../reducerInterface_8C.html#a4b60c41b59dcd769b9136fea301094e0',1,'DLLexport():&#160;reducerInterface.C'],['../FFCmdLineArgInterface_8C.html#ab9a515dccb31689cf8bc17fbc470b8ca',1,'DLLexport():&#160;FFCmdLineArgInterface.C'],['../FFaExport_8H.html#a4b60c41b59dcd769b9136fea301094e0',1,'DLLexport():&#160;FFaExport.H']]]
+  ['eps_5fzero_9946',['EPS_ZERO',['../FFaMath_8H.html#a76d5a0a7b8952eb745b9d0e0db5a373b',1,'FFaMath.H']]]
 ];

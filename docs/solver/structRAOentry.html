@@ -66,12 +66,14 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="#friends">Friends</a> &#124;
 <a href="structRAOentry-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">RAOentry Struct Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Struct representing the six DOFs of a RAO motion component.  
+ <a href="structRAOentry.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="FiRAOTable_8H_source.html">FiRAOTable.H</a>&gt;</code></p>
 <div class="dynheader">
@@ -79,45 +81,50 @@ Collaboration diagram for RAOentry:</div>
 <div class="dyncontent">
 <div class="center"><img src="structRAOentry__coll__graph.png" border="0" usemap="#aRAOentry_coll__map" alt="Collaboration graph"/></div>
 <map name="aRAOentry_coll__map" id="aRAOentry_coll__map">
-<area shape="rect" title=" " alt="" coords="7,183,91,209"/>
-<area shape="rect" href="structRAOcomp.html" title=" " alt="" coords="5,5,92,32"/>
+<area shape="rect" title="Struct representing the six DOFs of a RAO motion component." alt="" coords="7,168,91,195"/>
+<area shape="rect" href="structRAOcomp.html" title="Struct representing a RAO motion component." alt="" coords="5,5,92,32"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a2471745134a14fb3e115ba3ce369495d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a2471745134a14fb3e115ba3ce369495d">RAOentry</a> ()</td></tr>
+<tr class="memdesc:a2471745134a14fb3e115ba3ce369495d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default constructor initializes the DOF references.  <a href="structRAOentry.html#a2471745134a14fb3e115ba3ce369495d">More...</a><br /></td></tr>
 <tr class="separator:a2471745134a14fb3e115ba3ce369495d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace06ff9ee0826dc72b3ad7adbac84a70"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#ace06ff9ee0826dc72b3ad7adbac84a70">operator[]</a> (int i) const</td></tr>
+<tr class="memdesc:ace06ff9ee0826dc72b3ad7adbac84a70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indexing operator.  <a href="structRAOentry.html#ace06ff9ee0826dc72b3ad7adbac84a70">More...</a><br /></td></tr>
 <tr class="separator:ace06ff9ee0826dc72b3ad7adbac84a70"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4fb917e42ad8d3aa75aa1a83b26bde01"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOentry.html">RAOentry</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a4fb917e42ad8d3aa75aa1a83b26bde01">operator=</a> (const <a class="el" href="structRAOentry.html">RAOentry</a> &amp;rao)</td></tr>
+<tr class="memdesc:a4fb917e42ad8d3aa75aa1a83b26bde01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assignment operatator.  <a href="structRAOentry.html#a4fb917e42ad8d3aa75aa1a83b26bde01">More...</a><br /></td></tr>
 <tr class="separator:a4fb917e42ad8d3aa75aa1a83b26bde01"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:abad75d6ae4c907b1dfa1c02a5dd9972e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#abad75d6ae4c907b1dfa1c02a5dd9972e">dof</a> [<a class="el" href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd">NDOF</a>]</td></tr>
-<tr class="separator:abad75d6ae4c907b1dfa1c02a5dd9972e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c68f2986e74a06ef1a038adb78bec3e"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structRAOcomp.html">RAOcomp</a>, <a class="el" href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd">NDOF</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a4c68f2986e74a06ef1a038adb78bec3e">dof</a></td></tr>
+<tr class="memdesc:a4c68f2986e74a06ef1a038adb78bec3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The six components of the RAO motion.  <a href="structRAOentry.html#a4c68f2986e74a06ef1a038adb78bec3e">More...</a><br /></td></tr>
+<tr class="separator:a4c68f2986e74a06ef1a038adb78bec3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a19182ae719a7e434fa97548c76bab1d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a19182ae719a7e434fa97548c76bab1d6">Surge</a></td></tr>
+<tr class="memdesc:a19182ae719a7e434fa97548c76bab1d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the X-translation DOF.  <a href="structRAOentry.html#a19182ae719a7e434fa97548c76bab1d6">More...</a><br /></td></tr>
 <tr class="separator:a19182ae719a7e434fa97548c76bab1d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a62ec047746f6976d0e982eb1c35b52db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a62ec047746f6976d0e982eb1c35b52db">Sway</a></td></tr>
+<tr class="memdesc:a62ec047746f6976d0e982eb1c35b52db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the Y-translation DOF.  <a href="structRAOentry.html#a62ec047746f6976d0e982eb1c35b52db">More...</a><br /></td></tr>
 <tr class="separator:a62ec047746f6976d0e982eb1c35b52db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a63e008c731da574805ccc5509b946b13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a63e008c731da574805ccc5509b946b13">Heave</a></td></tr>
+<tr class="memdesc:a63e008c731da574805ccc5509b946b13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the Z-translation DOF.  <a href="structRAOentry.html#a63e008c731da574805ccc5509b946b13">More...</a><br /></td></tr>
 <tr class="separator:a63e008c731da574805ccc5509b946b13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8b747c3e036fe0bc79a5278b10bf70f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a8b747c3e036fe0bc79a5278b10bf70f5">Roll</a></td></tr>
+<tr class="memdesc:a8b747c3e036fe0bc79a5278b10bf70f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the X-rotation DOF.  <a href="structRAOentry.html#a8b747c3e036fe0bc79a5278b10bf70f5">More...</a><br /></td></tr>
 <tr class="separator:a8b747c3e036fe0bc79a5278b10bf70f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0b81ba54ce03b1dcd9044a38b9f639eb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a0b81ba54ce03b1dcd9044a38b9f639eb">Pitch</a></td></tr>
+<tr class="memdesc:a0b81ba54ce03b1dcd9044a38b9f639eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the Y-rotation DOF.  <a href="structRAOentry.html#a0b81ba54ce03b1dcd9044a38b9f639eb">More...</a><br /></td></tr>
 <tr class="separator:a0b81ba54ce03b1dcd9044a38b9f639eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71f400bd4f45b0d9a3372f680fe08327"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a71f400bd4f45b0d9a3372f680fe08327">Yaw</a></td></tr>
+<tr class="memdesc:a71f400bd4f45b0d9a3372f680fe08327"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the Z-rotation DOF.  <a href="structRAOentry.html#a71f400bd4f45b0d9a3372f680fe08327">More...</a><br /></td></tr>
 <tr class="separator:a71f400bd4f45b0d9a3372f680fe08327"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="friends"></a>
-Friends</h2></td></tr>
-<tr class="memitem:af07294f32dfde8caabdf9b6052b3c508"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#af07294f32dfde8caabdf9b6052b3c508">operator&gt;&gt;</a> (std::istream &amp;is, <a class="el" href="structRAOentry.html">RAOentry</a> &amp;rao)</td></tr>
-<tr class="separator:af07294f32dfde8caabdf9b6052b3c508"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3f7c9cf724209fbec324110c65d65681"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html#a3f7c9cf724209fbec324110c65d65681">operator&lt;&lt;</a> (std::ostream &amp;os, const <a class="el" href="structRAOentry.html">RAOentry</a> &amp;rao)</td></tr>
-<tr class="separator:a3f7c9cf724209fbec324110c65d65681"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Struct representing the six DOFs of a RAO motion component. </p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2471745134a14fb3e115ba3ce369495d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2471745134a14fb3e115ba3ce369495d">&#9670;&nbsp;</a></span>RAOentry()</h2>
 
@@ -140,6 +147,8 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>The default constructor initializes the DOF references. </p>
 
 </div>
 </div>
@@ -168,6 +177,8 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Assignment operatator. </p>
+
 </div>
 </div>
 <a id="ace06ff9ee0826dc72b3ad7adbac84a70"></a>
@@ -194,93 +205,24 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<h2 class="groupheader">Friends And Related Function Documentation</h2>
-<a id="a3f7c9cf724209fbec324110c65d65681"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f7c9cf724209fbec324110c65d65681">&#9670;&nbsp;</a></span>operator&lt;&lt;</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::ostream&amp; operator&lt;&lt; </td>
-          <td>(</td>
-          <td class="paramtype">std::ostream &amp;&#160;</td>
-          <td class="paramname"><em>os</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structRAOentry.html">RAOentry</a> &amp;&#160;</td>
-          <td class="paramname"><em>rao</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af07294f32dfde8caabdf9b6052b3c508"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af07294f32dfde8caabdf9b6052b3c508">&#9670;&nbsp;</a></span>operator&gt;&gt;</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::istream&amp; operator&gt;&gt; </td>
-          <td>(</td>
-          <td class="paramtype">std::istream &amp;&#160;</td>
-          <td class="paramname"><em>is</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="structRAOentry.html">RAOentry</a> &amp;&#160;</td>
-          <td class="paramname"><em>rao</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Indexing operator. </p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="abad75d6ae4c907b1dfa1c02a5dd9972e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abad75d6ae4c907b1dfa1c02a5dd9972e">&#9670;&nbsp;</a></span>dof</h2>
+<a id="a4c68f2986e74a06ef1a038adb78bec3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c68f2986e74a06ef1a038adb78bec3e">&#9670;&nbsp;</a></span>dof</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structRAOcomp.html">RAOcomp</a> RAOentry::dof[<a class="el" href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd">NDOF</a>]</td>
+          <td class="memname">std::array&lt;<a class="el" href="structRAOcomp.html">RAOcomp</a>,<a class="el" href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd">NDOF</a>&gt; RAOentry::dof</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>The six components of the RAO motion. </p>
 
 </div>
 </div>
@@ -296,6 +238,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Reference to the Z-translation DOF. </p>
+
 </div>
 </div>
 <a id="a0b81ba54ce03b1dcd9044a38b9f639eb"></a>
@@ -309,6 +253,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Reference to the Y-rotation DOF. </p>
 
 </div>
 </div>
@@ -324,6 +270,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Reference to the X-rotation DOF. </p>
+
 </div>
 </div>
 <a id="a19182ae719a7e434fa97548c76bab1d6"></a>
@@ -337,6 +285,8 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Reference to the X-translation DOF. </p>
 
 </div>
 </div>
@@ -352,6 +302,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Reference to the Y-translation DOF. </p>
+
 </div>
 </div>
 <a id="a71f400bd4f45b0d9a3372f680fe08327"></a>
@@ -366,6 +318,8 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Reference to the Z-rotation DOF. </p>
+
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
@@ -374,7 +328,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 15 2026 20:07:23 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

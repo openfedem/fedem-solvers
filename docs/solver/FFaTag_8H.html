@@ -69,8 +69,8 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
-<a href="#define-members">Macros</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle">
 <div class="title">FFaTag.H File Reference</div>  </div>
 </div><!--header-->
@@ -114,47 +114,30 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespaceFFaTag"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utilities for reading and writing of file tags. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
-Macros</h2></td></tr>
-<tr class="memitem:a6f5e1724f9ea5b0b648699b69b660c86"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaTag_8H.html#a6f5e1724f9ea5b0b648699b69b660c86">LEN_TAG</a>&#160;&#160;&#160;30</td></tr>
-<tr class="memdesc:a6f5e1724f9ea5b0b648699b69b660c86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default length of a file tag.  <a href="FFaTag_8H.html#a6f5e1724f9ea5b0b648699b69b660c86">More...</a><br /></td></tr>
-<tr class="separator:a6f5e1724f9ea5b0b648699b69b660c86"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a3e3c88fe1dca9a02e139f1fb3ab6197a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#a3e3c88fe1dca9a02e139f1fb3ab6197a">FFaTag::read</a> (FILE *fd, std::string &amp;tag, unsigned int &amp;cs, int tagLength=<a class="el" href="FFaTag_8H.html#a6f5e1724f9ea5b0b648699b69b660c86">LEN_TAG</a>)</td></tr>
+<tr class="memitem:a3e3c88fe1dca9a02e139f1fb3ab6197a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#a3e3c88fe1dca9a02e139f1fb3ab6197a">FFaTag::read</a> (FILE *fd, std::string &amp;tag, unsigned int &amp;cs, int tagLength=LEN_TAG)</td></tr>
 <tr class="memdesc:a3e3c88fe1dca9a02e139f1fb3ab6197a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the file tag and checksum from the provided file.  <a href="namespaceFFaTag.html#a3e3c88fe1dca9a02e139f1fb3ab6197a">More...</a><br /></td></tr>
 <tr class="separator:a3e3c88fe1dca9a02e139f1fb3ab6197a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3d2e219f4bcfd5f83fa6ceb1666c4b1f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#a3d2e219f4bcfd5f83fa6ceb1666c4b1f">FFaTag::write</a> (FILE *fd, const char *tag, int nchar, unsigned int cs, int tagLength=<a class="el" href="FFaTag_8H.html#a6f5e1724f9ea5b0b648699b69b660c86">LEN_TAG</a>)</td></tr>
+<tr class="memitem:a3d2e219f4bcfd5f83fa6ceb1666c4b1f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#a3d2e219f4bcfd5f83fa6ceb1666c4b1f">FFaTag::write</a> (FILE *fd, const char *tag, int nchar, unsigned int cs, int tagLength=LEN_TAG)</td></tr>
 <tr class="memdesc:a3d2e219f4bcfd5f83fa6ceb1666c4b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the file tag and checksum to the provided file.  <a href="namespaceFFaTag.html#a3d2e219f4bcfd5f83fa6ceb1666c4b1f">More...</a><br /></td></tr>
 <tr class="separator:a3d2e219f4bcfd5f83fa6ceb1666c4b1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0642961efb21a987f53c7deaea7d1f83"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#a0642961efb21a987f53c7deaea7d1f83">FFaTag::endian</a> ()</td></tr>
 <tr class="memdesc:a0642961efb21a987f53c7deaea7d1f83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns current system endian.  <a href="namespaceFFaTag.html#a0642961efb21a987f53c7deaea7d1f83">More...</a><br /></td></tr>
 <tr class="separator:a0642961efb21a987f53c7deaea7d1f83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:aa8a2c64d2eec66aec8c08149e65d3736"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFFaTag.html#aa8a2c64d2eec66aec8c08149e65d3736">FFaTag::LEN_TAG</a> = 30</td></tr>
+<tr class="memdesc:aa8a2c64d2eec66aec8c08149e65d3736"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default length of a file tag.  <a href="namespaceFFaTag.html#aa8a2c64d2eec66aec8c08149e65d3736">More...</a><br /></td></tr>
+<tr class="separator:aa8a2c64d2eec66aec8c08149e65d3736"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Utilities for reading and writing of file tags. </p>
-</div><h2 class="groupheader">Macro Definition Documentation</h2>
-<a id="a6f5e1724f9ea5b0b648699b69b660c86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6f5e1724f9ea5b0b648699b69b660c86">&#9670;&nbsp;</a></span>LEN_TAG</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define LEN_TAG&#160;&#160;&#160;30</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Default length of a file tag. </p>
-
-</div>
-</div>
-</div><!-- contents -->
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 15 2026 20:07:22 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

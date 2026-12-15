@@ -1,4 +1,4 @@
 <map id="RAOentry" name="RAOentry">
-<area shape="rect" id="node1" title=" " alt="" coords="7,183,91,209"/>
-<area shape="rect" id="node2" href="$structRAOcomp.html" title=" " alt="" coords="5,5,92,32"/>
+<area shape="rect" id="node1" title="Struct representing the six DOFs of a RAO motion component." alt="" coords="7,168,91,195"/>
+<area shape="rect" id="node2" href="$structRAOcomp.html" title="Struct representing a RAO motion component." alt="" coords="5,5,92,32"/>
 </map>

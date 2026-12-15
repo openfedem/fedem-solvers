@@ -138,15 +138,18 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:abdee71b051865681f58dcca8e4cd28fa"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaEnum_8H.html#abdee71b051865681f58dcca8e4cd28fa">FFaEnumMapping</a>(EnumType)</td></tr>
-<tr class="memdesc:abdee71b051865681f58dcca8e4cd28fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the start of an enum mapping definition.  <a href="FFaEnum_8H.html#abdee71b051865681f58dcca8e4cd28fa">More...</a><br /></td></tr>
-<tr class="separator:abdee71b051865681f58dcca8e4cd28fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a535d807598ef6dc801fa73ed4f0be601"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaEnum_8H.html#a535d807598ef6dc801fa73ed4f0be601">FFaEnumEntryBegin</a>(EnumType)</td></tr>
+<tr class="memdesc:a535d807598ef6dc801fa73ed4f0be601"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the start of an enum mapping definition.  <a href="FFaEnum_8H.html#a535d807598ef6dc801fa73ed4f0be601">More...</a><br /></td></tr>
+<tr class="separator:a535d807598ef6dc801fa73ed4f0be601"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae7c67709ee877452124922d8f7173e6f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaEnum_8H.html#ae7c67709ee877452124922d8f7173e6f">FFaEnumEntry</a>(Value,  Text)&#160;&#160;&#160;enumMap.emplace_back(Value,Text);</td></tr>
 <tr class="memdesc:ae7c67709ee877452124922d8f7173e6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds one entry to the current enum mapping definition.  <a href="FFaEnum_8H.html#ae7c67709ee877452124922d8f7173e6f">More...</a><br /></td></tr>
 <tr class="separator:ae7c67709ee877452124922d8f7173e6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7aa90570d337afec5810b2a495076b27"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaEnum_8H.html#a7aa90570d337afec5810b2a495076b27">FFaEnumEntryEnd</a>&#160;&#160;&#160;} return enumMap; }</td></tr>
 <tr class="memdesc:a7aa90570d337afec5810b2a495076b27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the end of an enum mapping definition.  <a href="FFaEnum_8H.html#a7aa90570d337afec5810b2a495076b27">More...</a><br /></td></tr>
 <tr class="separator:a7aa90570d337afec5810b2a495076b27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdee71b051865681f58dcca8e4cd28fa"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FFaEnum_8H.html#abdee71b051865681f58dcca8e4cd28fa">FFaEnumMapping</a>(EnumType)&#160;&#160;&#160;<a class="el" href="FFaEnum_8H.html#a535d807598ef6dc801fa73ed4f0be601">FFaEnumEntryBegin</a>(EnumType)</td></tr>
+<tr class="memdesc:abdee71b051865681f58dcca8e4cd28fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alias used in the code.  <a href="FFaEnum_8H.html#abdee71b051865681f58dcca8e4cd28fa">More...</a><br /></td></tr>
+<tr class="separator:abdee71b051865681f58dcca8e4cd28fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
@@ -192,6 +195,37 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a535d807598ef6dc801fa73ed4f0be601"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a535d807598ef6dc801fa73ed4f0be601">&#9670;&nbsp;</a></span>FFaEnumEntryBegin</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FFaEnumEntryBegin</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname">EnumType</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">  <span class="keyword">class </span>EnumType##Mapping;                      \</div>
+<div class="line">  typedef <a class="code" href="classFFaEnum.html">FFaEnum&lt;EnumType,EnumType##Mapping&gt;</a> EnumType##Enum;       \</div>
+<div class="line">  class EnumType##Mapping                       \</div>
+<div class="line">  {                                 \</div>
+<div class="line">    typedef std::pair&lt;EnumType,const char*&gt; EnumType##Pair;     \</div>
+<div class="line">  public:                               \</div>
+<div class="line">    static <span class="keyword">const</span> std::vector&lt;EnumType##Pair&gt; map()          \</div>
+<div class="line">    {                                   \</div>
+<div class="line">      std::vector&lt;EnumType##Pair&gt; enumMap;              \</div>
+<div class="line">      if (enumMap.empty())</div>
+<div class="ttc" id="aclassFFaEnum_html"><div class="ttname"><a href="classFFaEnum.html">FFaEnum</a></div><div class="ttdoc">Class to be used as a enum variable with text representations.</div><div class="ttdef"><b>Definition:</b> FFaEnum.H:87</div></div>
+</div><!-- fragment -->
+<p>Defines the start of an enum mapping definition. </p>
+
+</div>
+</div>
 <a id="a7aa90570d337afec5810b2a495076b27"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7aa90570d337afec5810b2a495076b27">&#9670;&nbsp;</a></span>FFaEnumEntryEnd</h2>
 
@@ -219,23 +253,12 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">EnumType</td><td>)</td>
-          <td></td>
+          <td>&#160;&#160;&#160;<a class="el" href="FFaEnum_8H.html#a535d807598ef6dc801fa73ed4f0be601">FFaEnumEntryBegin</a>(EnumType)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">  <span class="keyword">class </span>EnumType##Mapping;                      \</div>
-<div class="line">  typedef <a class="code" href="classFFaEnum.html">FFaEnum&lt;EnumType,EnumType##Mapping&gt;</a> EnumType##Enum;       \</div>
-<div class="line">  class EnumType##Mapping                       \</div>
-<div class="line">  {                                 \</div>
-<div class="line">    typedef std::pair&lt;EnumType,const char*&gt; EnumType##Pair;     \</div>
-<div class="line">  public:                               \</div>
-<div class="line">    static <span class="keyword">const</span> std::vector&lt;EnumType##Pair&gt; map()          \</div>
-<div class="line">    {                                   \</div>
-<div class="line">      std::vector&lt;EnumType##Pair&gt; enumMap;              \</div>
-<div class="line">      if (enumMap.empty())</div>
-<div class="ttc" id="aclassFFaEnum_html"><div class="ttname"><a href="classFFaEnum.html">FFaEnum</a></div><div class="ttdoc">Class to be used as a enum variable with text representations.</div><div class="ttdef"><b>Definition:</b> FFaEnum.H:87</div></div>
-</div><!-- fragment -->
-<p>Defines the start of an enum mapping definition. </p>
+
+<p>Alias used in the code. </p>
 
 </div>
 </div>
@@ -307,7 +330,7 @@ template&lt;class EnumType , class ETMapping &gt; </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 15 2026 20:07:22 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

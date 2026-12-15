@@ -70,12 +70,17 @@ $(function() {
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">FiRAOTable.H File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
+
+<p>Container for Response Amplitude Operator (RAO) tables.  
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;map&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
@@ -83,10 +88,11 @@ Include dependency graph for FiRAOTable.H:</div>
 <div class="dyncontent">
 <div class="center"><img src="FiRAOTable_8H__incl.png" border="0" usemap="#afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8H" alt=""/></div>
 <map name="afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8H" id="afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8H">
-<area shape="rect" title=" " alt="" coords="5,5,240,47"/>
-<area shape="rect" title=" " alt="" coords="16,95,67,121"/>
-<area shape="rect" title=" " alt="" coords="91,95,154,121"/>
-<area shape="rect" title=" " alt="" coords="179,95,259,121"/>
+<area shape="rect" title="Container for Response Amplitude Operator (RAO) tables." alt="" coords="32,5,267,47"/>
+<area shape="rect" title=" " alt="" coords="5,95,56,121"/>
+<area shape="rect" title=" " alt="" coords="80,95,136,121"/>
+<area shape="rect" title=" " alt="" coords="161,95,223,121"/>
+<area shape="rect" title=" " alt="" coords="248,95,328,121"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -94,8 +100,8 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="FiRAOTable_8H__dep__incl.png" border="0" usemap="#afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8Hdep" alt=""/></div>
 <map name="afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8Hdep" id="afedem-foundation_2src_2FiDeviceFunctions_2FiRAOTable_8Hdep">
-<area shape="rect" title=" " alt="" coords="137,5,372,47"/>
-<area shape="rect" href="FiRAOTable_8C.html" title=" " alt="" coords="5,95,240,136"/>
+<area shape="rect" title="Container for Response Amplitude Operator (RAO) tables." alt="" coords="137,5,372,47"/>
+<area shape="rect" href="FiRAOTable_8C.html" title="Container for Response Amplitude Operator (RAO) tables." alt="" coords="5,95,240,136"/>
 <area shape="rect" href="FiRAOTable__F_8C.html" title="Fortran wrapper for the FiRAOTable methods." alt="" coords="263,95,510,136"/>
 </map>
 </div>
@@ -105,22 +111,23 @@ This graph shows which files directly or indirectly include this file:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOcomp.html">RAOcomp</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Struct representing a RAO motion component.  <a href="structRAOcomp.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structRAOentry.html">RAOentry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Struct representing the six DOFs of a RAO motion component.  <a href="structRAOentry.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structWaveComp.html">WaveComp</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Struct representing a wave component.  <a href="structWaveComp.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classFiRAOTable.html">FiRAOTable</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Container class for Response Amplitude Operator (RAO) tables.  <a href="classFiRAOTable.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:abdf87da72e263b6ce36b00480c9dab02"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; double, <a class="el" href="structRAOentry.html">RAOentry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#abdf87da72e263b6ce36b00480c9dab02">RAOTable</a></td></tr>
-<tr class="separator:abdf87da72e263b6ce36b00480c9dab02"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa85ee3928f8f92d39c323976dd6ddd5a"><td class="memItemLeft" align="right" valign="top">typedef RAOTable::const_iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#aa85ee3928f8f92d39c323976dd6ddd5a">RAOIter</a></td></tr>
-<tr class="separator:aa85ee3928f8f92d39c323976dd6ddd5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac5764851cd4fc5acc3c350650e0b6175"><td class="memItemLeft" align="right" valign="top">typedef std::vector&lt; <a class="el" href="structWaveComp.html">WaveComp</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#ac5764851cd4fc5acc3c350650e0b6175">FiWave</a></td></tr>
-<tr class="separator:ac5764851cd4fc5acc3c350650e0b6175"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cdd2152ff4bec751ceca9bb2a0a9853"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#a9cdd2152ff4bec751ceca9bb2a0a9853">FiWave</a> = std::vector&lt; <a class="el" href="structWaveComp.html">WaveComp</a> &gt;</td></tr>
+<tr class="memdesc:a9cdd2152ff4bec751ceca9bb2a0a9853"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience type alias.  <a href="FiRAOTable_8H.html#a9cdd2152ff4bec751ceca9bb2a0a9853">More...</a><br /></td></tr>
+<tr class="separator:a9cdd2152ff4bec751ceca9bb2a0a9853"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -135,48 +142,40 @@ Enumerations</h2></td></tr>
 , <a class="el" href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd">NDOF</a>
 <br />
  }</td></tr>
+<tr class="memdesc:ad2ef84d067d270c4740b1c487bcc5a9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerator for hydrodynamic motion DOFs.  <a href="FiRAOTable_8H.html#ad2ef84d067d270c4740b1c487bcc5a9b">More...</a><br /></td></tr>
 <tr class="separator:ad2ef84d067d270c4740b1c487bcc5a9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:ab423b23f68c0eba4e6ffcf1c54d1c9c1"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#ab423b23f68c0eba4e6ffcf1c54d1c9c1">operator&gt;&gt;</a> (std::istream &amp;is, <a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;rao)</td></tr>
+<tr class="memdesc:ab423b23f68c0eba4e6ffcf1c54d1c9c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global input stream operator.  <a href="FiRAOTable_8H.html#ab423b23f68c0eba4e6ffcf1c54d1c9c1">More...</a><br /></td></tr>
+<tr class="separator:ab423b23f68c0eba4e6ffcf1c54d1c9c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5f070e890845c227b5142a2b979368f"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#ac5f070e890845c227b5142a2b979368f">operator&lt;&lt;</a> (std::ostream &amp;os, const <a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;rao)</td></tr>
+<tr class="memdesc:ac5f070e890845c227b5142a2b979368f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global output stream operator.  <a href="FiRAOTable_8H.html#ac5f070e890845c227b5142a2b979368f">More...</a><br /></td></tr>
+<tr class="separator:ac5f070e890845c227b5142a2b979368f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af07294f32dfde8caabdf9b6052b3c508"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#af07294f32dfde8caabdf9b6052b3c508">operator&gt;&gt;</a> (std::istream &amp;is, <a class="el" href="structRAOentry.html">RAOentry</a> &amp;rao)</td></tr>
+<tr class="memdesc:af07294f32dfde8caabdf9b6052b3c508"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global input stream operator.  <a href="FiRAOTable_8H.html#af07294f32dfde8caabdf9b6052b3c508">More...</a><br /></td></tr>
+<tr class="separator:af07294f32dfde8caabdf9b6052b3c508"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f7c9cf724209fbec324110c65d65681"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="FiRAOTable_8H.html#a3f7c9cf724209fbec324110c65d65681">operator&lt;&lt;</a> (std::ostream &amp;os, const <a class="el" href="structRAOentry.html">RAOentry</a> &amp;rao)</td></tr>
+<tr class="memdesc:a3f7c9cf724209fbec324110c65d65681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Global output stream operator.  <a href="FiRAOTable_8H.html#a3f7c9cf724209fbec324110c65d65681">More...</a><br /></td></tr>
+<tr class="separator:a3f7c9cf724209fbec324110c65d65681"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Typedef Documentation</h2>
-<a id="ac5764851cd4fc5acc3c350650e0b6175"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac5764851cd4fc5acc3c350650e0b6175">&#9670;&nbsp;</a></span>FiWave</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Container for Response Amplitude Operator (RAO) tables. </p>
+</div><h2 class="groupheader">Typedef Documentation</h2>
+<a id="a9cdd2152ff4bec751ceca9bb2a0a9853"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cdd2152ff4bec751ceca9bb2a0a9853">&#9670;&nbsp;</a></span>FiWave</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::vector&lt;<a class="el" href="structWaveComp.html">WaveComp</a>&gt; <a class="el" href="FiRAOTable_8H.html#ac5764851cd4fc5acc3c350650e0b6175">FiWave</a></td>
+          <td class="memname">using <a class="el" href="FiRAOTable_8H.html#a9cdd2152ff4bec751ceca9bb2a0a9853">FiWave</a> =  std::vector&lt;<a class="el" href="structWaveComp.html">WaveComp</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="aa85ee3928f8f92d39c323976dd6ddd5a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa85ee3928f8f92d39c323976dd6ddd5a">&#9670;&nbsp;</a></span>RAOIter</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef RAOTable::const_iterator <a class="el" href="FiRAOTable_8H.html#aa85ee3928f8f92d39c323976dd6ddd5a">RAOIter</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="abdf87da72e263b6ce36b00480c9dab02"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abdf87da72e263b6ce36b00480c9dab02">&#9670;&nbsp;</a></span>RAOTable</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef std::map&lt;double,<a class="el" href="structRAOentry.html">RAOentry</a>&gt; <a class="el" href="FiRAOTable_8H.html#abdf87da72e263b6ce36b00480c9dab02">RAOTable</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
+<p>Convenience type alias. </p>
 
 </div>
 </div>
@@ -192,22 +191,184 @@ Enumerations</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Enumerator for hydrodynamic motion DOFs. </p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba8f0a35a36c5846da3ede25f006e5c1ee"></a>SURGE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba4bcee31151068884d878138308cadb00"></a>SWAY&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba532b5853c86362554db18435f9f2ec97"></a>HEAVE&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba2eeb9fef8a6a516fa6437a44a6efbd52"></a>ROLL&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9baa4ed247aa19723caf868d2b2dd5cf4ff"></a>PITCH&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba60ae774ecd1cf97a0e91f76970d64491"></a>YAW&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd"></a>NDOF&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba8f0a35a36c5846da3ede25f006e5c1ee"></a>SURGE&#160;</td><td class="fielddoc"><p>X-translation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba4bcee31151068884d878138308cadb00"></a>SWAY&#160;</td><td class="fielddoc"><p>Y-translation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba532b5853c86362554db18435f9f2ec97"></a>HEAVE&#160;</td><td class="fielddoc"><p>Z-translation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba2eeb9fef8a6a516fa6437a44a6efbd52"></a>ROLL&#160;</td><td class="fielddoc"><p>X-rotation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9baa4ed247aa19723caf868d2b2dd5cf4ff"></a>PITCH&#160;</td><td class="fielddoc"><p>Y-rotation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba60ae774ecd1cf97a0e91f76970d64491"></a>YAW&#160;</td><td class="fielddoc"><p>Z-ratiation. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad2ef84d067d270c4740b1c487bcc5a9ba6eb9c104b0c2bfb6f9e77e5f4b1210bd"></a>NDOF&#160;</td><td class="fielddoc"><p>Total number of DOF types. </p>
+</td></tr>
 </table>
+
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="ac5f070e890845c227b5142a2b979368f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5f070e890845c227b5142a2b979368f">&#9670;&nbsp;</a></span>operator&lt;&lt;() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::ostream&amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>os</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td>
+          <td class="paramname"><em>rao</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Global output stream operator. </p>
+
+</div>
+</div>
+<a id="a3f7c9cf724209fbec324110c65d65681"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f7c9cf724209fbec324110c65d65681">&#9670;&nbsp;</a></span>operator&lt;&lt;() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::ostream&amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>os</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structRAOentry.html">RAOentry</a> &amp;&#160;</td>
+          <td class="paramname"><em>rao</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Global output stream operator. </p>
+
+</div>
+</div>
+<a id="ab423b23f68c0eba4e6ffcf1c54d1c9c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab423b23f68c0eba4e6ffcf1c54d1c9c1">&#9670;&nbsp;</a></span>operator&gt;&gt;() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::istream&amp; operator&gt;&gt; </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;&#160;</td>
+          <td class="paramname"><em>is</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structRAOcomp.html">RAOcomp</a> &amp;&#160;</td>
+          <td class="paramname"><em>rao</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Global input stream operator. </p>
+
+</div>
+</div>
+<a id="af07294f32dfde8caabdf9b6052b3c508"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af07294f32dfde8caabdf9b6052b3c508">&#9670;&nbsp;</a></span>operator&gt;&gt;() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::istream&amp; operator&gt;&gt; </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;&#160;</td>
+          <td class="paramname"><em>is</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structRAOentry.html">RAOentry</a> &amp;&#160;</td>
+          <td class="paramname"><em>rao</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Global input stream operator. </p>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sun Nov 8 2026 05:27:32 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+Generated on Tue Dec 15 2026 20:07:22 for FEDEM Solver by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
 </small></address>
 </body>
 </html>

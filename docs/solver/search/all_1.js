@@ -160,7 +160,7 @@ var searchData=
   ['appendtopath_160',['appendToPath',['../namespaceFFaFilePath.html#a48c2c915fba311ce6b6b926fdca44a47',1,'FFaFilePath']]],
   ['applyrao_161',['applyRAO',['../classFiRAOTable.html#ae64c1f092c2f9040cd2964ff37e365e1',1,'FiRAOTable::applyRAO(const std::string &amp;RAOfile, int direction, int nRw, int nComp, const double *waveData, double **motionData)'],['../classFiRAOTable.html#a2d1513ebfd502955ce5e07df8be010e6',1,'FiRAOTable::applyRAO(const std::string &amp;RAOfile, int direction, int nRw, int nComp, const double *waveData, std::vector&lt; FiWave &gt; &amp;motion)'],['../classFiRAOTable.html#a84009d307a6c8b31a6f64480ed4c49b8',1,'FiRAOTable::applyRAO(const std::string &amp;RAOfile, int direction, const FiWave &amp;wave, std::vector&lt; FiWave &gt; &amp;motion)']]],
   ['applysolutionvec_162',['applysolutionvec',['../solverModule_8f90.html#a64222ceb18e44202c9e2628909d35ffc',1,'solverModule.f90']]],
-  ['applytowave_163',['applyToWave',['../classFiRAOTable.html#a5a45cca0bbf768c0a5b635f8e3ac179b',1,'FiRAOTable']]],
+  ['applytowave_163',['applyToWave',['../classFiRAOTable.html#ab9984ba53d7523460c19f0d6cf9cbdfe',1,'FiRAOTable']]],
   ['arccosinus_164',['ArcCosinus',['../namespaceFFaMathOps.html#a6c50e778533d16141b04d6c3586ac7c7',1,'FFaMathOps']]],
   ['arcsinus_165',['ArcSinus',['../namespaceFFaMathOps.html#a150b91e5e74d1e5f925dbd2afef690fe',1,'FFaMathOps']]],
   ['arctangente_166',['ArcTangente',['../namespaceFFaMathOps.html#a2226c2c5b89a6bb1ac5ab15c006c4e14',1,'FFaMathOps']]],
