@@ -27,8 +27,8 @@ jobs:
           git config --global advice.detachedHead false
           git config --global init.defaultBranch main
 
-      - name: Check out source repository
-        uses: actions/checkout@v4
+      - name: Check out source code repository
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
           submodules: recursive
@@ -61,6 +61,7 @@ jobs:
           tar cfvz fedem-solvers-${{ env.MY_VER }}_linux64.tar.gz bin
           sed "1 s/.*$/Solver package for Fedem &/" cfg/RELEASE | tr '\n' ' ' > body.md
           sed "1 s/^.*\./(build /;s/.*$/&) for Linux 64-bit (Ubuntu)/" cfg/VERSION >> body.md
+          cp -p cfg/VERSION VERSION
 
       - name: Build the fedempy package
         run: |
@@ -75,6 +76,6 @@ jobs:
           tag: ${{ env.MY_TAG }}
           name: "Fedem solvers ${{ env.MY_VER }}"
           token: ${{ secrets.ACCESS_PAT }}
-          artifacts: "fedem-solvers-${{ env.MY_VER }}_linux64.tar.gz,PythonAPI/dist/fedempy-${{ env.MY_VER }}.tar.gz"
+          artifacts: "fedem-solvers-${{ env.MY_VER }}_linux64.tar.gz,PythonAPI/dist/fedempy-${{ env.MY_VER }}.tar.gz,VERSION"
           bodyFile: "body.md"
           allowUpdates: true
