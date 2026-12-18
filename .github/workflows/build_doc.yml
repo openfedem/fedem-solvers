@@ -98,9 +98,11 @@ jobs:
           echo "MY_VER=`cat cfg/VERSION`" >> $GITHUB_ENV
           echo "FT_VER=`.github/scripts/get_version.sh cfg/VERSION fedem-foundation/src/Admin/version.h`" >> $GITHUB_ENV
 
+      - name: Install fedempy dependencies
+        run: pip install -r PythonAPI/requirements.txt
+
       - name: Build the fedempy documentation
         run: |
-          pip install -r PythonAPI/requirements.txt
           cd PythonAPI/doc
           sphinx-build -M html source build
           sed -i "s/#FEDEM_TAG#/${{ env.MY_TAG }}/;s/#FEDEMPY_VERSION#/${{ env.MY_VER }}/;s/#FEDEM_VERSION#/${{ env.FT_VER }}/;/fedempy-/s/\"c1\"/\"n\"/" build/html/howto-install.html
@@ -108,6 +110,7 @@ jobs:
       - name: Check build status
         run: |
           set +e
+          git checkout gh-pages
           git rm -rf docs/fedempy
           rm PythonAPI/doc/build/html/.buildinfo
           mv PythonAPI/doc/build/html/.nojekyll docs/
